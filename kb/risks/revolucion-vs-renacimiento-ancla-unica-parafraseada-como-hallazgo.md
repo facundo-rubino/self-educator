@@ -10,16 +10,20 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-28'
-updated: '2026-11-28'
+updated: '2026-11-29'
 sources:
+- 4d274026caadd90f
 - sig-b786ada299a4
 tags:
 - circularidad
 - cluster-debil
+- clustering
+- evidencia-debil
 - revolucion-renacimiento
+- rss
 base_confidence: 0.8
 half_life_days: 120
-last_reinforced: '2026-11-28'
+last_reinforced: '2026-11-29'
 provenance:
   scale: S
   query: null
@@ -28,21 +32,26 @@ links:
   type: contradicts
 - to: restatement-de-titulo-no-es-hallazgo
   type: relates_to
+- to: revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica
+  type: relates_to
+- to: cluster-rss-generico-bajo-relevance-novelty-cero
+  type: relates_to
 ---
 
 ## What it is
-Riesgo estructural: el «signal» se define por el mismo marco de coexistencia que luego reporta como conclusión, y los documentos periféricos se agregan para inflar el apoyo aparente. La conexión con el brief es coincidencia léxica («craft», «Revolution/Renaissance»), no un hallazgo.
+La tesis del clúster sobre «Revolución vs Renacimiento» descansa en un único ancla [4d274026caadd90f] cuyo contenido sustantivo es una paráfrasis del título de una charla. El resto de documentos comparten campo temático pero no hallazgo. Leer el conjunto como evidencia es circular: la tesis se reafirma desde su ancla, y los documentos adyacentes no la testean.
 
 ## Evidence
-- El «signal» es circular: se define por el mismo marco de coexistencia que la conclusión que reporta — fuente: sig-b786ada299a4
-- La conexión con el tema pedido es coincidencia léxica y temática, no un hallazgo real — fuente: sig-b786ada299a4
-- El veredicto del crítico es WEAK con confianza ajustada a 0.07 — fuente: sig-b786ada299a4
+- El ancla aporta un único claim sustantivo, parafraseado de la charla — source: 4d274026caadd90f.
+- El crítico del pipeline declara el clúster WEAK y ajusta la confianza a 0.28 porque la evidencia no establece la procedencia RSS y porque juxtaponer documentos no es evidencia — source: transcript del signal sig-b786ada299a4 (critic).
 
 ## Why it matters
-Impide compilar la tesis como hallazgo corroborado. El residuo defendible es solo que un ensayo ofrece una opinión sobre el oficio asistido por IA, lo que no es un hallazgo.
+Antes de citar este clúster en estimación, liderazgo o docencia, hay que saber que es un ancla única parafraseada. Tratarlo como conjunto corroborado infla la confianza en una tesis de producción de software que no ha sido medida.
 
-Contradice la presentación de `thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten` como tesis sostenida por el clúster. Es un caso de `restatement-de-titulo-no-es-hallazgo`: reformular el marco no es evidencia.
+Contradice la nota que enuncia la tesis como contenido compilable. Se relaciona con `revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica` porque ambos describen el mismo defecto de co-membresía, y con `cluster-rss-generico-bajo-relevance-novelty-cero` como caso análogo de clúster RSS sin señal.
 
 ## Links
 - contradicts → [[thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten]]
 - relates_to → [[restatement-de-titulo-no-es-hallazgo]]
+- relates_to → [[revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica]]
+- relates_to → [[cluster-rss-generico-bajo-relevance-novelty-cero]]

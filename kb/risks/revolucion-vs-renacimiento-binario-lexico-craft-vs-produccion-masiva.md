@@ -10,16 +10,20 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-28'
-updated: '2026-11-28'
+updated: '2026-11-29'
 sources:
+- 4d274026caadd90f
 - sig-b786ada299a4
 tags:
-- falso-positivo-lexico
-- craft
+- binario-lexico
 - cluster-debil
+- clustering
+- craft
+- falso-positivo-lexico
+- sobreinterpretacion
 base_confidence: 0.75
 half_life_days: 120
-last_reinforced: '2026-11-28'
+last_reinforced: '2026-11-29'
 provenance:
   scale: S
   query: null
@@ -28,20 +32,29 @@ links:
   type: relates_to
 - to: restatement-de-titulo-no-es-hallazgo
   type: relates_to
+- to: thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
+  type: contradicts
+- to: revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo
+  type: relates_to
+- to: revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica
+  type: relates_to
 ---
 
 ## What it is
-Riesgo de lectura: el título binario «Revolución vs Renacimiento» invita a proyectar un debate craft-versus-producción masiva que solo uno de los documentos plantea y solo como opinión. El resto del clúster es contenido de opinión de Cal Newport y ensayos personales, no datos sobre equipos chicos ni docencia.
+El título «The Revolution vs The Renaissance» es un binario retórico. Leerlo como la oposición craft-vs-producción masiva impone una categoría que la charla original puede no articular así. La nota que enuncia la tesis como coexistencia de dos carriles hace exactamente esa lectura: plausible, pero inferida del título, no confirmada por el cuerpo (que llega como blurb corto de feed).
 
 ## Evidence
-- La mayor parte del clúster es contenido de opinión de Cal Newport y ensayos personales, no datos sobre equipos chicos ni sobre docencia — fuente: sig-b786ada299a4
-- Extrapolar a prácticas de gestión sería sobreinterpretar — fuente: sig-b786ada299a4
+- El cuerpo sustantivo del ancla se comprime en un blurb corto de feed — source: 4d274026caadd90f.
+- El crítico advierte que la lectura de segmentación de mercado es «plausible but unverified reinterpretation» — source: transcript del signal sig-b786ada299a4 (critic).
 
 ## Why it matters
-Marca el techo de confianza del clúster: sirve como postura sobre el oficio, no como base de práctica. Usarlo como hallazgo nuevo inflaría la confianza dado novelty=0.00.
+Usar el binario como marco para asignar trabajo (volumen vs craft) es defendible como heurística, pero no debe citarse como tesis verificada de Shihipar. El riesgo es atribuir a la fuente una segmentación que el analista construyó.
 
-Se relaciona con `thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten` como advertencia sobre cómo leerla, y con `restatement-de-titulo-no-es-hallazgo` por el mecanismo de proyección desde el título.
+Contradice la nota que enuncia la tesis como contenido establecido. Se relaciona con las demás notas de riesgo del mismo clúster por el mismo defecto: sobreinterpretación desde un título o blurb.
 
 ## Links
 - relates_to → [[thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten]]
 - relates_to → [[restatement-de-titulo-no-es-hallazgo]]
+- contradicts → [[thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten]]
+- relates_to → [[revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo]]
+- relates_to → [[revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica]]

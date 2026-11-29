@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-11-28 — 1354 entries, highest priority first._
+_Updated 2026-11-29 — 1360 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -272,6 +272,16 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-25'
+- id: gap-79f135d8b7
+  type: contradiction
+  description: Unresolved contradiction between 'edits-the-size-of-a-rock-como-ejemplo-de-craft-persistente'
+    and 'revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva'
+  related_notes:
+  - edits-the-size-of-a-rock-como-ejemplo-de-craft-persistente
+  - revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva
+  priority: 0.9
+  status: open
+  created: '2026-11-29'
 - id: gap-bdfe66add3
   type: contradiction
   description: Unresolved contradiction between 'ensayo-goodbye-clean-code-sin-cuerpo-recorrido'
@@ -332,6 +342,16 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-21'
+- id: gap-912ca54306
+  type: contradiction
+  description: Unresolved contradiction between 'afirmar-colusion-ia-desde-titular-de-demanda'
+    and 'investigar-labs-frontera-como-rendicion-de-cuentas'
+  related_notes:
+  - afirmar-colusion-ia-desde-titular-de-demanda
+  - investigar-labs-frontera-como-rendicion-de-cuentas
+  priority: 0.9
+  status: open
+  created: '2026-11-29'
 - id: gap-fe78fa9598
   type: contradiction
   description: Unresolved contradiction between 'eval-especifica-por-tarea-como-infraestructura-de-fiabilidad'
@@ -452,6 +472,36 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-27'
+- id: gap-75350d0e11
+  type: contradiction
+  description: Unresolved contradiction between 'revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo'
+    and 'thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten'
+  related_notes:
+  - revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo
+  - thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
+  priority: 0.9
+  status: open
+  created: '2026-11-28'
+- id: gap-8ada39aa75
+  type: contradiction
+  description: Unresolved contradiction between 'revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica'
+    and 'thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten'
+  related_notes:
+  - revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica
+  - thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
+  priority: 0.9
+  status: open
+  created: '2026-11-29'
+- id: gap-b745592cb2
+  type: contradiction
+  description: Unresolved contradiction between 'revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva'
+    and 'thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten'
+  related_notes:
+  - revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva
+  - thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
+  priority: 0.9
+  status: open
+  created: '2026-11-29'
 - id: gap-079bf799e3
   type: contradiction
   description: Unresolved contradiction between 'bajo-relevance-no-implica-cluster-de-ruido-excepcion-matthew-green'
@@ -1682,16 +1732,6 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-14'
-- id: gap-75350d0e11
-  type: contradiction
-  description: Unresolved contradiction between 'revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo'
-    and 'thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten'
-  related_notes:
-  - revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo
-  - thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
-  priority: 0.9
-  status: open
-  created: '2026-11-28'
 - id: gap-2027976a03
   type: contradiction
   description: Unresolved contradiction between 'revolucion-vs-renacimiento-puede-racionalizar-el-statu-quo'
@@ -4750,6 +4790,15 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-07'
+- id: gap-d3737a77d7
+  type: thin_evidence
+  description: Note 'anuncios-de-labs-frontera-como-presentacion-cuidada' rests on
+    1 source(s)
+  related_notes:
+  - anuncios-de-labs-frontera-como-presentacion-cuidada
+  priority: 0.5
+  status: open
+  created: '2026-11-29'
 - id: gap-7e35cdade9
   type: thin_evidence
   description: Note 'arca-agentes-largo-horizonte-memoria-harness' rests on 1 source(s)
@@ -4803,6 +4852,15 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-13'
+- id: gap-fef42b2e81
+  type: thin_evidence
+  description: Note 'burial-in-the-average-como-critica-a-la-fiabilidad-de-modelos'
+    rests on 1 source(s)
+  related_notes:
+  - burial-in-the-average-como-critica-a-la-fiabilidad-de-modelos
+  priority: 0.5
+  status: open
+  created: '2026-11-29'
 - id: gap-51d66900c8
   type: thin_evidence
   description: Note 'cagliostro-v3-5-135m-open-slm-leaderboard-sin-evaluacion-practica'
@@ -5497,6 +5555,15 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-06'
+- id: gap-6f39c733c3
+  type: thin_evidence
+  description: Note 'investigar-labs-frontera-como-rendicion-de-cuentas' rests on
+    1 source(s)
+  related_notes:
+  - investigar-labs-frontera-como-rendicion-de-cuentas
+  priority: 0.5
+  status: open
+  created: '2026-11-29'
 - id: gap-b79c531aab
   type: thin_evidence
   description: Note 'item-de-blog-por-voz-con-codex-chatgpt-desktop' rests on 1 source(s)
@@ -11302,24 +11369,15 @@ _Updated 2026-11-28 — 1354 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
-- id: gap-469f4d1822
+- id: gap-d675a0f18e
   type: thin_evidence
-  description: Note 'revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo'
+  description: Note 'revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos'
     rests on 1 source(s)
   related_notes:
-  - revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo
+  - revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos
   priority: 0.5
   status: open
-  created: '2026-11-28'
-- id: gap-62fa5e7123
-  type: thin_evidence
-  description: Note 'revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva'
-    rests on 1 source(s)
-  related_notes:
-  - revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva
-  priority: 0.5
-  status: open
-  created: '2026-11-28'
+  created: '2026-11-29'
 - id: gap-df6a54bb39
   type: thin_evidence
   description: Note 'revolution-vs-renaissance-ancla-unica-parafraseada-como-hallazgo'

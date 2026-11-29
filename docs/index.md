@@ -1,4 +1,4 @@
-# Brief — 2026-11-28
+# Brief — 2026-11-29
 
 Hoy no pasó nada que pase el filtro.
 
