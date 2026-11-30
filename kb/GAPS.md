@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-11-29 — 1360 entries, highest priority first._
+_Updated 2026-11-30 — 1371 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -1092,6 +1092,16 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-24'
+- id: gap-f532bde354
+  type: contradiction
+  description: Unresolved contradiction between 'bury-in-the-average-no-demuestra-rol-humano-en-equipo'
+    and 'diversidad-vs-fiabilidad-modelos-como-irritante-humano'
+  related_notes:
+  - bury-in-the-average-no-demuestra-rol-humano-en-equipo
+  - diversidad-vs-fiabilidad-modelos-como-irritante-humano
+  priority: 0.9
+  status: open
+  created: '2026-11-30'
 - id: gap-482d3c6b84
   type: contradiction
   description: Unresolved contradiction between 'cadencia-date-versioned-de-monorepo-no-es-senal-discriminante'
@@ -1732,6 +1742,16 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-14'
+- id: gap-d0d178a0b3
+  type: contradiction
+  description: Unresolved contradiction between 'revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos'
+    and 'thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten'
+  related_notes:
+  - revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos
+  - thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
+  priority: 0.9
+  status: open
+  created: '2026-11-30'
 - id: gap-2027976a03
   type: contradiction
   description: Unresolved contradiction between 'revolucion-vs-renacimiento-puede-racionalizar-el-statu-quo'
@@ -1742,6 +1762,16 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-28'
+- id: gap-8d18b63811
+  type: contradiction
+  description: Unresolved contradiction between 'riesgo-de-leer-una-charla-de-un-empleado-de-openai-como-guia-de-practica'
+    and 'thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten'
+  related_notes:
+  - riesgo-de-leer-una-charla-de-un-empleado-de-openai-como-guia-de-practica
+  - thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
+  priority: 0.9
+  status: open
+  created: '2026-11-30'
 - id: gap-21f0153932
   type: contradiction
   description: Unresolved contradiction between 'arca-agentes-largo-horizonte-memoria-harness'
@@ -2018,6 +2048,15 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-28'
+- id: gap-c44707e8ec
+  type: open_question
+  description: Note 'anuncios-de-labs-frontera-como-presentacion-cuidada' has decayed
+    — does it still hold?
+  related_notes:
+  - anuncios-de-labs-frontera-como-presentacion-cuidada
+  priority: 0.7
+  status: open
+  created: '2026-11-30'
 - id: gap-a72c4b03db
   type: open_question
   description: Note 'arca-agentes-largo-horizonte-memoria-harness' has decayed — does
@@ -5261,6 +5300,15 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-27'
+- id: gap-0e567fe1b2
+  type: thin_evidence
+  description: Note 'diversidad-vs-fiabilidad-modelos-como-irritante-humano' rests
+    on 1 source(s)
+  related_notes:
+  - diversidad-vs-fiabilidad-modelos-como-irritante-humano
+  priority: 0.5
+  status: open
+  created: '2026-11-30'
 - id: gap-f9ee2b54ed
   type: thin_evidence
   description: Note 'docencia-entry-level-mudada-a-profile-teaching-de-pogba' rests
@@ -7277,6 +7325,14 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-02'
+- id: gap-e4f80e9efc
+  type: thin_evidence
+  description: Note 'contexto-no-ingerido-para-aplicar-el-marco' rests on 1 source(s)
+  related_notes:
+  - contexto-no-ingerido-para-aplicar-el-marco
+  priority: 0.5
+  status: open
+  created: '2026-11-30'
 - id: gap-f388a4cd59
   type: thin_evidence
   description: Note 'corte-de-precios-llm-80-por-ciento-pregunta-sin-evidencia' rests
@@ -8021,6 +8077,15 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-28'
+- id: gap-c1b1be752c
+  type: thin_evidence
+  description: Note 'shihipar-no-recuperar-transcripcion-completa-antes-de-citar'
+    rests on 1 source(s)
+  related_notes:
+  - shihipar-no-recuperar-transcripcion-completa-antes-de-citar
+  priority: 0.5
+  status: open
+  created: '2026-11-30'
 - id: gap-717cafc8b5
   type: thin_evidence
   description: Note 'shiro-consultar-transcripcion-completa-antes-de-citar' rests
@@ -8329,6 +8394,15 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-07'
+- id: gap-4661fbc29e
+  type: thin_evidence
+  description: Note 'afirmacion-de-declaraciones-catastrofistas-anthropic-sin-verificacion'
+    rests on 1 source(s)
+  related_notes:
+  - afirmacion-de-declaraciones-catastrofistas-anthropic-sin-verificacion
+  priority: 0.5
+  status: open
+  created: '2026-11-30'
 - id: gap-017c30513e
   type: thin_evidence
   description: Note 'afirmacion-de-mistake-personal-desde-titulo' rests on 1 source(s)
@@ -8891,6 +8965,15 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-18'
+- id: gap-6faa3bc9e7
+  type: thin_evidence
+  description: Note 'bury-in-the-average-no-demuestra-rol-humano-en-equipo' rests
+    on 1 source(s)
+  related_notes:
+  - bury-in-the-average-no-demuestra-rol-humano-en-equipo
+  priority: 0.5
+  status: open
+  created: '2026-11-30'
 - id: gap-acc45d65b4
   type: thin_evidence
   description: Note 'cautela-ante-agentes-como-tesis-interpretativa-sin-muestra' rests
@@ -9631,6 +9714,14 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-19'
+- id: gap-06b80a9731
+  type: thin_evidence
+  description: Note 'ensenanza-entry-level-fuera-de-este-brief' rests on 1 source(s)
+  related_notes:
+  - ensenanza-entry-level-fuera-de-este-brief
+  priority: 0.5
+  status: open
+  created: '2026-11-30'
 - id: gap-d0c9f95a82
   type: thin_evidence
   description: Note 'errores-silenciosos-acumulados-en-flujos-agenticos-de-dias' rests
@@ -11414,6 +11505,15 @@ _Updated 2026-11-29 — 1360 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-06'
+- id: gap-e60ba440f8
+  type: thin_evidence
+  description: Note 'riesgo-de-leer-una-charla-de-un-empleado-de-openai-como-guia-de-practica'
+    rests on 1 source(s)
+  related_notes:
+  - riesgo-de-leer-una-charla-de-un-empleado-de-openai-como-guia-de-practica
+  priority: 0.5
+  status: open
+  created: '2026-11-30'
 - id: gap-5b1144ac6a
   type: thin_evidence
   description: Note 'riesgo-de-over-indexar-nombres-de-modelos' rests on 1 source(s)

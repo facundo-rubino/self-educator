@@ -10,11 +10,12 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-26'
-updated: '2026-11-29'
+updated: '2026-11-30'
 sources:
 - 4d274026caadd90f
 tags:
 - agentes-de-codigo
+- agentes-ia
 - agents
 - ai-craft
 - ai-engineer-code
@@ -30,7 +31,7 @@ tags:
 - weak-evidence
 base_confidence: 0.25
 half_life_days: 180
-last_reinforced: '2026-11-29'
+last_reinforced: '2026-11-30'
 provenance:
   scale: S
   query: null
@@ -57,19 +58,23 @@ links:
   type: contradicts
 - to: revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva
   type: contradicts
+- to: edits-the-size-of-a-rock-como-ejemplo-de-craft-persistente
+  type: derived_from
+- to: coste-de-mantenimiento-frente-a-coste-de-generacion-de-codigo-electron
+  type: relates_to
 ---
 
 ## What it is
-La charla de Thariq Shihipar (OpenAI) plantea que dos futuros coexisten: la IA abarata producir software en masa (miles de artefactos) y a la vez libera tiempo para pulir un artefacto hasta que «se sienta bien». Es una tesis de segmentación de mercado de la producción de software, no una medición de productividad. El craft no desaparece con la producción masiva; ocupa otro segmento.
+Modelo dual propuesto por Thariq Shihipar (OpenAI): la IA abarata la producción masiva de software («The Revolution») y simultáneamente libera tiempo para pulir una sola pieza hasta que se sienta correcta («The Renaissance»). Ambos futuros pueden coexistir; no son excluyentes.
 
 ## Evidence
-- La charla enmarca dos futuros coexistentes: software barato producido por millares y tiempo liberado para hacer que una sola cosa «se sienta bien» — source: 4d274026caadd90f.
-- Usa un ejemplo de craft concreto: editar el tamaño de una roca en un juego de pelea como iteración micro, contraparte «renacentista» a la producción en masa — source: 4d274026caadd90f.
+- La IA puede hacer el software tan barato de producir que se generen miles de artefactos, y aun así dejar más tiempo para pulir una sola pieza hasta que se sienta correcta; ambos futuros pueden coexistir — source: 4d274026caadd90f
+- El ponente ilustra el punto editando el tamaño de una roca en un juego de pelea, un detalle de oficio que ejemplifica la atención al acabado frente a la producción masiva — source: 4d274026caadd90f
 
 ## Why it matters
-Para un dev-líder que decide dónde desplegar agentes, la tesis sugiere separar dos carriles: trabajo de volumen commoditizado (scaffolding, boilerplate, generación de tests) y artefactos únicos de alto craft (feel de producto, pulido de UX). No es una afirmación de eficacia: es un marco para asignar esfuerzo humano.
+Ofrece un eje para estimar y secuenciar trabajo con agentes: separar lo «barato de producir en masa» (borradores, tests, variantes) de lo «caro de hacer sentir bien» (juicio y pulido de una pieza crítica). Es la única idea del clúster que toca tangencialmente el oficio de software; no aporta datos sobre liderazgo de equipos chicos ni estimación concreta.
 
-La evidencia del ejemplo «edits the size of a rock» sostiene un caso de craft persistente. Las notas de riesgo `revolucion-vs-renacimiento-*` marcan las objeciones: el clúster es circular, el binario invita a leer craft-vs-producción donde no se discute, y la tesis parafrasea a su ancla única. Se enlazan como `contradicts` porque cuestionan que esta tesis sea hallazgo compilable, no que la tesis exista en la fuente.
+Se apoya en el caso de la roca (`edits-the-size-of-a-rock`) como ilustración concreta. Conversa con el argumento mantenimiento-vs-generación, aunque ese par se centra en el coste posterior a la generación. Contradice la lectura del crítico de que el clúster es circular: el dualismo es una tesis del documento, no una paráfrasis de sus propias métricas.
 
 ## Links
 - relates_to → [[agentes-ia-aceleran-trabajo-acotado-y-verificable]]
@@ -83,3 +88,5 @@ La evidencia del ejemplo «edits the size of a rock» sostiene un caso de craft 
 - contradicts → [[revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo]]
 - contradicts → [[revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica]]
 - contradicts → [[revolucion-vs-renacimiento-binario-lexico-craft-vs-produccion-masiva]]
+- derived_from → [[edits-the-size-of-a-rock-como-ejemplo-de-craft-persistente]]
+- relates_to → [[coste-de-mantenimiento-frente-a-coste-de-generacion-de-codigo-electron]]

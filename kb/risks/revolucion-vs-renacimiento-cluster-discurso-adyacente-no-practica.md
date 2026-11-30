@@ -10,9 +10,10 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-27'
-updated: '2026-11-29'
+updated: '2026-11-30'
 sources:
 - 1ccc8e412cdaa1c4
+- 261df8a913149e73
 - 44c8e5ef06e5fbe2
 - 4d274026caadd90f
 - 9092c0c6b90504b8
@@ -29,12 +30,17 @@ tags:
 - cluster-quality
 - clustering
 - discurso-ia
+- etica
+- fuera-del-brief
 - off-topic
 - rss-noise
+- seguridad
+- senal-debil
+- superinteligencia
 - topic-mismatch
 base_confidence: 0.7
 half_life_days: 120
-last_reinforced: '2026-11-29'
+last_reinforced: '2026-11-30'
 provenance:
   scale: S
   query: null
@@ -51,20 +57,27 @@ links:
   type: relates_to
 - to: cluster-discurso-publico-ia-no-evidencia-de-practica
   type: supports
+- to: revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo
+  type: supports
 ---
 
 ## What it is
-Los documentos que orbitan el ancla tratan ética de IA, marcos de superinteligencia, investigación a laboratorios frontera, balance de poder en open source, seguridad de software y agencia humana frente a la «medianía» de los modelos. Casi ninguno aborda los ejes del brief: agentes aplicados a programar, gestionar o enseñar; liderazgo técnico de equipos chicos; organización personal; técnicas de estudio. Es co-membresía temática, no conjunto de hallazgos.
+Salvo el documento ancla, el clúster es un conjunto de ensayos de opinión sobre riesgos existenciales, seguridad, diversidad de modelos, normas de uso y carrera profesional. Ninguno reporta estimación, secuenciación, liderazgo de equipos chicos ni docencia entry-level con datos o método.
 
 ## Evidence
-- El crítico lo describe como «a grab-bag of AI-policy tropes ... that share only a topic field, not a finding» — source: transcript del signal sig-b786ada299a4 (critic).
-- Los documentos adyacentes tratan superinteligencia y daño, investigación a laboratorios, ansiedad de carrera, balance open source, seguridad de software, medianía de modelos, ética y normas — sources: 1ccc8e412cdaa1c4, 44c8e5ef06e5fbe2, 9092c0c6b90504b8, 920f9480cbde9f81, b0eec5d1c809894f, b4bb15c8b88654d9, d4324dca52ba829d, d8cdb516fcf9f5fe.
-- El ancla aporta la única tesis de producción de software — source: 4d274026caadd90f.
+- Empleados de Anthropic habrían declarado públicamente que los tipos de IA que construyen podrían matar a miles de millones de personas, aunque no en un futuro lejano — source: 1ccc8e412cdaa1c4
+- Se propone un marco para decidir cuándo la intervención de IA es aditiva y cuándo es una violación del oficio — source: 261df8a913149e73
+- Los dos principales laboratorios de IA frontera han mostrado comportamientos descarados, empezando por anuncios cuidadosamente planificados — source: 44c8e5ef06e5fbe2
+- Un mes de brechas de seguridad concentradas en un solo día plantea si hay que repensar la seguridad del software por la IA — source: b0eec5d1c809894f
+- Los modelos intercambian diversidad por fiabilidad; sin control, nos entierran en el promedio y nuestro trabajo es ser el irritante que los saca del camino pavimentado — source: b4bb15c8b88654d9
+- Un autor formado en arte y medios relata que su salida de la industria web podría repetirse por la IA — source: 9092c0c6b90504b8
+- Se aboga por hacer la IA «aburrida» y se discuten externalidades y engagement frente a la política de pureza — source: d4324dca52ba829d
+- Un diálogo con Cat Hicks aborda ética, aprendizaje y lo que nos debemos mutuamente, empezando por escuchar — source: d8cdb516fcf9f5fe
 
 ## Why it matters
-Un dev-líder que busca inputs para estimación, secuenciamiento o docencia no los encuentra aquí. Tratar el clúster como contexto cultural es legítimo; extraer de él lecciones operativas sería inferencia del analista, no lectura de la evidencia.
+El clúster aporta lenguaje crítico sobre la adopción de IA (diversidad, normas, seguridad), pero no produce evidencia operativa para estimar, secuenciar ni liderar un equipo chico.
 
-Se relaciona con las notas de circularidad y novelty del mismo clúster. `cluster-discurso-publico-ia-no-evidencia-de-practica` es el patrón general que esta nota aplica al caso «Revolution vs Renaissance».
+Es la base empírica del veredicto de circularidad de `revolucion-vs-renacimiento-ancla-unica...`. Se apoya en el patrón general `cluster-discurso-publico-ia-no-evidencia-de-practica`.
 
 ## Links
 - supports → [[revolution-vs-renaissance-ancla-unica-parafraseada-como-hallazgo]]
@@ -73,3 +86,4 @@ Se relaciona con las notas de circularidad y novelty del mismo clúster. `cluste
 - relates_to → [[revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo]]
 - relates_to → [[revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos]]
 - supports → [[cluster-discurso-publico-ia-no-evidencia-de-practica]]
+- supports → [[revolucion-vs-renacimiento-ancla-unica-parafraseada-como-hallazgo]]

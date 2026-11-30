@@ -10,20 +10,31 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-28'
-updated: '2026-11-29'
+updated: '2026-11-30'
 sources:
+- 1ccc8e412cdaa1c4
+- 261df8a913149e73
+- 44c8e5ef06e5fbe2
 - 4d274026caadd90f
+- 9092c0c6b90504b8
+- b0eec5d1c809894f
+- b4bb15c8b88654d9
+- d4324dca52ba829d
+- d8cdb516fcf9f5fe
 - sig-b786ada299a4
 tags:
 - circularidad
 - cluster-debil
 - clustering
 - evidencia-debil
+- fuente-unica
+- pipeline
 - revolucion-renacimiento
 - rss
+- senal-debil
 base_confidence: 0.8
 half_life_days: 120
-last_reinforced: '2026-11-29'
+last_reinforced: '2026-11-30'
 provenance:
   scale: S
   query: null
@@ -36,22 +47,26 @@ links:
   type: relates_to
 - to: cluster-rss-generico-bajo-relevance-novelty-cero
   type: relates_to
+- to: novelty-cero-y-relevance-alta-no-son-mediciones-independientes
+  type: supports
 ---
 
 ## What it is
-La tesis del clúster sobre «Revolución vs Renacimiento» descansa en un único ancla [4d274026caadd90f] cuyo contenido sustantivo es una paráfrasis del título de una charla. El resto de documentos comparten campo temático pero no hallazgo. Leer el conjunto como evidencia es circular: la tesis se reafirma desde su ancla, y los documentos adyacentes no la testean.
+El clúster se sostiene sobre un único documento ancla (la charla de Shihipar) rodeado de ensayos de opinión. La tesis del reporte no puede validarse con las métricas agregadas del propio clúster (novelty=0.00, corroboración media): son propiedades del scoring aguas arriba, no observaciones independientes sobre el mundo. El crítico lo marcó WEAK y ajustó la confianza a 0.08.
 
 ## Evidence
-- El ancla aporta un único claim sustantivo, parafraseado de la charla — source: 4d274026caadd90f.
-- El crítico del pipeline declara el clúster WEAK y ajusta la confianza a 0.28 porque la evidencia no establece la procedencia RSS y porque juxtaponer documentos no es evidencia — source: transcript del signal sig-b786ada299a4 (critic).
+- El reporte cita novelty=0.00 y «corroboración media» como evidencia central de que el clúster no es del brief — source: sig-cdd3bdf68ef2 (transcript del crítico)
+- Solo el doc ancla [4d274026caadd90f] toca tangencialmente el oficio de software; el resto son ensayos sobre ética, superinteligencia, seguridad y normas de IA — source: 4d274026caadd90f, 1ccc8e412cdaa1c4, 261df8a913149e73, 44c8e5ef06e5fbe2, b0eec5d1c809894f, b4bb15c8b88654d9, d4324dca52ba829d, d8cdb516fcf9f5fe
+- El crítico señala que citar el novelty del propio clúster para juzgar si el clúster es relevante es circular — source: sig-cdd3bdf68ef2
 
 ## Why it matters
-Antes de citar este clúster en estimación, liderazgo o docencia, hay que saber que es un ancla única parafraseada. Tratarlo como conjunto corroborado infla la confianza en una tesis de producción de software que no ha sido medida.
+Un líder técnico que use este clúster debe tomar la tesis del dualismo como hipótesis retórica de un empleado de OpenAI, sin valor probatorio. Si se decide descartar el clúster, el descarte debe justificarse por contenido (ausencia de estimación, secuenciación, liderazgo, docencia), no por sus propias métricas de scoring.
 
-Contradice la nota que enuncia la tesis como contenido compilable. Se relaciona con `revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica` porque ambos describen el mismo defecto de co-membresía, y con `cluster-rss-generico-bajo-relevance-novelty-cero` como caso análogo de clúster RSS sin señal.
+Contradice la nota del dualismo en tanto que la lectura del crítico es más severa: el dualismo sobrevive como idea, pero no como hallazgo. Se apoya en el patrón general `novelty-cero-y-relevance-alta-no-son-mediciones-independientes`.
 
 ## Links
 - contradicts → [[thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten]]
 - relates_to → [[restatement-de-titulo-no-es-hallazgo]]
 - relates_to → [[revolucion-vs-renacimiento-cluster-discurso-adyacente-no-practica]]
 - relates_to → [[cluster-rss-generico-bajo-relevance-novelty-cero]]
+- supports → [[novelty-cero-y-relevance-alta-no-son-mediciones-independientes]]

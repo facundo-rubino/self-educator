@@ -9,20 +9,22 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-28'
-updated: '2026-11-29'
+updated: '2026-11-30'
 sources:
 - 4d274026caadd90f
 tags:
 - ai-craft
 - anecdota
+- atencion-al-detalle
 - charla
 - craft
 - ejemplo
 - iteracion-micro
+- oficio
 - thariq-shihipar
 base_confidence: 0.12
 half_life_days: 180
-last_reinforced: '2026-11-29'
+last_reinforced: '2026-11-30'
 provenance:
   scale: S
   query: null
@@ -38,15 +40,15 @@ links:
 ---
 
 ## What it is
-El ejemplo de craft en la charla de Shihipar es editar el tamaño de una roca en un juego de pelea: iteración micro hasta que el artefacto «se sienta bien». Ilustra la contraparte «renacentista» a la producción en masa. Es un ejemplo, no una medición de tiempo ahorrado ni de calidad.
+Anécdota en la que el ponente edita el tamaño de una roca en un juego de pelea: un ajuste minúsculo que ejemplifica la atención al acabado cuando la producción masiva ya no consume todo el tiempo. Es una ilustración retórica, no una medición de práctica.
 
 ## Evidence
-- La charla usa «editing the size of a rock in a fighting game» como ejemplo de iteración micro — source: 4d274026caadd90f.
+- El ponente ilustra su punto editando el tamaño de una roca en un juego de pelea, un detalle de oficio que ejemplifica la atención al acabado frente a la producción masiva — source: 4d274026caadd90f
 
 ## Why it matters
-Sirve como imagen para separar trabajo de volumen de trabajo de craft al asignar esfuerzo humano. No sirve como dato para estimar cuánto cuesta el pulido ni cuánto tiempo libera la IA.
+Da una imagen concreta del «trabajo caro de hacer sentir bien»: localizar y pulir el detalle que define la sensación de un artefacto. Útil como ejemplo didáctico del oficio; inútil como dato sobre tiempo, calidad o productividad.
 
-Sostiene la nota que enuncia la tesis de coexistencia (es su evidencia concreta). La nota de riesgo sobre el binario léxico la contradice en tanto que el ejemplo no confirma la segmentación craft-vs-masa como hallazgo.
+Es la evidencia ilustrativa del marco Revolución/Renacimiento (`thariq-shihipar-...`). Comparte con la nota sobre anécdotas arquitectónicas el riesgo de leer una historia de fuente única como evidencia de práctica.
 
 ## Links
 - derived_from → [[thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten]]
