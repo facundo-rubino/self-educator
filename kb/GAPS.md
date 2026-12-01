@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-11-30 — 1371 entries, highest priority first._
+_Updated 2026-12-01 — 1380 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2102,6 +2102,15 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-24'
+- id: gap-0ab3a499ee
+  type: open_question
+  description: Note 'blog-feature-por-voz-codex-entrega-acotada-evidencia-emudhra'
+    has decayed — does it still hold?
+  related_notes:
+  - blog-feature-por-voz-codex-entrega-acotada-evidencia-emudhra
+  priority: 0.7
+  status: open
+  created: '2026-12-01'
 - id: gap-9b819e7ef3
   type: open_question
   description: Note 'build-eval-y-hill-climb-como-ciclo-de-mejora-iterativa-contra-graders'
@@ -2894,6 +2903,15 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-03'
+- id: gap-0d78e0a39a
+  type: open_question
+  description: Note 'progreso-agentes-sin-superinteligencia-esperanza-vs-pares-evidencia-emudhra'
+    has decayed — does it still hold?
+  related_notes:
+  - progreso-agentes-sin-superinteligencia-esperanza-vs-pares-evidencia-emudhra
+  priority: 0.7
+  status: open
+  created: '2026-12-01'
 - id: gap-e971c02252
   type: open_question
   description: Note 'prototipado-por-composicion-de-apis-sin-entrenamiento' has decayed
@@ -2912,6 +2930,15 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-24'
+- id: gap-f32866c284
+  type: open_question
+  description: Note 'ranking-openrouter-mide-consumo-no-calidad' has decayed — does
+    it still hold?
+  related_notes:
+  - ranking-openrouter-mide-consumo-no-calidad
+  priority: 0.7
+  status: open
+  created: '2026-12-01'
 - id: gap-600e98187e
   type: open_question
   description: Note 'seguridad-reexaminada-como-primera-clase-al-adoptar-ia' has decayed
@@ -3055,6 +3082,15 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-24'
+- id: gap-451fe77855
+  type: open_question
+  description: Note 'week-progress-herramienta-personal-para-cuota-anthropic' has
+    decayed — does it still hold?
+  related_notes:
+  - week-progress-herramienta-personal-para-cuota-anthropic
+  priority: 0.7
+  status: open
+  created: '2026-12-01'
 - id: gap-f48a4bfe33
   type: open_question
   description: Note 'what-are-the-react-team-principles-ui-before-api-fragmento-aislado'
@@ -3190,6 +3226,15 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-29'
+- id: gap-54e58177c6
+  type: open_question
+  description: Note 'cuota-porcentual-sin-contexto-temporal-como-friccion-de-producto'
+    has decayed — does it still hold?
+  related_notes:
+  - cuota-porcentual-sin-contexto-temporal-como-friccion-de-producto
+  priority: 0.7
+  status: open
+  created: '2026-12-01'
 - id: gap-162d53e470
   type: open_question
   description: Note 'dependencia-transitiva-no-declarada-como-fuente-de-rotura-aguas-arriba'
@@ -6334,6 +6379,15 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-25'
+- id: gap-8f0ba1fd2e
+  type: thin_evidence
+  description: Note 'week-progress-herramienta-personal-para-cuota-anthropic' rests
+    on 1 source(s)
+  related_notes:
+  - week-progress-herramienta-personal-para-cuota-anthropic
+  priority: 0.5
+  status: open
+  created: '2026-12-01'
 - id: gap-74b928d7b9
   type: thin_evidence
   description: Note 'what-are-the-react-team-principles-ui-before-api-fragmento-aislado'
@@ -6541,6 +6595,15 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-22'
+- id: gap-74961ae14c
+  type: thin_evidence
+  description: Note 'cuota-porcentual-sin-contexto-temporal-como-friccion-de-producto'
+    rests on 1 source(s)
+  related_notes:
+  - cuota-porcentual-sin-contexto-temporal-como-friccion-de-producto
+  priority: 0.5
+  status: open
+  created: '2026-12-01'
 - id: gap-24612c3b58
   type: thin_evidence
   description: Note 'datasette-explain-upgrade-como-forcing-function' rests on 1 source(s)
@@ -12154,6 +12217,23 @@ _Updated 2026-11-30 — 1371 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-06'
+- id: gap-65bdb2587e
+  type: thin_evidence
+  description: Note 'week-progress-singleton-rss-engagement-cero' rests on 1 source(s)
+  related_notes:
+  - week-progress-singleton-rss-engagement-cero
+  priority: 0.5
+  status: open
+  created: '2026-12-01'
+- id: gap-be7bcc2b68
+  type: thin_evidence
+  description: Note 'week-progress-tangencial-al-brief-de-agentes-y-liderazgo' rests
+    on 1 source(s)
+  related_notes:
+  - week-progress-tangencial-al-brief-de-agentes-y-liderazgo
+  priority: 0.5
+  status: open
+  created: '2026-12-01'
 - id: gap-1b63a485b4
   type: thin_evidence
   description: Note 'what-are-the-react-team-principles-titulo-sin-contenido-ingerido'
