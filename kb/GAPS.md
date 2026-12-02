@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-01 — 1380 entries, highest priority first._
+_Updated 2026-12-02 — 1390 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -502,6 +502,26 @@ _Updated 2026-12-01 — 1380 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-29'
+- id: gap-36cd6fe5e9
+  type: contradiction
+  description: Unresolved contradiction between 'ty-astral-adopcion-en-openai-24x-73-menos-memoria'
+    and 'ty-astral-anuncio-vendor-single-source-sin-corroboracion'
+  related_notes:
+  - ty-astral-adopcion-en-openai-24x-73-menos-memoria
+  - ty-astral-anuncio-vendor-single-source-sin-corroboracion
+  priority: 0.9
+  status: open
+  created: '2026-12-02'
+- id: gap-64a5661585
+  type: contradiction
+  description: Unresolved contradiction between 'ty-astral-anuncio-vendor-single-source-sin-corroboracion'
+    and 'ty-astral-python-type-checker-1-0'
+  related_notes:
+  - ty-astral-anuncio-vendor-single-source-sin-corroboracion
+  - ty-astral-python-type-checker-1-0
+  priority: 0.9
+  status: open
+  created: '2026-12-02'
 - id: gap-079bf799e3
   type: contradiction
   description: Unresolved contradiction between 'bajo-relevance-no-implica-cluster-de-ruido-excepcion-matthew-green'
@@ -3064,6 +3084,24 @@ _Updated 2026-12-01 — 1380 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-288f915249
+  type: open_question
+  description: Note 'ty-astral-adopcion-en-openai-24x-73-menos-memoria' has decayed
+    — does it still hold?
+  related_notes:
+  - ty-astral-adopcion-en-openai-24x-73-menos-memoria
+  priority: 0.7
+  status: open
+  created: '2026-12-02'
+- id: gap-60b7e1fb33
+  type: open_question
+  description: Note 'ty-astral-soporte-django-built-in' has decayed — does it still
+    hold?
+  related_notes:
+  - ty-astral-soporte-django-built-in
+  priority: 0.7
+  status: open
+  created: '2026-12-02'
 - id: gap-fdc30fe53f
   type: open_question
   description: Note 'ui-como-funcion-de-data-y-state' has decayed — does it still
@@ -6347,6 +6385,31 @@ _Updated 2026-12-01 — 1380 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-12'
+- id: gap-601eec048c
+  type: thin_evidence
+  description: Note 'ty-astral-adopcion-en-openai-24x-73-menos-memoria' rests on 1
+    source(s)
+  related_notes:
+  - ty-astral-adopcion-en-openai-24x-73-menos-memoria
+  priority: 0.5
+  status: open
+  created: '2026-12-02'
+- id: gap-20ec288980
+  type: thin_evidence
+  description: Note 'ty-astral-python-type-checker-1-0' rests on 1 source(s)
+  related_notes:
+  - ty-astral-python-type-checker-1-0
+  priority: 0.5
+  status: open
+  created: '2026-12-02'
+- id: gap-308c02c241
+  type: thin_evidence
+  description: Note 'ty-astral-soporte-django-built-in' rests on 1 source(s)
+  related_notes:
+  - ty-astral-soporte-django-built-in
+  priority: 0.5
+  status: open
+  created: '2026-12-02'
 - id: gap-9c547c2c2f
   type: thin_evidence
   description: Note 'typeof-de-react-elements-es-una-propiedad-real' rests on 1 source(s)
@@ -12155,6 +12218,33 @@ _Updated 2026-12-01 — 1380 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-05'
+- id: gap-a8abca05dc
+  type: thin_evidence
+  description: Note 'ty-astral-anuncio-vendor-single-source-sin-corroboracion' rests
+    on 1 source(s)
+  related_notes:
+  - ty-astral-anuncio-vendor-single-source-sin-corroboracion
+  priority: 0.5
+  status: open
+  created: '2026-12-02'
+- id: gap-69391aa0fb
+  type: thin_evidence
+  description: Note 'ty-astral-fuera-de-los-ejes-del-brief-agentes-liderazgo-docencia'
+    rests on 1 source(s)
+  related_notes:
+  - ty-astral-fuera-de-los-ejes-del-brief-agentes-liderazgo-docencia
+  priority: 0.5
+  status: open
+  created: '2026-12-02'
+- id: gap-fdfe365d07
+  type: thin_evidence
+  description: Note 'ty-astral-rendimiento-relativo-workload-especifico' rests on
+    1 source(s)
+  related_notes:
+  - ty-astral-rendimiento-relativo-workload-especifico
+  priority: 0.5
+  status: open
+  created: '2026-12-02'
 - id: gap-bd1499c8ca
   type: thin_evidence
   description: Note 'typeof-cluster-un-documento-sin-engagement' rests on 1 source(s)

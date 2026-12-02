@@ -1,18 +1,18 @@
-# Brief — 2026-12-01
+# Brief — 2026-12-02
 
 ## Los titulares
 
-1. [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) — *IA y agentes en mi trabajo*
+1. [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)
+### [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)
 
-The cluster contains a single document [ea22d40fed81f2a8] describing a small personal tool called 'Week Progress' that converts the passage of the current week into a percentage, so it can be visually compared against C…
+The cluster contains a single short RSS item announcing that Astral's ty, a fast Python type checker, has reached 1.0 and is now recommended for production use, with claimed adoption at OpenAI (millions of lines of crit…
 
-<sub>fuentes: rss · confianza: 5%</sub>
+<sub>fuentes: rss · confianza: 20%</sub>
 
 ---
 
