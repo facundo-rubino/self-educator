@@ -1,0 +1,29 @@
+{
+  "id": "sig-a892d1c6a77e",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "Story: Done Is the Engine of More - Rockets, spite, and the Cult of Done",
+  "member_doc_ids": [
+    "8f64343d774e8e02"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://corecursive.com/done-is-the-engine-of-more/",
+  "theme": "",
+  "scores": {
+    "relevance": 0.0,
+    "novelty": 0.5783,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.3446,
+  "first_seen": "2026-12-02T10:00:00Z",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}

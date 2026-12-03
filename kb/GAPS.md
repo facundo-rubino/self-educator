@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-02 — 1390 entries, highest priority first._
+_Updated 2026-12-03 — 1394 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2338,6 +2338,15 @@ _Updated 2026-12-02 — 1390 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-24'
+- id: gap-24f7ea8518
+  type: open_question
+  description: Note 'declaracion-conjunta-post-quantum-crypto-migracion-urgente' has
+    decayed — does it still hold?
+  related_notes:
+  - declaracion-conjunta-post-quantum-crypto-migracion-urgente
+  priority: 0.7
+  status: open
+  created: '2026-12-03'
 - id: gap-1ee96d6810
   type: open_question
   description: Note 'desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos'
@@ -4460,6 +4469,15 @@ _Updated 2026-12-02 — 1390 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-d7543fd117
+  type: open_question
+  description: Note 'how-to-match-llm-patterns-articulo-sin-engagement-ni-contenido-ingerido'
+    has decayed — does it still hold?
+  related_notes:
+  - how-to-match-llm-patterns-articulo-sin-engagement-ni-contenido-ingerido
+  priority: 0.7
+  status: open
+  created: '2026-12-03'
 - id: gap-980a0ce7c1
   type: open_question
   description: Note 'humildad-condicionada-por-audiencia-y-apuestas' has decayed —
@@ -4694,6 +4712,15 @@ _Updated 2026-12-02 — 1390 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-23'
+- id: gap-5c709b957e
+  type: open_question
+  description: Note 'task-specific-llm-evals-corroboracion-0-50-de-un-solo-item' has
+    decayed — does it still hold?
+  related_notes:
+  - task-specific-llm-evals-corroboracion-0-50-de-un-solo-item
+  priority: 0.7
+  status: open
+  created: '2026-12-03'
 - id: gap-2a2c754b1b
   type: open_question
   description: Note 'task-specific-llm-evals-do-dont-work-titulo-sin-contenido-ingerido'
@@ -11182,6 +11209,14 @@ _Updated 2026-12-02 — 1390 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-17'
+- id: gap-235e8cef89
+  type: thin_evidence
+  description: Note 'post-quantum-como-post-ai-wobble-lexico' rests on 1 source(s)
+  related_notes:
+  - post-quantum-como-post-ai-wobble-lexico
+  priority: 0.5
+  status: open
+  created: '2026-12-03'
 - id: gap-08926a2a2a
   type: thin_evidence
   description: Note 'pr-de-kernel-no-sostiene-lecciones-de-liderazgo-o-docencia' rests

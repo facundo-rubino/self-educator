@@ -1,0 +1,29 @@
+{
+  "id": "sig-b9dbba7ded77",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "Silicon Valley Embraces the Franchise Player",
+  "member_doc_ids": [
+    "33d0245af276e1a2"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player",
+  "theme": "",
+  "scores": {
+    "relevance": 0.0,
+    "novelty": 0.6431,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.3608,
+  "first_seen": "2026-12-02T16:11:35-08:00",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}

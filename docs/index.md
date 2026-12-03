@@ -1,16 +1,16 @@
-# Brief — 2026-12-02
+# Brief — 2026-12-03
 
 ## Los titulares
 
-1. [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/) — *IA y agentes en mi trabajo*
+1. [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)
+### [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)
 
-The cluster contains a single short RSS item announcing that Astral's ty, a fast Python type checker, has reached 1.0 and is now recommended for production use, with claimed adoption at OpenAI (millions of lines of crit…
+The cluster centers on a joint statement attributed to Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, and others urging an urgent migration of encrypted systems to post-quantum (or 'post-AI') c…
 
 <sub>fuentes: rss · confianza: 20%</sub>
 
