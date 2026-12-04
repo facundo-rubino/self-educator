@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-03 — 1394 entries, highest priority first._
+_Updated 2026-12-04 — 1402 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -3516,6 +3516,15 @@ _Updated 2026-12-03 — 1394 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-25'
+- id: gap-cab0a12b9b
+  type: open_question
+  description: Note 'agentes-de-codigo-asistidos-por-ia-en-flujos-reales-evidencia-tenue-en-el-cluster'
+    has decayed — does it still hold?
+  related_notes:
+  - agentes-de-codigo-asistidos-por-ia-en-flujos-reales-evidencia-tenue-en-el-cluster
+  priority: 0.7
+  status: open
+  created: '2026-12-04'
 - id: gap-3f29eca1d5
   type: open_question
   description: Note 'ai-coach-ensamblado-reutilizable-para-feedback-sin-claim' has
@@ -3714,6 +3723,15 @@ _Updated 2026-12-03 — 1394 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-24'
+- id: gap-d048e3944d
+  type: open_question
+  description: Note 'ecosistemas-de-modelos-abiertos-como-tema-sustantivo-del-cluster'
+    has decayed — does it still hold?
+  related_notes:
+  - ecosistemas-de-modelos-abiertos-como-tema-sustantivo-del-cluster
+  priority: 0.7
+  status: open
+  created: '2026-12-04'
 - id: gap-6dce6f9f47
   type: open_question
   description: Note 'entrega-de-prompt-monolitico-vs-condicional' has decayed — does
@@ -4127,6 +4145,15 @@ _Updated 2026-12-03 — 1394 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-28'
+- id: gap-41013c7129
+  type: open_question
+  description: Note 'skepsis-sobre-progreso-rapido-hacia-superinteligencia-fuera-de-la-senal-financiera'
+    has decayed — does it still hold?
+  related_notes:
+  - skepsis-sobre-progreso-rapido-hacia-superinteligencia-fuera-de-la-senal-financiera
+  priority: 0.7
+  status: open
+  created: '2026-12-04'
 - id: gap-f7b119696c
   type: open_question
   description: Note 'task-specific-llm-evals-adyacencia-al-brief-no-demostrada' has
@@ -5142,6 +5169,51 @@ _Updated 2026-12-03 — 1394 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-21'
+- id: gap-544291e704
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-331-code-mode-en-sesiones-de-terminal' rests
+    on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-331-code-mode-en-sesiones-de-terminal
+  priority: 0.5
+  status: open
+  created: '2026-12-04'
+- id: gap-47db07588c
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-331-oidc-groups-jsonpath-en-gateway' rests on
+    1 source(s)
+  related_notes:
+  - claude-code-v2-1-331-oidc-groups-jsonpath-en-gateway
+  priority: 0.5
+  status: open
+  created: '2026-12-04'
+- id: gap-c6e3303de4
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-331-seccion-de-conectividad-api-en-claude-doctor'
+    rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-331-seccion-de-conectividad-api-en-claude-doctor
+  priority: 0.5
+  status: open
+  created: '2026-12-04'
+- id: gap-73229fd160
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-336-base-url-por-proveedor-en-settings-de-organizacion'
+    rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-336-base-url-por-proveedor-en-settings-de-organizacion
+  priority: 0.5
+  status: open
+  created: '2026-12-04'
+- id: gap-3c3a38e577
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-336-hooks-y-status-line-gestionados-por-organizacion'
+    rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-336-hooks-y-status-line-gestionados-por-organizacion
+  priority: 0.5
+  status: open
+  created: '2026-12-04'
 - id: gap-1db07d3cdd
   type: thin_evidence
   description: Note 'claude-como-diario-reporte-a-policia-riesgo-confidencialidad'
