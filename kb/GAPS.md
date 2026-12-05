@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-04 — 1402 entries, highest priority first._
+_Updated 2026-12-05 — 1409 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -792,6 +792,16 @@ _Updated 2026-12-04 — 1402 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-22'
+- id: gap-4b0e319cf2
+  type: contradiction
+  description: Unresolved contradiction between 'claude-code-v2-1-336-changelog-enterprise-sin-contenido-sobre-practica'
+    and 'hooks-organizacionales-estandarizan-automatizacion-de-equipo-hipotesis'
+  related_notes:
+  - claude-code-v2-1-336-changelog-enterprise-sin-contenido-sobre-practica
+  - hooks-organizacionales-estandarizan-automatizacion-de-equipo-hipotesis
+  priority: 0.9
+  status: open
+  created: '2026-12-05'
 - id: gap-13bdd479b1
   type: contradiction
   description: Unresolved contradiction between 'how-to-match-llm-patterns-adyacencia-al-brief-si-es-directa-no-tangencial'
@@ -2257,6 +2267,15 @@ _Updated 2026-12-04 — 1402 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-31'
+- id: gap-6c6c01b91c
+  type: open_question
+  description: Note 'critica-entrevistas-algoritmos-no-reflejan-valor' has decayed
+    — does it still hold?
+  related_notes:
+  - critica-entrevistas-algoritmos-no-reflejan-valor
+  priority: 0.7
+  status: open
+  created: '2026-12-05'
 - id: gap-4db2ce86e9
   type: open_question
   description: Note 'cs146s-cambio-hacia-comprension-de-repo-y-propuesta-de-cambio'
@@ -2806,6 +2825,15 @@ _Updated 2026-12-04 — 1402 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-26'
+- id: gap-28583c340b
+  type: open_question
+  description: Note 'mcp-servers-sin-changelog-legible' has decayed — does it still
+    hold?
+  related_notes:
+  - mcp-servers-sin-changelog-legible
+  priority: 0.7
+  status: open
+  created: '2026-12-05'
 - id: gap-0d1c4c4a7a
   type: open_question
   description: Note 'memoria-persistente-como-eje-de-agente-de-largo-horizonte' has
@@ -4307,6 +4335,15 @@ _Updated 2026-12-04 — 1402 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-09'
+- id: gap-36f7452a60
+  type: open_question
+  description: Note 'aplicar-evals-nlp-a-agentes-de-codigo-seria-extrapolacion' has
+    decayed — does it still hold?
+  related_notes:
+  - aplicar-evals-nlp-a-agentes-de-codigo-seria-extrapolacion
+  priority: 0.7
+  status: open
+  created: '2026-12-05'
 - id: gap-a96e447b59
   type: open_question
   description: Note 'argumento-ex-silentio-en-corpus-truncado' has decayed — does
@@ -7487,6 +7524,15 @@ _Updated 2026-12-04 — 1402 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-20'
+- id: gap-fbadd772fa
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-336-changelog-enterprise-sin-contenido-sobre-practica'
+    rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-336-changelog-enterprise-sin-contenido-sobre-practica
+  priority: 0.5
+  status: open
+  created: '2026-12-05'
 - id: gap-301ff0ed4a
   type: thin_evidence
   description: Note 'cluster-ai-coach-monkey-mind-sin-evidencia-de-practica-profesional'
@@ -7815,6 +7861,15 @@ _Updated 2026-12-04 — 1402 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-12'
+- id: gap-6738a7482a
+  type: thin_evidence
+  description: Note 'hooks-organizacionales-estandarizan-automatizacion-de-equipo-hipotesis'
+    rests on 1 source(s)
+  related_notes:
+  - hooks-organizacionales-estandarizan-automatizacion-de-equipo-hipotesis
+  priority: 0.5
+  status: open
+  created: '2026-12-05'
 - id: gap-08f1b2aefa
   type: thin_evidence
   description: Note 'how-to-match-llm-patterns-adyacencia-al-brief-no-demostrada'
@@ -9429,6 +9484,15 @@ _Updated 2026-12-04 — 1402 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-21'
+- id: gap-075e1511a0
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-336-singleton-changelog-engagement-cero' rests
+    on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-336-singleton-changelog-engagement-cero
+  priority: 0.5
+  status: open
+  created: '2026-12-05'
 - id: gap-2d41f963c4
   type: thin_evidence
   description: Note 'claude-fable-5-2-identificador-de-modelo-no-verificado' rests

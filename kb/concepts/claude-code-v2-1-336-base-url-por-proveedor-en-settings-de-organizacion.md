@@ -10,17 +10,19 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-04'
-updated: '2026-12-04'
+updated: '2026-12-05'
 sources:
 - a792ff06fb5ee890
 tags:
+- changelog
 - claude-code
-- release-notes
 - enterprise
 - multi-cloud
+- proveedores
+- release-notes
 base_confidence: 0.45
 half_life_days: 180
-last_reinforced: '2026-12-04'
+last_reinforced: '2026-12-05'
 provenance:
   scale: S
   query: null
@@ -30,15 +32,16 @@ links:
 ---
 
 ## What it is
-v2.1.336 añade soporte de base-URL para conexiones a Amazon Bedrock, Google Cloud's Agent Platform y Microsoft Foundry dentro de los settings gestionados por organización en el Enterprise Admin Console.
+La v2.1.336 añade soporte de base URL para conexiones a Amazon Bedrock, Mantle, Google Cloud Agent Platform y Microsoft Foundry en organizaciones gestionadas desde la Enterprise Admin Console.
 
 ## Evidence
-- v2.1.336 añade base-URL para Amazon Bedrock, Google Cloud's Agent Platform y Microsoft Foundry en settings gestionados por organización — source: a792ff06fb5ee890
+- La release añade soporte de base URL para conexiones a Amazon Bedrock, Mantle, Google Cloud Agent Platform y Microsoft Foundry en organizaciones gestionadas desde esa consola — source: a792ff06fb5ee890
+- El documento es únicamente una lista de cambios de versión, sin discusión de metodología ni gestión de equipos — source: a792ff06fb5ee890
 
 ## Why it matters
-Es una preocupación de ops/gobernanza para equipos que corren Claude Code detrás de identidad empresarial y multi-cloud, no de estimación, secuenciación ni docencia. No hay evidencia de que aplique a un dev solo o a un equipo chico.
+Centraliza la configuración de conexión a varios proveedores en el plano de la organización. Amplía la superficie de configuración: más proveedores implican más modos de fallo distintos por backend.
 
-Comparte release y marco enterprise con la nota de hooks/status line (relates_to).
+Comparte release y mecanismo (settings gestionados por organización) con los hooks y la status line de v2.1.336.
 
 ## Links
 - relates_to → [[claude-code-v2-1-336-hooks-y-status-line-gestionados-por-organizacion]]

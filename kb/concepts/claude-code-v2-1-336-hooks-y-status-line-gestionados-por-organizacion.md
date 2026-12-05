@@ -9,34 +9,43 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-04'
-updated: '2026-12-04'
+updated: '2026-12-05'
 sources:
 - a792ff06fb5ee890
 tags:
+- changelog
 - claude-code
-- release-notes
 - enterprise
+- hooks
+- release-notes
 base_confidence: 0.45
 half_life_days: 180
-last_reinforced: '2026-12-04'
+last_reinforced: '2026-12-05'
 provenance:
   scale: S
   query: null
 links:
 - to: claude-code-v2-1-331-code-mode-en-sesiones-de-terminal
   type: relates_to
+- to: claude-code-v2-1-336-base-url-por-proveedor-en-settings-de-organizacion
+  type: relates_to
+- to: changelog-de-release-como-senal-de-craft-y-tooling-no-de-practica-medida
+  type: supports
 ---
 
 ## What it is
-Claude Code v2.1.336 añade hooks y una status line gestionados a nivel de organización en los settings, incluidos hooks ya guardados en el Anthropic Enterprise Admin Console. Es plumbing de administración de producto, no una descripción de práctica de ingeniería.
+La release v2.1.336 de Claude Code permite que los hooks y la status line se apliquen desde una organización gestionada en la Enterprise Admin Console de Anthropic, incluidos hooks ya guardados en esa consola.
 
 ## Evidence
-- v2.1.336 añade hooks y status line gestionados por la organización en los settings de Claude Code, incluidos hooks ya guardados en el Anthropic Enterprise Admin Console — source: a792ff06fb5ee890
+- La release añade hooks y una línea de estado aplicados desde una organización gestionada en la Enterprise Admin Console, incluidos hooks ya guardados allí — source: a792ff06fb5ee890
+- El documento es únicamente una lista de cambios de versión (v2.1.336), sin discusión de metodología, docencia ni gestión de equipos — source: a792ff06fb5ee890
 
 ## Why it matters
-Un lead de equipo chico podría leer «hooks gestionados por la organización» como estandarización de guardrails de agente, pero el changelog no da guía de cómo hacerlo ni evidencia de efecto. La nota registra la capacidad y no la promueve a práctica.
+Desplaza la configuración de automatización del dev individual al plano organizacional: la política de hooks puede ser uniforme para todo el tenant. No es evidencia de práctica de equipo ni de cómo se decide esa política.
 
-Mismo release-train que v2.1.331 (relates_to); ambas notas son changelogs de la misma serie de Claude Code.
+Se relaciona con la otra capacidad enterprise de la misma release (base URL por proveedor) porque ambas mueven configuración al plano de la organización. Es un ejemplo de changelog de tooling, no de hallazgo sobre práctica medida.
 
 ## Links
 - relates_to → [[claude-code-v2-1-331-code-mode-en-sesiones-de-terminal]]
+- relates_to → [[claude-code-v2-1-336-base-url-por-proveedor-en-settings-de-organizacion]]
+- supports → [[changelog-de-release-como-senal-de-craft-y-tooling-no-de-practica-medida]]
