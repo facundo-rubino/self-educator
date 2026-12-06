@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-05 — 1409 entries, highest priority first._
+_Updated 2026-12-06 — 1416 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -1352,6 +1352,26 @@ _Updated 2026-12-05 — 1409 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-24'
+- id: gap-abd29c5792
+  type: contradiction
+  description: Unresolved contradiction between 'datasette-llm-0-2a0-alpha-y-release-autopublicado'
+    and 'datasette-llm-0-2a0-subcomando-datasette-llm'
+  related_notes:
+  - datasette-llm-0-2a0-alpha-y-release-autopublicado
+  - datasette-llm-0-2a0-subcomando-datasette-llm
+  priority: 0.9
+  status: open
+  created: '2026-12-06'
+- id: gap-c3e7932639
+  type: contradiction
+  description: Unresolved contradiction between 'datasette-llm-0-2a0-fuera-de-los-ejes-del-brief'
+    and 'datasette-llm-0-2a0-subcomando-datasette-llm'
+  related_notes:
+  - datasette-llm-0-2a0-fuera-de-los-ejes-del-brief
+  - datasette-llm-0-2a0-subcomando-datasette-llm
+  priority: 0.9
+  status: open
+  created: '2026-12-06'
 - id: gap-584d367458
   type: contradiction
   description: Unresolved contradiction between 'deuda-tecnica-como-puente-lexico-al-brief'
@@ -3877,6 +3897,15 @@ _Updated 2026-12-05 — 1409 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-13'
+- id: gap-e560e0f726
+  type: open_question
+  description: Note 'hooks-organizacionales-estandarizan-automatizacion-de-equipo-hipotesis'
+    has decayed — does it still hold?
+  related_notes:
+  - hooks-organizacionales-estandarizan-automatizacion-de-equipo-hipotesis
+  priority: 0.7
+  status: open
+  created: '2026-12-06'
 - id: gap-8b61eaf728
   type: open_question
   description: Note 'how-to-match-llm-patterns-dos-ejes-enunciados-sin-clases-de-problema'
@@ -5432,6 +5461,14 @@ _Updated 2026-12-05 — 1409 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-24'
+- id: gap-98ff982139
+  type: thin_evidence
+  description: Note 'datasette-agent-arrastra-datasette-llm-y-llm' rests on 1 source(s)
+  related_notes:
+  - datasette-agent-arrastra-datasette-llm-y-llm
+  priority: 0.5
+  status: open
+  created: '2026-12-06'
 - id: gap-b3c231fff3
   type: thin_evidence
   description: Note 'datasette-apps-0-4a0-enlace-por-fragmentos-y-schemes' rests on
@@ -5476,6 +5513,14 @@ _Updated 2026-12-05 — 1409 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-25'
+- id: gap-9c9ef744c0
+  type: thin_evidence
+  description: Note 'datasette-llm-0-2a0-subcomando-datasette-llm' rests on 1 source(s)
+  related_notes:
+  - datasette-llm-0-2a0-subcomando-datasette-llm
+  priority: 0.5
+  status: open
+  created: '2026-12-06'
 - id: gap-0b421471c5
   type: thin_evidence
   description: Note 'desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos'
@@ -9863,6 +9908,23 @@ _Updated 2026-12-05 — 1409 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-12'
+- id: gap-f9083c5ea4
+  type: thin_evidence
+  description: Note 'datasette-llm-0-2a0-alpha-y-release-autopublicado' rests on 1
+    source(s)
+  related_notes:
+  - datasette-llm-0-2a0-alpha-y-release-autopublicado
+  priority: 0.5
+  status: open
+  created: '2026-12-06'
+- id: gap-d7eb4aaaf0
+  type: thin_evidence
+  description: Note 'datasette-llm-0-2a0-fuera-de-los-ejes-del-brief' rests on 1 source(s)
+  related_notes:
+  - datasette-llm-0-2a0-fuera-de-los-ejes-del-brief
+  priority: 0.5
+  status: open
+  created: '2026-12-06'
 - id: gap-562a56b393
   type: thin_evidence
   description: Note 'decision-models-claim-sin-especificacion' rests on 1 source(s)

@@ -1,19 +1,19 @@
-# Brief — 2026-12-05
+# Brief — 2026-12-06
 
 ## Los titulares
 
-1. [v2.1.336](tag:github.com,2008:Repository/937253475/v2.1.336) — *IA y agentes en mi trabajo*
+1. [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [v2.1.336](tag:github.com,2008:Repository/937253475/v2.1.336)
+### [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)
 
-El clúster contiene un único documento: la nota de release v2.1.336 de Claude Code [a792ff06fb5ee890]
+A single RSS release note for datasette-llm 0.2a0 announces that the plugin now registers a `datasette llm` sub-command inside Datasette, exposing all standard LLM CLI commands (e.g
 
-<sub>fuentes: rss · confianza: 12%</sub>
+<sub>fuentes: rss · confianza: 30%</sub>
 
 ---
 
-<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 6 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
+<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 7 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
