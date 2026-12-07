@@ -1,7 +1,7 @@
 {
   "id": "sig-f87ad310b168",
   "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
-  "label": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "label": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
   "member_doc_ids": [
     "a62ec4cd6ec5f993"
   ],
@@ -12,12 +12,12 @@
   "theme": "ia-agentes",
   "scores": {
     "relevance": 0.3333,
-    "novelty": 0.3326,
+    "novelty": 0.0008,
     "corroboration": 0.5,
     "velocity": 0.5,
     "surprise": 0.5
   },
-  "aggregate_score": 0.3998,
+  "aggregate_score": 0.3169,
   "first_seen": "2026-12-05T23:57:34Z",
   "sources_count": 1,
   "status": "candidate",

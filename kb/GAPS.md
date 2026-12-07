@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-06 — 1416 entries, highest priority first._
+_Updated 2026-12-07 — 1432 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -862,6 +862,16 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-18'
+- id: gap-dc891cea6e
+  type: contradiction
+  description: Unresolved contradiction between 'llm-ui-smells-analogia-prosa-ui-como-coincidencia-lexica-no-demostrada'
+    and 'llm-ui-smells-tells-estilisticos-anunciados-sin-metodologia'
+  related_notes:
+  - llm-ui-smells-analogia-prosa-ui-como-coincidencia-lexica-no-demostrada
+  - llm-ui-smells-tells-estilisticos-anunciados-sin-metodologia
+  priority: 0.9
+  status: open
+  created: '2026-12-07'
 - id: gap-956c090b52
   type: contradiction
   description: Unresolved contradiction between 'documento-unico-sin-engagement-no-sostiene-claim-sobre-practica'
@@ -2350,6 +2360,15 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-24'
+- id: gap-2e71246a1b
+  type: open_question
+  description: Note 'datasette-agent-arrastra-datasette-llm-y-llm' has decayed — does
+    it still hold?
+  related_notes:
+  - datasette-agent-arrastra-datasette-llm-y-llm
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
 - id: gap-ee7d2d2f4e
   type: open_question
   description: Note 'datasette-charts-0-2a0-integracion-con-datasette-agent' has decayed
@@ -2377,6 +2396,15 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-24'
+- id: gap-1f7e25e51e
+  type: open_question
+  description: Note 'datasette-llm-0-2a0-subcomando-datasette-llm' has decayed — does
+    it still hold?
+  related_notes:
+  - datasette-llm-0-2a0-subcomando-datasette-llm
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
 - id: gap-24f7ea8518
   type: open_question
   description: Note 'declaracion-conjunta-post-quantum-crypto-migracion-urgente' has
@@ -2809,6 +2837,15 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-20'
+- id: gap-5c8674a1b3
+  type: open_question
+  description: Note 'llm-ui-smells-tells-estilisticos-anunciados-sin-metodologia'
+    has decayed — does it still hold?
+  related_notes:
+  - llm-ui-smells-tells-estilisticos-anunciados-sin-metodologia
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
 - id: gap-9e6e09f4aa
   type: open_question
   description: Note 'llms-en-contribuciones-foss-mitigacion-de-dano-como-recomendacion'
@@ -3474,6 +3511,15 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-07'
+- id: gap-1eb6ed7db3
+  type: open_question
+  description: Note 'system-prompt-como-artefacto-de-ingenieria' has decayed — does
+    it still hold?
+  related_notes:
+  - system-prompt-como-artefacto-de-ingenieria
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
 - id: gap-eb34a0ce9c
   type: open_question
   description: Note 'system-prompt-modular-como-ejemplo-ensenable-de-separacion-de-concerns'
@@ -4004,6 +4050,15 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-01'
+- id: gap-d2a9b80781
+  type: open_question
+  description: Note 'llm-ui-smells-analogia-prosa-ui-como-coincidencia-lexica-no-demostrada'
+    has decayed — does it still hold?
+  related_notes:
+  - llm-ui-smells-analogia-prosa-ui-como-coincidencia-lexica-no-demostrada
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
 - id: gap-b640ba2b7f
   type: open_question
   description: Note 'mcp-cadencia-date-versioned-descartada-para-brief' has decayed
@@ -4625,6 +4680,42 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-05'
+- id: gap-571187ddf4
+  type: open_question
+  description: Note 'llm-ui-smells-cadena-de-evidencia-puntero-a-gist-externo' has
+    decayed — does it still hold?
+  related_notes:
+  - llm-ui-smells-cadena-de-evidencia-puntero-a-gist-externo
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
+- id: gap-66645fd0dd
+  type: open_question
+  description: Note 'llm-ui-smells-fuera-de-los-ejes-del-brief-agentes-liderazgo-docencia'
+    has decayed — does it still hold?
+  related_notes:
+  - llm-ui-smells-fuera-de-los-ejes-del-brief-agentes-liderazgo-docencia
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
+- id: gap-cba7ab9379
+  type: open_question
+  description: Note 'llm-ui-smells-sin-linea-base-humana-como-heuristica-no-defecto'
+    has decayed — does it still hold?
+  related_notes:
+  - llm-ui-smells-sin-linea-base-humana-como-heuristica-no-defecto
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
+- id: gap-5c2d8f9f8f
+  type: open_question
+  description: Note 'llm-ui-smells-truncamiento-impide-enumerar-la-lista-completa'
+    has decayed — does it still hold?
+  related_notes:
+  - llm-ui-smells-truncamiento-impide-enumerar-la-lista-completa
+  priority: 0.7
+  status: open
+  created: '2026-12-07'
 - id: gap-ce0478b954
   type: open_question
   description: Note 'mcp-release-stubs-como-artefacto-de-feed' has decayed — does
@@ -6044,6 +6135,15 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-20'
+- id: gap-3274b95a3b
+  type: thin_evidence
+  description: Note 'llm-ui-smells-tells-estilisticos-anunciados-sin-metodologia'
+    rests on 1 source(s)
+  related_notes:
+  - llm-ui-smells-tells-estilisticos-anunciados-sin-metodologia
+  priority: 0.5
+  status: open
+  created: '2026-12-07'
 - id: gap-f4559a4c7f
   type: thin_evidence
   description: Note 'llms-en-contribuciones-foss-mitigacion-de-dano-como-recomendacion'
@@ -8110,6 +8210,15 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-20'
+- id: gap-7dcc0d0bbb
+  type: thin_evidence
+  description: Note 'llm-ui-smells-analogia-prosa-ui-como-coincidencia-lexica-no-demostrada'
+    rests on 1 source(s)
+  related_notes:
+  - llm-ui-smells-analogia-prosa-ui-como-coincidencia-lexica-no-demostrada
+  priority: 0.5
+  status: open
+  created: '2026-12-07'
 - id: gap-7df4a961f9
   type: thin_evidence
   description: Note 'memoria-persistente-para-progreso-de-alumnos-hipotesis-sin-fe'
@@ -11035,6 +11144,42 @@ _Updated 2026-12-06 — 1416 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-20'
+- id: gap-7ba18f24f0
+  type: thin_evidence
+  description: Note 'llm-ui-smells-cadena-de-evidencia-puntero-a-gist-externo' rests
+    on 1 source(s)
+  related_notes:
+  - llm-ui-smells-cadena-de-evidencia-puntero-a-gist-externo
+  priority: 0.5
+  status: open
+  created: '2026-12-07'
+- id: gap-ae9073c2a5
+  type: thin_evidence
+  description: Note 'llm-ui-smells-fuera-de-los-ejes-del-brief-agentes-liderazgo-docencia'
+    rests on 1 source(s)
+  related_notes:
+  - llm-ui-smells-fuera-de-los-ejes-del-brief-agentes-liderazgo-docencia
+  priority: 0.5
+  status: open
+  created: '2026-12-07'
+- id: gap-3e1a3435e2
+  type: thin_evidence
+  description: Note 'llm-ui-smells-sin-linea-base-humana-como-heuristica-no-defecto'
+    rests on 1 source(s)
+  related_notes:
+  - llm-ui-smells-sin-linea-base-humana-como-heuristica-no-defecto
+  priority: 0.5
+  status: open
+  created: '2026-12-07'
+- id: gap-0043499364
+  type: thin_evidence
+  description: Note 'llm-ui-smells-truncamiento-impide-enumerar-la-lista-completa'
+    rests on 1 source(s)
+  related_notes:
+  - llm-ui-smells-truncamiento-impide-enumerar-la-lista-completa
+  priority: 0.5
+  status: open
+  created: '2026-12-07'
 - id: gap-1e9be2336e
   type: thin_evidence
   description: Note 'loop-de-voz-riesgos-de-privacidad-latencia-y-coste-no-declarados'

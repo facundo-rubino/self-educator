@@ -1,19 +1,19 @@
-# Brief — 2026-12-06
+# Brief — 2026-12-07
 
 ## Los titulares
 
-1. [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/) — *IA y agentes en mi trabajo*
+1. [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)
+### [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
 
-A single RSS release note for datasette-llm 0.2a0 announces that the plugin now registers a `datasette llm` sub-command inside Datasette, exposing all standard LLM CLI commands (e.g
+The single document in this cluster is a short pointer post flagging a recurring critique: LLM-generated UI design has recognizable stylistic 'tells' analogous to the well-known tells of LLM-generated prose (e.g., 'wort…
 
-<sub>fuentes: rss · confianza: 30%</sub>
+<sub>fuentes: rss · confianza: 12%</sub>
 
 ---
 
-<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 7 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
+<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 6 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
