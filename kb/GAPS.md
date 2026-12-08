@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-07 — 1432 entries, highest priority first._
+_Updated 2026-12-08 — 1443 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2063,6 +2063,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-15'
+- id: gap-7e69ff709d
+  type: open_question
+  description: Note 'ai-que-promedia-y-necesita-irritantes-humanos-contexto-de-craft'
+    has decayed — does it still hold?
+  related_notes:
+  - ai-que-promedia-y-necesita-irritantes-humanos-contexto-de-craft
+  priority: 0.7
+  status: open
+  created: '2026-12-08'
 - id: gap-cb73e785fd
   type: open_question
   description: Note 'aie-code-conferencia-de-agentes-de-codigo-como-categoria-nombrada'
@@ -2882,6 +2891,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-26'
+- id: gap-da947ce902
+  type: open_question
+  description: Note 'mcp-roster-de-paquetes-varia-entre-releases' has decayed — does
+    it still hold?
+  related_notes:
+  - mcp-roster-de-paquetes-varia-entre-releases
+  priority: 0.7
+  status: open
+  created: '2026-12-08'
 - id: gap-28583c340b
   type: open_question
   description: Note 'mcp-servers-sin-changelog-legible' has decayed — does it still
@@ -2891,6 +2909,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-05'
+- id: gap-c7b1e041cb
+  type: open_question
+  description: Note 'mcp-servers-versionado-por-fecha' has decayed — does it still
+    hold?
+  related_notes:
+  - mcp-servers-versionado-por-fecha
+  priority: 0.7
+  status: open
+  created: '2026-12-08'
 - id: gap-0d1c4c4a7a
   type: open_question
   description: Note 'memoria-persistente-como-eje-de-agente-de-largo-horizonte' has
@@ -2954,6 +2981,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-26'
+- id: gap-bd8e7b36a0
+  type: open_question
+  description: Note 'normas-de-uso-de-ia-como-obligacion-mutua-y-escucha' has decayed
+    — does it still hold?
+  related_notes:
+  - normas-de-uso-de-ia-como-obligacion-mutua-y-escucha
+  priority: 0.7
+  status: open
+  created: '2026-12-08'
 - id: gap-0060499a79
   type: open_question
   description: Note 'octoverse-2026-220m-prs-mes-anuncio-en-github-universe' has decayed
@@ -3071,6 +3107,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-28'
+- id: gap-81385e9a98
+  type: open_question
+  description: Note 'six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee' has
+    decayed — does it still hold?
+  related_notes:
+  - six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee
+  priority: 0.7
+  status: open
+  created: '2026-12-08'
 - id: gap-bf39d8dc6c
   type: open_question
   description: Note 'stack-de-ai-coach-voz-a-voz-ensamblado' has decayed — does it
@@ -4041,6 +4086,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-08'
+- id: gap-8c316bb301
+  type: open_question
+  description: Note 'lectura-accionable-proteger-juicio-al-adoptar-agentes' has decayed
+    — does it still hold?
+  related_notes:
+  - lectura-accionable-proteger-juicio-al-adoptar-agentes
+  priority: 0.7
+  status: open
+  created: '2026-12-08'
 - id: gap-3bccdfd6b2
   type: open_question
   description: Note 'llm-assisted-software-work-hilo-fino-y-disputado-en-cluster-heterogeneo'
@@ -4770,6 +4824,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-02'
+- id: gap-6c13f302fe
+  type: open_question
+  description: Note 'openai-incidente-hacking-agentes-como-contrapeso-a-adopcion'
+    has decayed — does it still hold?
+  related_notes:
+  - openai-incidente-hacking-agentes-como-contrapeso-a-adopcion
+  priority: 0.7
+  status: open
+  created: '2026-12-08'
 - id: gap-95877d1d52
   type: open_question
   description: Note 'opus-5-5-en-blurb-de-podcast-dato-sin-verificar' has decayed
@@ -6965,6 +7028,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-20'
+- id: gap-84640e07da
+  type: thin_evidence
+  description: Note 'discurso-publico-sobre-ia-no-es-evidencia-de-practica-con-agentes'
+    rests on 1 source(s)
+  related_notes:
+  - discurso-publico-sobre-ia-no-es-evidencia-de-practica-con-agentes
+  priority: 0.5
+  status: open
+  created: '2026-12-08'
 - id: gap-7da7a4a99d
   type: thin_evidence
   description: Note 'donacion-mcp-aaif-como-patron-de-estandarizacion' rests on 1
@@ -7714,6 +7786,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-21'
+- id: gap-3af63f9903
+  type: thin_evidence
+  description: Note 'cluster-open-source-ai-without-jensen-heterogeneo-discurso-ia'
+    rests on 1 source(s)
+  related_notes:
+  - cluster-open-source-ai-without-jensen-heterogeneo-discurso-ia
+  priority: 0.5
+  status: open
+  created: '2026-12-08'
 - id: gap-67e0fe763c
   type: thin_evidence
   description: Note 'codex-modos-de-interaccion-no-evidencia-de-estimacion-y-secuenciacion'
@@ -8201,6 +8282,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-21'
+- id: gap-8c6e996515
+  type: thin_evidence
+  description: Note 'lectura-accionable-proteger-juicio-al-adoptar-agentes' rests
+    on 1 source(s)
+  related_notes:
+  - lectura-accionable-proteger-juicio-al-adoptar-agentes
+  priority: 0.5
+  status: open
+  created: '2026-12-08'
 - id: gap-2146cd7bb6
   type: thin_evidence
   description: Note 'llm-tools-datasette-0-1-1-fuera-de-los-ejes-del-brief' rests
@@ -9717,6 +9807,15 @@ _Updated 2026-12-07 — 1432 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-18'
+- id: gap-6901c9e049
+  type: thin_evidence
+  description: Note 'cluster-open-source-ai-without-jensen-novelty-cero-engagement-cero'
+    rests on 1 source(s)
+  related_notes:
+  - cluster-open-source-ai-without-jensen-novelty-cero-engagement-cero
+  priority: 0.5
+  status: open
+  created: '2026-12-08'
 - id: gap-d9787879f6
   type: thin_evidence
   description: Note 'cluster-php-security-heterogeneo-mismatch-de-topico' rests on

@@ -1,18 +1,18 @@
-# Brief — 2026-12-07
+# Brief — 2026-12-08
 
 ## Los titulares
 
-1. [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) — *IA y agentes en mi trabajo*
+1. [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
+### [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen)
 
-The single document in this cluster is a short pointer post flagging a recurring critique: LLM-generated UI design has recognizable stylistic 'tells' analogous to the well-known tells of LLM-generated prose (e.g., 'wort…
+This cluster is not about the brief's core topic (AI agents for coding/management/teaching, technical leadership, software craft, productivity)
 
-<sub>fuentes: rss · confianza: 12%</sub>
+<sub>fuentes: rss · confianza: 8% · en el KB: `ai-que-promedia-y-necesita-irritantes-humanos-contexto-de-craft`, `cluster-open-source-ai-without-jensen-heterogeneo-discurso-ia`, `cluster-open-source-ai-without-jensen-novelty-cero-engagement-cero`, `discurso-publico-sobre-ia-no-es-evidencia-de-practica-con-agentes`, `lectura-accionable-proteger-juicio-al-adoptar-agentes`, `normas-de-uso-de-ia-como-obligacion-mutua-y-escucha`, `six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee`</sub>
 
 ---
 
