@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-08 — 1443 entries, highest priority first._
+_Updated 2026-12-09 — 1457 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -862,6 +862,16 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-18'
+- id: gap-7fd6387592
+  type: contradiction
+  description: Unresolved contradiction between 'agentic-commerce-fuera-de-los-ejes-del-brief'
+    and 'implicacion-para-lideres-presupuesto-y-autorizacion-de-gasto-como-primitiva-de-diseno'
+  related_notes:
+  - agentic-commerce-fuera-de-los-ejes-del-brief
+  - implicacion-para-lideres-presupuesto-y-autorizacion-de-gasto-como-primitiva-de-diseno
+  priority: 0.9
+  status: open
+  created: '2026-12-09'
 - id: gap-dc891cea6e
   type: contradiction
   description: Unresolved contradiction between 'llm-ui-smells-analogia-prosa-ui-como-coincidencia-lexica-no-demostrada'
@@ -2018,6 +2028,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-20'
+- id: gap-8eb2168fa3
+  type: open_question
+  description: Note 'agentic-commerce-escenario-de-agente-comprando-scraper-por-resultado'
+    has decayed — does it still hold?
+  related_notes:
+  - agentic-commerce-escenario-de-agente-comprando-scraper-por-resultado
+  priority: 0.7
+  status: open
+  created: '2026-12-09'
 - id: gap-97e3dec6d7
   type: open_question
   description: Note 'ai-coach-como-herramienta-de-foco-no-de-liderazgo' has decayed
@@ -2306,6 +2325,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-31'
+- id: gap-0ad5945254
+  type: open_question
+  description: Note 'coste-desconocido-hasta-ejecutar-como-problema-de-presupuesto-de-agente'
+    has decayed — does it still hold?
+  related_notes:
+  - coste-desconocido-hasta-ejecutar-como-problema-de-presupuesto-de-agente
+  priority: 0.7
+  status: open
+  created: '2026-12-09'
 - id: gap-6c6c01b91c
   type: open_question
   description: Note 'critica-entrevistas-algoritmos-no-reflejan-valor' has decayed
@@ -3610,6 +3638,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-7dd3e7b283
+  type: open_question
+  description: Note 'jan-curn-ceo-de-apify-vendor-de-scraping-por-resultado' has decayed
+    — does it still hold?
+  related_notes:
+  - jan-curn-ceo-de-apify-vendor-de-scraping-por-resultado
+  priority: 0.7
+  status: open
+  created: '2026-12-09'
 - id: gap-91db97f7a5
   type: open_question
   description: Note 'legora-cto-jacob-lauritzen-legal-ai' has decayed — does it still
@@ -4068,6 +4105,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-22'
+- id: gap-59b523fdb9
+  type: open_question
+  description: Note 'implicacion-para-lideres-presupuesto-y-autorizacion-de-gasto-como-primitiva-de-diseno'
+    has decayed — does it still hold?
+  related_notes:
+  - implicacion-para-lideres-presupuesto-y-autorizacion-de-gasto-como-primitiva-de-diseno
+  priority: 0.7
+  status: open
+  created: '2026-12-09'
 - id: gap-dba30510b5
   type: open_question
   description: Note 'interaccion-juez-humano-llm-as-a-judge-sin-mecanismo-ingerido'
@@ -4086,6 +4132,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-08'
+- id: gap-61b69151c6
+  type: open_question
+  description: Note 'la-ausencia-de-conexion-con-el-brief-es-artefacto-de-muestreo'
+    has decayed — does it still hold?
+  related_notes:
+  - la-ausencia-de-conexion-con-el-brief-es-artefacto-de-muestreo
+  priority: 0.7
+  status: open
+  created: '2026-12-09'
 - id: gap-8c316bb301
   type: open_question
   description: Note 'lectura-accionable-proteger-juicio-al-adoptar-agentes' has decayed
@@ -5100,6 +5155,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-20'
+- id: gap-2557b3028d
+  type: thin_evidence
+  description: Note 'agentic-commerce-escenario-de-agente-comprando-scraper-por-resultado'
+    rests on 1 source(s)
+  related_notes:
+  - agentic-commerce-escenario-de-agente-comprando-scraper-por-resultado
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
 - id: gap-86815a38f2
   type: thin_evidence
   description: Note 'ai-coach-como-herramienta-de-foco-no-de-liderazgo' rests on 1
@@ -5521,6 +5585,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-14'
+- id: gap-00f2c2ca9b
+  type: thin_evidence
+  description: Note 'coste-desconocido-hasta-ejecutar-como-problema-de-presupuesto-de-agente'
+    rests on 1 source(s)
+  related_notes:
+  - coste-desconocido-hasta-ejecutar-como-problema-de-presupuesto-de-agente
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
 - id: gap-9fabc52d6f
   type: thin_evidence
   description: Note 'critica-a-laboratorios-como-demanda-de-rendicion-de-cuentas'
@@ -7125,6 +7198,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-05'
+- id: gap-a6d5665454
+  type: thin_evidence
+  description: Note 'framing-de-vendor-como-fuente-de-problema-no-de-evidencia-de-mercado'
+    rests on 1 source(s)
+  related_notes:
+  - framing-de-vendor-como-fuente-de-problema-no-de-evidencia-de-mercado
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
 - id: gap-a621584ce8
   type: thin_evidence
   description: Note 'gate-de-cobertura-tematica-en-el-filtro-determinista' rests on
@@ -7438,6 +7520,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
+- id: gap-002e8f7d4b
+  type: thin_evidence
+  description: Note 'jan-curn-ceo-de-apify-vendor-de-scraping-por-resultado' rests
+    on 1 source(s)
+  related_notes:
+  - jan-curn-ceo-de-apify-vendor-de-scraping-por-resultado
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
 - id: gap-4d58e591d5
   type: thin_evidence
   description: Note 'legora-cto-jacob-lauritzen-legal-ai' rests on 1 source(s)
@@ -8212,6 +8303,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-21'
+- id: gap-0ee84aa420
+  type: thin_evidence
+  description: Note 'implicacion-para-lideres-presupuesto-y-autorizacion-de-gasto-como-primitiva-de-diseno'
+    rests on 1 source(s)
+  related_notes:
+  - implicacion-para-lideres-presupuesto-y-autorizacion-de-gasto-como-primitiva-de-diseno
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
 - id: gap-6100f10d9c
   type: thin_evidence
   description: Note 'interaccion-juez-humano-llm-as-a-judge-sin-mecanismo-ingerido'
@@ -9095,6 +9195,23 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-23'
+- id: gap-4b94c2860c
+  type: thin_evidence
+  description: Note 'agentic-commerce-cluster-de-un-documento-engagement-cero' rests
+    on 1 source(s)
+  related_notes:
+  - agentic-commerce-cluster-de-un-documento-engagement-cero
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
+- id: gap-25bd5818d7
+  type: thin_evidence
+  description: Note 'agentic-commerce-fuera-de-los-ejes-del-brief' rests on 1 source(s)
+  related_notes:
+  - agentic-commerce-fuera-de-los-ejes-del-brief
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
 - id: gap-c0997e6200
   type: thin_evidence
   description: Note 'ai-coach-anuncio-de-proyecto-personal-no-es-evidencia-de-practica'
@@ -9930,6 +10047,15 @@ _Updated 2026-12-08 — 1443 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-07'
+- id: gap-4b9bb04e3c
+  type: thin_evidence
+  description: Note 'confundir-escenario-construido-con-evidencia-de-practica-de-agentes'
+    rests on 1 source(s)
+  related_notes:
+  - confundir-escenario-construido-con-evidencia-de-practica-de-agentes
+  priority: 0.5
+  status: open
+  created: '2026-12-09'
 - id: gap-9b8e7bf012
   type: thin_evidence
   description: Note 'construido-vs-funcionando-en-produccion-truismo-no-explica-recelo-agentico'

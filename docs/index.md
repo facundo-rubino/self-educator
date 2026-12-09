@@ -1,18 +1,18 @@
-# Brief — 2026-12-08
+# Brief — 2026-12-09
 
 ## Los titulares
 
-1. [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen) — *IA y agentes en mi trabajo*
+1. [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify/) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen)
+### [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify/)
 
-This cluster is not about the brief's core topic (AI agents for coding/management/teaching, technical leadership, software craft, productivity)
+The cluster contains a single low-engagement RSS document [a9e670a733fcbecd]: a podcast/blog post featuring Jan Čurn, CEO of Apify, framing 'agentic commerce' through a concrete scenario — an AI agent that must purchase…
 
-<sub>fuentes: rss · confianza: 8% · en el KB: `ai-que-promedia-y-necesita-irritantes-humanos-contexto-de-craft`, `cluster-open-source-ai-without-jensen-heterogeneo-discurso-ia`, `cluster-open-source-ai-without-jensen-novelty-cero-engagement-cero`, `discurso-publico-sobre-ia-no-es-evidencia-de-practica-con-agentes`, `lectura-accionable-proteger-juicio-al-adoptar-agentes`, `normas-de-uso-de-ia-como-obligacion-mutua-y-escucha`, `six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee`</sub>
+<sub>fuentes: rss · confianza: 7%</sub>
 
 ---
 
