@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-09 — 1457 entries, highest priority first._
+_Updated 2026-12-10 — 1471 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -392,6 +392,16 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-19'
+- id: gap-003d397f4f
+  type: contradiction
+  description: Unresolved contradiction between 'local-llm-impresion-de-good-now-sin-medicion'
+    and 'local-llm-tooling-maturity-inferencia-desde-un-plugin'
+  related_notes:
+  - local-llm-impresion-de-good-now-sin-medicion
+  - local-llm-tooling-maturity-inferencia-desde-un-plugin
+  priority: 0.9
+  status: open
+  created: '2026-12-10'
 - id: gap-1161b031dc
   type: contradiction
   description: Unresolved contradiction between 'mcp-serie-2025-11-a-2026-8-cadencia-de-alta-frecuencia'
@@ -1682,6 +1692,16 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-16'
+- id: gap-24c1e34e61
+  type: contradiction
+  description: Unresolved contradiction between 'modelos-locales-en-hardware-de-consumo-2022-m2-64gb'
+    and 'modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos'
+  related_notes:
+  - modelos-locales-en-hardware-de-consumo-2022-m2-64gb
+  - modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos
+  priority: 0.9
+  status: open
+  created: '2026-12-10'
 - id: gap-aa7c527132
   type: contradiction
   description: Unresolved contradiction between 'ai-coach-voz-a-voz-ensamblado-de-servicios'
@@ -4168,6 +4188,15 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-07'
+- id: gap-795720cf40
+  type: open_question
+  description: Note 'local-llm-como-sandbox-docencia-hipotesis-sin-evidencia' has
+    decayed — does it still hold?
+  related_notes:
+  - local-llm-como-sandbox-docencia-hipotesis-sin-evidencia
+  priority: 0.7
+  status: open
+  created: '2026-12-10'
 - id: gap-b640ba2b7f
   type: open_question
   description: Note 'mcp-cadencia-date-versioned-descartada-para-brief' has decayed
@@ -4735,6 +4764,15 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-03'
+- id: gap-1d3a72f5b3
+  type: open_question
+  description: Note 'how-to-match-llm-patterns-ejes-binarios-riesgo-de-sobresimplificacion'
+    has decayed — does it still hold?
+  related_notes:
+  - how-to-match-llm-patterns-ejes-binarios-riesgo-de-sobresimplificacion
+  priority: 0.7
+  status: open
+  created: '2026-12-10'
 - id: gap-980a0ce7c1
   type: open_question
   description: Note 'humildad-condicionada-por-audiencia-y-apuestas' has decayed —
@@ -5740,6 +5778,14 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-25'
+- id: gap-334793d394
+  type: thin_evidence
+  description: Note 'datasette-llama-server-plugin' rests on 1 source(s)
+  related_notes:
+  - datasette-llama-server-plugin
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-9c9ef744c0
   type: thin_evidence
   description: Note 'datasette-llm-0-2a0-subcomando-datasette-llm' rests on 1 source(s)
@@ -6324,6 +6370,23 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-21'
+- id: gap-26081d7976
+  type: thin_evidence
+  description: Note 'local-llm-impresion-de-good-now-sin-medicion' rests on 1 source(s)
+  related_notes:
+  - local-llm-impresion-de-good-now-sin-medicion
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
+- id: gap-127a3bde01
+  type: thin_evidence
+  description: Note 'local-llm-sin-api-hospedada-como-capacidad-concreta' rests on
+    1 source(s)
+  related_notes:
+  - local-llm-sin-api-hospedada-como-capacidad-concreta
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-ff36976c5f
   type: thin_evidence
   description: Note 'mantenimiento-sigue-costoso-electron-app' rests on 1 source(s)
@@ -6432,6 +6495,15 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-26'
+- id: gap-c0876b5b1f
+  type: thin_evidence
+  description: Note 'modelos-locales-en-hardware-de-consumo-2022-m2-64gb' rests on
+    1 source(s)
+  related_notes:
+  - modelos-locales-en-hardware-de-consumo-2022-m2-64gb
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-520c4bbc59
   type: thin_evidence
   description: Note 'monkey-mind-como-encuadre-de-productividad-personal' rests on
@@ -7243,6 +7315,24 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-22'
+- id: gap-bc059cef87
+  type: thin_evidence
+  description: Note 'local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas' rests
+    on 1 source(s)
+  related_notes:
+  - local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
+- id: gap-8acf69a030
+  type: thin_evidence
+  description: Note 'local-llm-compatible-openai-como-punto-de-integracion-de-harnesses'
+    rests on 1 source(s)
+  related_notes:
+  - local-llm-compatible-openai-como-punto-de-integracion-de-harnesses
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-4d7c1434d0
   type: thin_evidence
   description: Note 'mas-proveedores-frontera-presionan-revision-de-herramientas-del-equipo'
@@ -7921,6 +8011,15 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-30'
+- id: gap-93480adefa
+  type: thin_evidence
+  description: Note 'convergencia-openai-compatible-inferencia-de-dos-documentos'
+    rests on 1 source(s)
+  related_notes:
+  - convergencia-openai-compatible-inferencia-de-dos-documentos
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-f388a4cd59
   type: thin_evidence
   description: Note 'corte-de-precios-llm-80-por-ciento-pregunta-sin-evidencia' rests
@@ -8409,6 +8508,15 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-07'
+- id: gap-01b2524023
+  type: thin_evidence
+  description: Note 'local-llm-como-sandbox-docencia-hipotesis-sin-evidencia' rests
+    on 1 source(s)
+  related_notes:
+  - local-llm-como-sandbox-docencia-hipotesis-sin-evidencia
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-7df4a961f9
   type: thin_evidence
   description: Note 'memoria-persistente-para-progreso-de-alumnos-hipotesis-sin-fe'
@@ -11539,6 +11647,15 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-06'
+- id: gap-6d0bf4d0aa
+  type: thin_evidence
+  description: Note 'modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos' rests
+    on 1 source(s)
+  related_notes:
+  - modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-7b1cf78427
   type: thin_evidence
   description: Note 'monkey-mind-sin-contenido-ingerido' rests on 1 source(s)
@@ -11699,6 +11816,15 @@ _Updated 2026-12-09 — 1457 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
+- id: gap-e9c7540237
+  type: thin_evidence
+  description: Note 'nombres-de-modelo-qwen-3-5-y-qwen-4-posible-desalineacion-de-version'
+    rests on 1 source(s)
+  related_notes:
+  - nombres-de-modelo-qwen-3-5-y-qwen-4-posible-desalineacion-de-version
+  priority: 0.5
+  status: open
+  created: '2026-12-10'
 - id: gap-4d254038e4
   type: thin_evidence
   description: Note 'novedad-de-una-cola-larga-no-es-evidencia-de-practica' rests
