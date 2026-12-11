@@ -9,18 +9,20 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-10'
-updated: '2026-12-10'
+updated: '2026-12-11'
 sources:
 - d985f93e1c9cf96c
 tags:
+- advent-day-9
 - datasette
 - llama-cpp
+- llama.cpp
 - local-llm
 - plugin
-- advent-day-9
+- plugins
 base_confidence: 0.5
 half_life_days: 180
-last_reinforced: '2026-12-10'
+last_reinforced: '2026-12-11'
 provenance:
   scale: S
   query: null
@@ -31,21 +33,30 @@ links:
   type: supports
 - to: datasette-llama-server-single-author-sin-benchmarks
   type: relates_to
+- to: local-llm-sin-api-hospedada-como-capacidad-concreta
+  type: relates_to
+- to: datasette-llama-server-mac-bundle-uvx-un-comando
+  type: relates_to
+- to: datasette-llama-server-single-author-sin-benchmarks
+  type: contradicts
 ---
 
 ## What it is
-Plugin de Datasette que lanza un subproceso `llama-server` de llama.cpp para servir modelos locales, promptables a través de Datasette Agent. El mecanismo concreto — subproceso + superficie de agente existente — es lo verificable del ítem.
+`datasette-llama-server` es un plugin de Datasette que arranca un subproceso `llama-server` de llama.cpp y expone los modelos locales como modelos promptables a través de Datasette Agent. El demo corre Qwen 3.5 4B (2.7 GB) y un 35B-A3B (~58 GB) localmente. Elimina la necesidad de una API remota de LLM para analizar datos y construir apps pequeñas.
 
 ## Evidence
-- datasette-llama-server corre `llama-server` como subproceso y lo hace promptable desde Datasette Agent — source: d985f93e1c9cf96c
-- El demo sirve un modelo chico y uno grande con el mismo plugin — source: d985f93e1c9cf96c
+- El plugin arranca un subproceso `llama-server` de llama.cpp para servir modelos locales consultables vía Datasette Agent — source: d985f93e1c9cf96c
+- El demo usa Qwen 3.5 4B (2.7 GB) y Qwen 4 35B-A3B (58 GB) para analizar datos y construir apps — source: d985f93e1c9cf96c
 
 ## Why it matters
-Es un punto de integración, no un modelo nuevo: un harness de agente ya existente apunta a un servidor local compatible. Eso es lo que envejece lento frente a los nombres de modelo citados.
+Para un dev que lidera proyectos, permite prototipar análisis de datos asistido por agente y apps internas pequeñas sin claves de API, sin coste por token y sin egreso de datos. La existencia de un tier de 2.7 GB y uno de ~58 GB marca expectativas de hardware: el primero es alcanzable en un portátil típico, el segundo no.
 
-Se apoya en el ecosistema Datasette Agent/datasette-llm ya compilado: el plugin añade un backend local a una cadena de plugins existente, no un producto aislado.
+Se relaciona con `local-llm-sin-api-hospedada-como-capacidad-concreta` porque el ensamblado concreto confirma esa capacidad de forma operativa. Se vincula con `datasette-llama-server-mac-bundle-uvx-un-comando` como la pieza de empaquetado del mismo demo. Contradice a `datasette-llama-server-single-author-sin-benchmarks`: no hay latencia, throughput ni accuracy reportados, así que «promptable» está afirmado, no demostrado.
 
 ## Links
 - relates_to → [[datasette-agent-arrastra-datasette-llm-y-llm]]
 - supports → [[local-llm-sin-api-hospedada-como-capacidad-concreta]]
 - relates_to → [[datasette-llama-server-single-author-sin-benchmarks]]
+- relates_to → [[local-llm-sin-api-hospedada-como-capacidad-concreta]]
+- relates_to → [[datasette-llama-server-mac-bundle-uvx-un-comando]]
+- contradicts → [[datasette-llama-server-single-author-sin-benchmarks]]

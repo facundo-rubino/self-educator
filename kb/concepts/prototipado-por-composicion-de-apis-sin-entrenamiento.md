@@ -9,9 +9,11 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-09-22'
-updated: '2026-10-08'
+updated: '2026-12-11'
 sources:
+- 193b34dce4625083
 - 49140f9d5133d3c7
+- d985f93e1c9cf96c
 tags:
 - agentes
 - apis
@@ -20,7 +22,7 @@ tags:
 - prototipado
 base_confidence: 0.3
 half_life_days: 180
-last_reinforced: '2026-10-08'
+last_reinforced: '2026-12-11'
 provenance:
   scale: XL
   query: null
@@ -37,18 +39,23 @@ links:
   type: supports
 - to: ai-coach-voz-a-voz-ensamblado-de-servicios
   type: derived_from
+- to: datasette-llama-server-plugin
+  type: supports
+- to: composicion-de-servicios-de-catalogo-no-es-practica-de-ingenieria-demostrada
+  type: contradicts
 ---
 
 ## What it is
-Construir un sistema de agentes encadenando servicios ya existentes —STT, TTS, un LLM, telefonía— en lugar de entrenar o ajustar un modelo. El caso del clúster es un coach de voz armado enteramente con componentes preexistentes y componibles.
+El valor del artefacto es de composición: piezas preexistentes (llama.cpp, Datasette, un plugin de agente) se ensamblan en un subproceso envoltorio más un binario empaquetado. No hay entrenamiento de modelos ni investigación nueva; es integración y empaquetado.
 
 ## Evidence
-- El stack del AI coach del clúster son cuatro servicios preexistentes y componibles, no modelos nuevos — source: 49140f9d5133d3c7
+- El plugin envuelve un subproceso `llama-server` de llama.cpp dentro de Datasette — source: d985f93e1c9cf96c
+- El paquete companion añade un binario precompilado para el arranque de un comando — source: 193b34dce4625083
 
 ## Why it matters
-Es un proyecto lateral de alcance bajo y aprendizaje alto: ejercita integración de sistemas y diseño de prompts sin requerir entrenamiento. La fuente no aporta detalle de implementación que permita evaluar la calidad del ensamblado.
+Para un dev que lidera, la lección es que el prototipado de agentes hoy es mayormente composición de APIs existentes. Eso abarata el ensamblaje, pero no dice nada sobre la calidad del resultado.
 
-El AI coach por voz es una instancia concreta de este patrón; la nota de composición se apoya en él como evidencia puntual (derived_from).
+Apoya a `datasette-llama-server-plugin`: el plugin es un caso de composición. Contradice a `composicion-de-servicios-de-catalogo-no-es-practica-de-ingenieria-demostrada`: componer APIs en un proyecto personal no demuestra práctica de ingeniería.
 
 ## Links
 - derived_from → [[stack-de-ai-coach-voz-a-voz]]
@@ -57,3 +64,5 @@ El AI coach por voz es una instancia concreta de este patrón; la nota de compos
 - relates_to → [[agentes-abatatan-ports-mantener-sigue-costoso]]
 - supports → [[ai-coach-voz-a-voz-ensamblado-de-servicios]]
 - derived_from → [[ai-coach-voz-a-voz-ensamblado-de-servicios]]
+- supports → [[datasette-llama-server-plugin]]
+- contradicts → [[composicion-de-servicios-de-catalogo-no-es-practica-de-ingenieria-demostrada]]

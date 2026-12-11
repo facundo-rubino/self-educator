@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-10 — 1471 entries, highest priority first._
+_Updated 2026-12-11 — 1479 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -213,6 +213,26 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-24'
+- id: gap-f8463be94c
+  type: contradiction
+  description: Unresolved contradiction between 'datasette-llama-server-mac-bundle-uvx-un-comando'
+    and 'datasette-llama-server-mac-es-alpha-y-plataforma-especifica'
+  related_notes:
+  - datasette-llama-server-mac-bundle-uvx-un-comando
+  - datasette-llama-server-mac-es-alpha-y-plataforma-especifica
+  priority: 0.9
+  status: open
+  created: '2026-12-11'
+- id: gap-49d5dfcac9
+  type: contradiction
+  description: Unresolved contradiction between 'datasette-llama-server-plugin' and
+    'datasette-llama-server-single-author-sin-benchmarks'
+  related_notes:
+  - datasette-llama-server-plugin
+  - datasette-llama-server-single-author-sin-benchmarks
+  priority: 0.9
+  status: open
+  created: '2026-12-11'
 - id: gap-e02e9361d7
   type: contradiction
   description: Unresolved contradiction between 'desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos'
@@ -432,6 +452,16 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-21'
+- id: gap-0389def0d7
+  type: contradiction
+  description: Unresolved contradiction between 'composicion-de-servicios-de-catalogo-no-es-practica-de-ingenieria-demostrada'
+    and 'prototipado-por-composicion-de-apis-sin-entrenamiento'
+  related_notes:
+  - composicion-de-servicios-de-catalogo-no-es-practica-de-ingenieria-demostrada
+  - prototipado-por-composicion-de-apis-sin-entrenamiento
+  priority: 0.9
+  status: open
+  created: '2026-12-11'
 - id: gap-2205888800
   type: contradiction
   description: Unresolved contradiction between 'afirmar-practica-desde-cluster-de-uno-engagement-cero'
@@ -612,6 +642,16 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-09'
+- id: gap-6274cc5fde
+  type: contradiction
+  description: Unresolved contradiction between 'local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas'
+    and 'modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos'
+  related_notes:
+  - local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas
+  - modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos
+  priority: 0.9
+  status: open
+  created: '2026-12-11'
 - id: gap-95b4ea52a9
   type: contradiction
   description: Unresolved contradiction between 'cadencia-de-release-unificada-sugiere-monorepo-mcp'
@@ -622,6 +662,16 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-23'
+- id: gap-b3fa187ff9
+  type: contradiction
+  description: Unresolved contradiction between 'el-patron-de-un-comando-no-esta-demostrado-mas-alla-del-demo'
+    and 'stack-de-un-comando-uvx-con-binario-precompilado-como-patron-reproducible'
+  related_notes:
+  - el-patron-de-un-comando-no-esta-demostrado-mas-alla-del-demo
+  - stack-de-un-comando-uvx-con-binario-precompilado-como-patron-reproducible
+  priority: 0.9
+  status: open
+  created: '2026-12-11'
 - id: gap-80e4d11f5b
   type: contradiction
   description: Unresolved contradiction between 'sueltalo-clean-code-como-heuristica-condicionada'
@@ -1702,6 +1752,16 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-12-10'
+- id: gap-2e8c452839
+  type: contradiction
+  description: Unresolved contradiction between 'datasette-llama-server-plugin' and
+    'modelos-qwen-3-5-y-qwen-4-nombres-posiblemente-desalineados'
+  related_notes:
+  - datasette-llama-server-plugin
+  - modelos-qwen-3-5-y-qwen-4-nombres-posiblemente-desalineados
+  priority: 0.9
+  status: open
+  created: '2026-12-11'
 - id: gap-aa7c527132
   type: contradiction
   description: Unresolved contradiction between 'ai-coach-voz-a-voz-ensamblado-de-servicios'
@@ -3110,15 +3170,6 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-01'
-- id: gap-e971c02252
-  type: open_question
-  description: Note 'prototipado-por-composicion-de-apis-sin-entrenamiento' has decayed
-    — does it still hold?
-  related_notes:
-  - prototipado-por-composicion-de-apis-sin-entrenamiento
-  priority: 0.7
-  status: open
-  created: '2026-10-09'
 - id: gap-5af075a358
   type: open_question
   description: Note 'quick-study-prompt-a-artefacto-canvas-sobel' has decayed — does
@@ -3856,6 +3907,15 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-02'
+- id: gap-1c8e540005
+  type: open_question
+  description: Note 'convergencia-openai-compatible-inferencia-de-dos-documentos'
+    has decayed — does it still hold?
+  related_notes:
+  - convergencia-openai-compatible-inferencia-de-dos-documentos
+  priority: 0.7
+  status: open
+  created: '2026-12-11'
 - id: gap-e04f0e0a48
   type: open_question
   description: Note 'corte-de-precios-llm-80-por-ciento-pregunta-sin-evidencia' has
@@ -4350,6 +4410,15 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-08'
+- id: gap-b38ef45d38
+  type: open_question
+  description: Note 'release-2026-8-31-filtro-pierde-contenido-que-si-seria-util'
+    has decayed — does it still hold?
+  related_notes:
+  - release-2026-8-31-filtro-pierde-contenido-que-si-seria-util
+  priority: 0.7
+  status: open
+  created: '2026-12-11'
 - id: gap-ecab853c31
   type: open_question
   description: Note 'reproducibilidad-y-depuracion-de-prompts-como-problema-de-ingenieria'
@@ -5778,6 +5847,15 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-25'
+- id: gap-89188fd327
+  type: thin_evidence
+  description: Note 'datasette-llama-server-mac-bundle-uvx-un-comando' rests on 1
+    source(s)
+  related_notes:
+  - datasette-llama-server-mac-bundle-uvx-un-comando
+  priority: 0.5
+  status: open
+  created: '2026-12-11'
 - id: gap-334793d394
   type: thin_evidence
   description: Note 'datasette-llama-server-plugin' rests on 1 source(s)
@@ -6652,15 +6730,6 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
-- id: gap-aa57b359ff
-  type: thin_evidence
-  description: Note 'prototipado-por-composicion-de-apis-sin-entrenamiento' rests
-    on 1 source(s)
-  related_notes:
-  - prototipado-por-composicion-de-apis-sin-entrenamiento
-  priority: 0.5
-  status: open
-  created: '2026-09-22'
 - id: gap-3bb146b3a0
   type: thin_evidence
   description: Note 'quick-study-prompt-a-artefacto-canvas-sobel' rests on 1 source(s)
@@ -7315,15 +7384,6 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-22'
-- id: gap-bc059cef87
-  type: thin_evidence
-  description: Note 'local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas' rests
-    on 1 source(s)
-  related_notes:
-  - local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas
-  priority: 0.5
-  status: open
-  created: '2026-12-10'
 - id: gap-8acf69a030
   type: thin_evidence
   description: Note 'local-llm-compatible-openai-como-punto-de-integracion-de-harnesses'
@@ -7456,6 +7516,15 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-17'
+- id: gap-450308e52a
+  type: thin_evidence
+  description: Note 'stack-de-un-comando-uvx-con-binario-precompilado-como-patron-reproducible'
+    rests on 1 source(s)
+  related_notes:
+  - stack-de-un-comando-uvx-con-binario-precompilado-como-patron-reproducible
+  priority: 0.5
+  status: open
+  created: '2026-12-11'
 - id: gap-a5bc1582e4
   type: thin_evidence
   description: Note 'sueltalo-clean-code-como-heuristica-condicionada' rests on 1
@@ -10350,6 +10419,15 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-12'
+- id: gap-871c57a375
+  type: thin_evidence
+  description: Note 'datasette-llama-server-mac-es-alpha-y-plataforma-especifica'
+    rests on 1 source(s)
+  related_notes:
+  - datasette-llama-server-mac-es-alpha-y-plataforma-especifica
+  priority: 0.5
+  status: open
+  created: '2026-12-11'
 - id: gap-f9083c5ea4
   type: thin_evidence
   description: Note 'datasette-llm-0-2a0-alpha-y-release-autopublicado' rests on 1
@@ -11647,15 +11725,15 @@ _Updated 2026-12-10 — 1471 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-06'
-- id: gap-6d0bf4d0aa
+- id: gap-0f02ba856e
   type: thin_evidence
-  description: Note 'modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos' rests
-    on 1 source(s)
+  description: Note 'modelos-qwen-3-5-y-qwen-4-nombres-posiblemente-desalineados'
+    rests on 1 source(s)
   related_notes:
-  - modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos
+  - modelos-qwen-3-5-y-qwen-4-nombres-posiblemente-desalineados
   priority: 0.5
   status: open
-  created: '2026-12-10'
+  created: '2026-12-11'
 - id: gap-7b1cf78427
   type: thin_evidence
   description: Note 'monkey-mind-sin-contenido-ingerido' rests on 1 source(s)

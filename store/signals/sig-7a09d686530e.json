@@ -1,0 +1,30 @@
+{
+  "id": "sig-7a09d686530e",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+  "member_doc_ids": [
+    "0d325483085117d0",
+    "189aef634412d568"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "theme": "oficio-dev",
+  "scores": {
+    "relevance": 0.3333,
+    "novelty": 0.3093,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.394,
+  "first_seen": "2026-12-10T23:17:18Z",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}

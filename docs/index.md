@@ -1,4 +1,4 @@
-# Brief — 2026-12-10
+# Brief — 2026-12-11
 
 ## Los titulares
 
@@ -10,9 +10,9 @@
 
 ### [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)
 
-The cluster documents a shift in local-LLM tooling maturity: Simon Willison's datasette-llama-server plugin (Advent Day 9) wires a llama.cpp `llama-server` subprocess into Datasette, exposing local models (Qwen 3.5 4B a…
+A new Datasette plugin, datasette-llama-server, wraps a llama.cpp llama-server subprocess to expose local models (demonstrated with Qwen 3.5 4B at 2.7 GB and Qwen 4 35B-A3B at ~58 GB) as promptable models via Datasette…
 
-<sub>fuentes: rss · confianza: 45%</sub>
+<sub>fuentes: rss · confianza: 28%</sub>
 
 ---
 

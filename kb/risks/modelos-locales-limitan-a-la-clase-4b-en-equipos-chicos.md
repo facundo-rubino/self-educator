@@ -9,17 +9,19 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-10'
-updated: '2026-12-10'
+updated: '2026-12-11'
 sources:
+- d985f93e1c9cf96c
 - deab8d07a90817e3
 tags:
-- local-llm
-- hardware
-- generalizacion
 - 4b
+- accesibilidad
+- generalizacion
+- hardware
+- local-llm
 base_confidence: 0.55
 half_life_days: 120
-last_reinforced: '2026-12-10'
+last_reinforced: '2026-12-11'
 provenance:
   scale: S
   query: null
@@ -28,20 +30,26 @@ links:
   type: contradicts
 - to: datasette-llama-server-dos-tiers-de-modelo-4b-y-35b-a3b
   type: relates_to
+- to: local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas
+  type: contradicts
+- to: modelos-locales-en-hardware-de-consumo-2022-m2-64gb
+  type: relates_to
 ---
 
 ## What it is
-El hardware de referencia (M2, 64 GB RAM) es de gama alta. La mayoría de aprendices y equipos chicos opera por debajo de ese umbral, así que solo alcanza la clase 4B. Los claims del clúster sobre modelos grandes no generalizan a esa población.
+El demo presenta dos tiers: 2.7 GB (alcanzable en un portátil típico) y ~58 GB (no). El tier grande implica hardware sustancial, así que la capacidad de titular no es alcanzable en la mayoría de portátiles de desarrollo, y los modelos locales de este tamaño pueden rendir por debajo de APIs frontera en tareas agénticas de código, algo que los docs no benchmarkean.
 
 ## Evidence
-- El hardware citado es un M2 de 2022 con 64 GB RAM — source: deab8d07a90817e3
-- El crítico advierte que la mayoría de aprendices se limita a la clase 4B — source: d985f93e1c9cf96c
+- El demo usa un modelo de 2.7 GB y otro de ~58 GB — source: d985f93e1c9cf96c
+- No se reportan benchmarks de los modelos en tareas agénticas — source: d985f93e1c9cf96c
 
 ## Why it matters
-Si la conclusión práctica solo aplica a quien ya tiene 64 GB, el argumento de coste cero por alumno se debilita: el hardware es la partida que se paga una vez y limita la clase de modelo.
+El tier realista de experimentación para un equipo chico es la clase 4B. Cualquier expectativa de capacidad basada en el tier 35B-A3B exige hardware que la mayoría no tiene, y sin benchmarks no se sabe si ese tier siquiera rinde en el trabajo que importa.
 
-Matiza la observación de hardware del post: tener el dato del M2 no significa que sea hardware típico. Contradice en la práctica la lectura de «dos tiers disponibles» en equipos chicos.
+Contradice a `local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas`: el sandbox tiene un techo de hardware que el demo no discute. Se relaciona con `modelos-locales-en-hardware-de-consumo-2022-m2-64gb`: la clase de 58 GB es alcanzable, pero solo en hardware de gama alta.
 
 ## Links
 - contradicts → [[modelos-locales-en-hardware-de-consumo-2022-m2-64gb]]
 - relates_to → [[datasette-llama-server-dos-tiers-de-modelo-4b-y-35b-a3b]]
+- contradicts → [[local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas]]
+- relates_to → [[modelos-locales-en-hardware-de-consumo-2022-m2-64gb]]

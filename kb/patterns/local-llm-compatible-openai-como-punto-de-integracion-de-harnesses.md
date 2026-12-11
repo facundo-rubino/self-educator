@@ -10,18 +10,20 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-10'
-updated: '2026-12-10'
+updated: '2026-12-11'
 sources:
 - d985f93e1c9cf96c
 tags:
+- harness
+- integracion
+- llama-cpp
 - local-llm
 - openai-compatible
-- llama-cpp
-- harness
+- prototipado
 - prototyping
 base_confidence: 0.35
 half_life_days: 365
-last_reinforced: '2026-12-10'
+last_reinforced: '2026-12-11'
 provenance:
   scale: S
   query: null
@@ -32,22 +34,26 @@ links:
   type: relates_to
 - to: convergencia-openai-compatible-inferencia-de-dos-documentos
   type: relates_to
+- to: datasette-llama-server-plugin
+  type: relates_to
+- to: local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas
+  type: supports
 ---
 
 ## What it is
-El harness (Datasette Agent) no conoce el modelo: apunta a un servidor local que habla la interfaz esperada. Cuando servidores locales adoptan la interfaz del proveedor dominante, un harness existente gana un backend nuevo sin cambios de código.
+Un servidor local de modelos expuesto a una herramienta existente (Datasette) reduce el coste de prototipar apps internas asistidas por agente, porque la integración se hace contra una interfaz conocida en lugar de contra una API remota.
 
 ## Evidence
-- datasette-llama-server hace promptable un modelo local a través de Datasette Agent, sin adaptar el agente al backend — source: d985f93e1c9cf96c
+- El plugin expone modelos locales como modelos promptables dentro de Datasette — source: d985f93e1c9cf96c
 
 ## Why it matters
-El coste de prototipar una app interna con LLM baja porque el harness ya está escrito. Lo que se paga es el servidor, no la integración.
+Si el punto de integración es estable, un equipo puede cambiar el modelo por detrás sin reescribir la app. El caso demuestra la viabilidad de la integración; no demuestra que el modelo resultante sea bueno.
 
-Es la generalización del mecanismo concreto del plugin. Se apoya en el patrón previo de prototipado por composición de APIs sin entrenamiento, que este caso extiende al backend de inferencia.
-
-*Nota de alcance: el clúster tiene un solo documento técnico; la convergencia se infiere del mecanismo, no de una muestra de servidores o harnesses.*
+Se relaciona con `datasette-llama-server-plugin`. Apoya a `local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas`: el mismo punto de integración sirve para prototipar sin claves.
 
 ## Links
 - derived_from → [[datasette-llama-server-plugin]]
 - relates_to → [[prototipado-por-composicion-de-apis-sin-entrenamiento]]
 - relates_to → [[convergencia-openai-compatible-inferencia-de-dos-documentos]]
+- relates_to → [[datasette-llama-server-plugin]]
+- supports → [[local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas]]

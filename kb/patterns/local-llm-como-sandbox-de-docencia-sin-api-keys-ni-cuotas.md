@@ -9,17 +9,19 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-10'
-updated: '2026-12-10'
+updated: '2026-12-11'
 sources:
+- 193b34dce4625083
 - d985f93e1c9cf96c
 tags:
-- local-llm
-- docencia
-- sandbox
 - coste
+- docencia
+- local-llm
+- onboarding
+- sandbox
 base_confidence: 0.3
 half_life_days: 365
-last_reinforced: '2026-12-10'
+last_reinforced: '2026-12-11'
 provenance:
   scale: S
   query: null
@@ -30,22 +32,24 @@ links:
   type: relates_to
 - to: coste-y-latencia-de-modelos-locales-no-medidos
   type: relates_to
+- to: modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos
+  type: contradicts
 ---
 
 ## What it is
-Si el agente corre sobre un modelo servido localmente, una demostración en clase no necesita claves de API, cupos ni facturación por uso. La barrera de entrada a una demo de agentes cae a instalar un runtime.
+Un LLM local servido dentro de una herramienta existente permite demostrar flujos asistidos por agente sin claves de API, sin coste por token y sin egreso de datos. El stack de un comando reduce el coste de setup al mínimo.
 
 ## Evidence
-- El flujo del plugin corre el modelo localmente y lo expone a Datasette Agent — source: d985f93e1c9cf96c
+- El demo corre modelos locales vía llama-server sin API remota — source: d985f93e1c9cf96c
+- El stack arranca con un único comando `uvx` — source: 193b34dce4625083
 
 ## Why it matters
-El coste por alumno y el riesgo de agotar cuota desaparecen del diseño de un ejercicio. Lo que queda es el coste de hardware, que ya está pagado en el equipo del docente.
+Para demostrar o practicar flujos de agente, elimina las dos fricciones que más bloquean un equipo chico: claves y cuotas. El ángulo de docencia entry-level queda fuera de este brief, pero la fricción de setup que elimina aplica a cualquier onboarding.
 
-Deriva de la capacidad de no exfiltración, aplicada al aula. Es una implicación del analista, no un claim de los documentos: el clúster no describe ningún uso docente.
-
-*Nota de alcance: inferencia desde el mecanismo; el perfil `teaching` absorbe la docencia entry-level y esta nota no compite por ese cupo.*
+Se deriva de `local-llm-sin-api-hospedada-como-capacidad-concreta`. Contradice a `modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos`: el tier de 58 GB del demo no es alcanzable en portátiles típicos, así que el sandbox realista es la clase 4B.
 
 ## Links
 - derived_from → [[local-llm-sin-api-hospedada-como-capacidad-concreta]]
 - relates_to → [[local-llm-como-sandbox-docencia-hipotesis-sin-evidencia]]
 - relates_to → [[coste-y-latencia-de-modelos-locales-no-medidos]]
+- contradicts → [[modelos-locales-limitan-a-la-clase-4b-en-equipos-chicos]]
