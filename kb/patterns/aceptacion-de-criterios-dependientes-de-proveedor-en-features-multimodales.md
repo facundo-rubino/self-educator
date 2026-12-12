@@ -10,17 +10,18 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-09-17'
-updated: '2026-09-17'
+updated: '2026-12-12'
 sources:
 - 19cb8032958cd964
+- d4324dca52ba829d
 tags:
-- multimodal
 - criterios-de-aceptacion
 - estimacion
+- multimodal
 - proveedores
 base_confidence: 0.3
 half_life_days: 365
-last_reinforced: '2026-09-17'
+last_reinforced: '2026-12-12'
 provenance:
   scale: XL
   query: null
@@ -31,21 +32,26 @@ links:
   type: relates_to
 - to: probe-de-rechazo-por-identidad-en-produccion
   type: relates_to
+- to: criterios-de-aceptacion-dependientes-de-proveedor
+  type: derived_from
+- to: normas-de-uso-de-ia-como-aprendizaje-social-con-cat-hicks
+  type: relates_to
 ---
 
 ## What it is
-Cuando una feature depende de una acción del modelo cuyo permiso varía por proveedor, el criterio de aceptación no puede ser «el modelo identifica X», sino «el proveedor P en la interfaz I en la versión V identifica X». El comportamiento observado y el contrato de producto se separan en una matriz de proveedor.
+Cuando una feature depende de la respuesta de un modelo multimodal, el criterio de aceptación no puede ser único: debe variar por proveedor porque el comportamiento de rechazo y de identificación difiere entre ellos. El patrón conecta con la discusión de ética y normas de uso de IA.
 
 ## Evidence
-- El caso de figuras públicas muestra tres proveedores con respuestas distintas ante la misma clase de tarea — source: 19cb8032958cd964
-- El crítico advierte que el comportamiento de rechazo cambia con versión de modelo, system prompt, región, tier de cuenta y actualizaciones de política — source: 19cb8032958cd964
+- El clúster toca ética y normas de IA (externalidades, política de pureza, «hacer la IA aburrida») y el diálogo sobre aprendizaje y ética con la Dra. Cat Hicks — source: d4324dca52ba829d
 
 ## Why it matters
-Introduce una tarea oculta de descubrimiento y verificación en estimación y alcance: toda feature que dependa de identificación facial exige un spike por proveedor y un plan de fallback. Asumir paridad entre APIs infla el alcance no reconocido.
+Fijar un criterio único obliga a elegir un proveedor como referencia implícita y rompe la feature cuando cambia. Criterios por proveedor hacen explícito el acoplamiento en lugar de esconderlo.
 
-Deriva de la observación de divergencia entre proveedores: si el comportamiento difiere, el criterio de aceptación debe diferir. Se relaciona con la divergencia de rechazo entre proveedores ya registrada y con la sonda de rechazo por identidad como mecanismo operativo para producir esa matriz.
+Se deriva del patrón ya existente de criterios de aceptación dependientes de proveedor. Se relaciona con la nota sobre normas de uso de IA como aprendizaje social.
 
 ## Links
 - derived_from → [[divergencia-de-rechazo-nombrar-figuras-publicas-por-proveedor]]
 - relates_to → [[divergencia-de-rechazo-entre-proveedores]]
 - relates_to → [[probe-de-rechazo-por-identidad-en-produccion]]
+- derived_from → [[criterios-de-aceptacion-dependientes-de-proveedor]]
+- relates_to → [[normas-de-uso-de-ia-como-aprendizaje-social-con-cat-hicks]]

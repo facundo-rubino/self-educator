@@ -1,18 +1,18 @@
-# Brief — 2026-12-11
+# Brief — 2026-12-12
 
 ## Los titulares
 
-1. [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/) — *IA y agentes en mi trabajo*
+1. [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)
+### [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen)
 
-A new Datasette plugin, datasette-llama-server, wraps a llama.cpp llama-server subprocess to expose local models (demonstrated with Qwen 3.5 4B at 2.7 GB and Qwen 4 35B-A3B at ~58 GB) as promptable models via Datasette…
+This cluster is an opinion/commentary set about AI's effects on software careers, organizational practice, and open-source AI, not a technical signal about agents applied to coding, teaching, or team leadership
 
-<sub>fuentes: rss · confianza: 28%</sub>
+<sub>fuentes: rss · confianza: 8%</sub>
 
 ---
 

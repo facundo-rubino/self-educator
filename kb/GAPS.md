@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-11 — 1479 entries, highest priority first._
+_Updated 2026-12-12 — 1497 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -472,6 +472,16 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-02'
+- id: gap-8c72df065a
+  type: contradiction
+  description: Unresolved contradiction between 'seis-pagers-como-ritual-sin-evidencia-de-degradacion'
+    and 'six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee'
+  related_notes:
+  - seis-pagers-como-ritual-sin-evidencia-de-degradacion
+  - six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee
+  priority: 0.9
+  status: open
+  created: '2026-12-12'
 - id: gap-af040b2dbf
   type: contradiction
   description: Unresolved contradiction between 'ai-coach-voz-a-voz-ensamblado-de-servicios-2024'
@@ -802,6 +812,16 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-24'
+- id: gap-1b06c69716
+  type: contradiction
+  description: Unresolved contradiction between 'curacion-como-skill-escasa-inferencia-desde-tamano-de-ecosistema'
+    and 'decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis'
+  related_notes:
+  - curacion-como-skill-escasa-inferencia-desde-tamano-de-ecosistema
+  - decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis
+  priority: 0.9
+  status: open
+  created: '2026-12-12'
 - id: gap-3c42fcc53d
   type: contradiction
   description: Unresolved contradiction between 'evals-llm-genericas-fuera-del-alcance-del-brief'
@@ -2162,6 +2182,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-15'
+- id: gap-255e64afb6
+  type: open_question
+  description: Note 'ai-es-multiplicador-de-especificacion-para-expertos-tla-mas'
+    has decayed — does it still hold?
+  related_notes:
+  - ai-es-multiplicador-de-especificacion-para-expertos-tla-mas
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-7e69ff709d
   type: open_question
   description: Note 'ai-que-promedia-y-necesita-irritantes-humanos-contexto-de-craft'
@@ -2846,6 +2875,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-83bf9688a5
+  type: open_question
+  description: Note 'jurisprudencia-de-ingenieria-de-agentic-commerce-presupuesto'
+    has decayed — does it still hold?
+  related_notes:
+  - jurisprudencia-de-ingenieria-de-agentic-commerce-presupuesto
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-fa771d2467
   type: open_question
   description: Note 'keynote-como-argumento-post-hoc-de-puntos-de-inflexion' has decayed
@@ -3170,6 +3208,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-01'
+- id: gap-e971c02252
+  type: open_question
+  description: Note 'prototipado-por-composicion-de-apis-sin-entrenamiento' has decayed
+    — does it still hold?
+  related_notes:
+  - prototipado-por-composicion-de-apis-sin-entrenamiento
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-5af075a358
   type: open_question
   description: Note 'quick-study-prompt-a-artefacto-canvas-sobel' has decayed — does
@@ -3394,15 +3441,6 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-25'
-- id: gap-bba38059d8
-  type: open_question
-  description: Note 'aceptacion-de-criterios-dependientes-de-proveedor-en-features-multimodales'
-    has decayed — does it still hold?
-  related_notes:
-  - aceptacion-de-criterios-dependientes-de-proveedor-en-features-multimodales
-  priority: 0.7
-  status: open
-  created: '2026-09-18'
 - id: gap-48294ce0c4
   type: open_question
   description: Note 'agentes-abaratan-el-ensamblaje-no-la-integracion-con-el-flujo'
@@ -3592,6 +3630,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-20'
+- id: gap-7dbf8a043d
+  type: open_question
+  description: Note 'local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas' has
+    decayed — does it still hold?
+  related_notes:
+  - local-llm-como-sandbox-de-docencia-sin-api-keys-ni-cuotas
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-199166ddf1
   type: open_question
   description: Note 'modularidad-de-prompts-como-analogia-de-secuenciacion-y-estimacion'
@@ -3826,6 +3873,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-08'
+- id: gap-245819fb33
+  type: open_question
+  description: Note 'archivos-de-instruccion-de-proyecto-como-modulos-con-condiciones-de-activacion-nueva-evidencia'
+    has decayed — does it still hold?
+  related_notes:
+  - archivos-de-instruccion-de-proyecto-como-modulos-con-condiciones-de-activacion-nueva-evidencia
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-604d9d9433
   type: open_question
   description: Note 'auditoria-del-lenguaje-de-planificacion-personal' has decayed
@@ -3943,6 +3999,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-14'
+- id: gap-0c370fa95d
+  type: open_question
+  description: Note 'decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis'
+    has decayed — does it still hold?
+  related_notes:
+  - decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-0a359f89ac
   type: open_question
   description: Note 'delta-de-rendimiento-triangulado-por-una-sola-maquina' has decayed
@@ -4311,6 +4376,24 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-25'
+- id: gap-f4777654ed
+  type: open_question
+  description: Note 'normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica'
+    has decayed — does it still hold?
+  related_notes:
+  - normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
+- id: gap-0c99ca5985
+  type: open_question
+  description: Note 'open-source-ai-without-jensen-hipotesis-sin-cuerpo' has decayed
+    — does it still hold?
+  related_notes:
+  - open-source-ai-without-jensen-hipotesis-sin-cuerpo
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-4386ed6b7e
   type: open_question
   description: Note 'orden-de-transform-importa-a-veces-sin-detalle-de-casos' has
@@ -4437,6 +4520,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-18'
+- id: gap-846b22e7d6
+  type: open_question
+  description: Note 'seis-pagers-como-ritual-sin-evidencia-de-degradacion' has decayed
+    — does it still hold?
+  related_notes:
+  - seis-pagers-como-ritual-sin-evidencia-de-degradacion
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-30a6155899
   type: open_question
   description: Note 'separacion-cerebro-manos-como-modelo-mental-para-aprendices'
@@ -4977,6 +5069,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-14'
+- id: gap-5dd8dcdb66
+  type: open_question
+  description: Note 'newport-superinteligencia-y-riesgo-existencial-como-discurso-adyacente'
+    has decayed — does it still hold?
+  related_notes:
+  - newport-superinteligencia-y-riesgo-existencial-como-discurso-adyacente
+  priority: 0.7
+  status: open
+  created: '2026-12-12'
 - id: gap-d15b4b87e4
   type: open_question
   description: Note 'no-conflacionar-tres-claims-de-decision-model-en-una-tendencia'
@@ -5428,6 +5529,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-29'
+- id: gap-b2a1215b89
+  type: thin_evidence
+  description: Note 'bury-in-the-average-como-critica-a-la-fiabilidad-de-modelos'
+    rests on 1 source(s)
+  related_notes:
+  - bury-in-the-average-como-critica-a-la-fiabilidad-de-modelos
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-51d66900c8
   type: thin_evidence
   description: Note 'cagliostro-v3-5-135m-open-slm-leaderboard-sin-evaluacion-practica'
@@ -6302,6 +6412,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-29'
+- id: gap-0294b8fc46
+  type: thin_evidence
+  description: Note 'jurisprudencia-de-ingenieria-de-agentic-commerce-presupuesto'
+    rests on 1 source(s)
+  related_notes:
+  - jurisprudencia-de-ingenieria-de-agentic-commerce-presupuesto
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-0f79575b4f
   type: thin_evidence
   description: Note 'keynote-como-argumento-post-hoc-de-puntos-de-inflexion' rests
@@ -6686,6 +6805,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-26'
+- id: gap-020d11ceb8
+  type: thin_evidence
+  description: Note 'precariedad-de-carrera-por-ia-relato-de-un-dev-sin-datos' rests
+    on 1 source(s)
+  related_notes:
+  - precariedad-de-carrera-por-ia-relato-de-un-dev-sin-datos
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-ce777e2771
   type: thin_evidence
   description: Note 'precio-de-token-no-es-coste-total-de-tarea' rests on 1 source(s)
@@ -7045,15 +7173,6 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-25'
-- id: gap-cd5ce5eb5d
-  type: thin_evidence
-  description: Note 'aceptacion-de-criterios-dependientes-de-proveedor-en-features-multimodales'
-    rests on 1 source(s)
-  related_notes:
-  - aceptacion-de-criterios-dependientes-de-proveedor-en-features-multimodales
-  priority: 0.5
-  status: open
-  created: '2026-09-17'
 - id: gap-3e6077b90a
   type: thin_evidence
   description: Note 'agentes-abaratan-el-ensamblaje-no-la-integracion-con-el-flujo'
@@ -8143,6 +8262,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-17'
+- id: gap-58c129c69b
+  type: thin_evidence
+  description: Note 'decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis'
+    rests on 1 source(s)
+  related_notes:
+  - decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-de68d074d9
   type: thin_evidence
   description: Note 'delta-de-rendimiento-triangulado-por-una-sola-maquina' rests
@@ -8674,6 +8802,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-28'
+- id: gap-861ef8486f
+  type: thin_evidence
+  description: Note 'normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica'
+    rests on 1 source(s)
+  related_notes:
+  - normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-c7cbb42df6
   type: thin_evidence
   description: Note 'octoverse-2026-contexto-ambiente-debil-no-soporte-de-cambio-de-practica'
@@ -8683,6 +8820,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-29'
+- id: gap-6954cfb975
+  type: thin_evidence
+  description: Note 'open-source-ai-without-jensen-hipotesis-sin-cuerpo' rests on
+    1 source(s)
+  related_notes:
+  - open-source-ai-without-jensen-hipotesis-sin-cuerpo
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-a872c22d25
   type: thin_evidence
   description: Note 'orden-de-transform-importa-a-veces-sin-detalle-de-casos' rests
@@ -8860,6 +9006,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-23'
+- id: gap-a5585cb0b8
+  type: thin_evidence
+  description: Note 'seis-pagers-como-ritual-sin-evidencia-de-degradacion' rests on
+    1 source(s)
+  related_notes:
+  - seis-pagers-como-ritual-sin-evidencia-de-degradacion
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-b020df74f1
   type: thin_evidence
   description: Note 'senal-mas-fuerte-del-cluster-son-dos-aforismos-genericos' rests
@@ -10410,6 +10565,15 @@ _Updated 2026-12-11 — 1479 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-19'
+- id: gap-d6c9053980
+  type: thin_evidence
+  description: Note 'curacion-como-skill-escasa-inferencia-desde-tamano-de-ecosistema'
+    rests on 1 source(s)
+  related_notes:
+  - curacion-como-skill-escasa-inferencia-desde-tamano-de-ecosistema
+  priority: 0.5
+  status: open
+  created: '2026-12-12'
 - id: gap-efe8ce8e63
   type: thin_evidence
   description: Note 'dataphilly-charla-single-source-engagement-cero-no-es-tendencia'

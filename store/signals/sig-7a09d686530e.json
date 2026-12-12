@@ -13,12 +13,12 @@
   "theme": "oficio-dev",
   "scores": {
     "relevance": 0.3333,
-    "novelty": 0.3093,
+    "novelty": 0.0,
     "corroboration": 0.5,
     "velocity": 0.5,
     "surprise": 0.5
   },
-  "aggregate_score": 0.394,
+  "aggregate_score": 0.3167,
   "first_seen": "2026-12-10T23:17:18Z",
   "sources_count": 1,
   "status": "candidate",
