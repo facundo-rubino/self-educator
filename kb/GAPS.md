@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-12 — 1497 entries, highest priority first._
+_Updated 2026-12-13 — 1524 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -103,6 +103,16 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-28'
+- id: gap-40b20d533f
+  type: contradiction
+  description: Unresolved contradiction between 'b4bb15c8b88654d9-tesis-trade-diversity-for-reliability'
+    and 'human-irritant-como-cargo-cult-de-proceso'
+  related_notes:
+  - b4bb15c8b88654d9-tesis-trade-diversity-for-reliability
+  - human-irritant-como-cargo-cult-de-proceso
+  priority: 0.9
+  status: open
+  created: '2026-12-13'
 - id: gap-0d11290eae
   type: contradiction
   description: Unresolved contradiction between 'build-eval-y-hill-climb-como-ciclo-de-mejora-iterativa-contra-graders'
@@ -302,6 +312,16 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-29'
+- id: gap-54feb2d393
+  type: contradiction
+  description: Unresolved contradiction between 'analisis-900-herramientas-ai-open-source-solo-framing-y-changelog'
+    and 'encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling'
+  related_notes:
+  - analisis-900-herramientas-ai-open-source-solo-framing-y-changelog
+  - encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling
+  priority: 0.9
+  status: open
+  created: '2026-12-13'
 - id: gap-bdfe66add3
   type: contradiction
   description: Unresolved contradiction between 'ensayo-goodbye-clean-code-sin-cuerpo-recorrido'
@@ -472,6 +492,16 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-02'
+- id: gap-5f8eead637
+  type: contradiction
+  description: Unresolved contradiction between 'seis-pagers-como-ritual-sin-evidencia-de-degradacion'
+    and 'seven-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee'
+  related_notes:
+  - seis-pagers-como-ritual-sin-evidencia-de-degradacion
+  - seven-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee
+  priority: 0.9
+  status: open
+  created: '2026-12-13'
 - id: gap-8c72df065a
   type: contradiction
   description: Unresolved contradiction between 'seis-pagers-como-ritual-sin-evidencia-de-degradacion'
@@ -732,6 +762,16 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-28'
+- id: gap-52517f4d44
+  type: contradiction
+  description: Unresolved contradiction between 'afirmacion-de-declaraciones-catastrofistas-anthropic-sin-verificacion'
+    and 'newport-empleados-de-anthropic-superinteligencia-que-mata-millones'
+  related_notes:
+  - afirmacion-de-declaraciones-catastrofistas-anthropic-sin-verificacion
+  - newport-empleados-de-anthropic-superinteligencia-que-mata-millones
+  priority: 0.9
+  status: open
+  created: '2026-12-13'
 - id: gap-45c2fd5cfa
   type: contradiction
   description: Unresolved contradiction between 'agent-skills-y-mcp-como-vocabulario-neutral-para-mentoria-hipotesis'
@@ -1422,6 +1462,16 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-19'
+- id: gap-56eb68dd16
+  type: contradiction
+  description: Unresolved contradiction between 'convergencia-de-ensayos-no-es-corroboracion-de-una-tesis'
+    and 'encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling'
+  related_notes:
+  - convergencia-de-ensayos-no-es-corroboracion-de-una-tesis
+  - encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling
+  priority: 0.9
+  status: open
+  created: '2026-12-13'
 - id: gap-731b51becb
   type: contradiction
   description: Unresolved contradiction between 'coste-de-mantener-memoria-persistente-y-harness-propio-en-equipos-chicos'
@@ -1632,6 +1682,16 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-21'
+- id: gap-d6986ee335
+  type: contradiction
+  description: Unresolved contradiction between 'human-irritant-como-cargo-cult-de-proceso'
+    and 'marco-aditivo-vs-violacion-como-gate-de-calidad-de-output-ia'
+  related_notes:
+  - human-irritant-como-cargo-cult-de-proceso
+  - marco-aditivo-vs-violacion-como-gate-de-calidad-de-output-ia
+  priority: 0.9
+  status: open
+  created: '2026-12-13'
 - id: gap-94c3f93651
   type: contradiction
   description: Unresolved contradiction between 'humildad-condicionada-por-audiencia-y-apuestas'
@@ -2227,6 +2287,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-06'
+- id: gap-bc2cf73410
+  type: open_question
+  description: Note 'ansiedad-laboral-de-un-dev-ante-la-ia-como-contexto-de-equipo'
+    has decayed — does it still hold?
+  related_notes:
+  - ansiedad-laboral-de-un-dev-ante-la-ia-como-contexto-de-equipo
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-376d9c154f
   type: open_question
   description: Note 'anthropic-claude-code-eval-tooling-build-eval-hill-climb' has
@@ -2290,6 +2359,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-09'
+- id: gap-9738d2824a
+  type: open_question
+  description: Note 'b4bb15c8b88654d9-tesis-trade-diversity-for-reliability' has decayed
+    — does it still hold?
+  related_notes:
+  - b4bb15c8b88654d9-tesis-trade-diversity-for-reliability
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-9ff6c2f2c9
   type: open_question
   description: Note 'bertopic-y-llms-para-etiquetar-posts-como-artefacto-de-pipeline'
@@ -2767,6 +2845,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-24'
+- id: gap-c861f2030f
+  type: open_question
+  description: Note 'hacer-la-ia-aburrida-como-postura-pragmatica-de-adopcion' has
+    decayed — does it still hold?
+  related_notes:
+  - hacer-la-ia-aburrida-como-postura-pragmatica-de-adopcion
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-c256af674d
   type: open_question
   description: Note 'hacer-la-ia-aburrida-normalizar-como-herramienta-ordinaria' has
@@ -3028,6 +3115,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-13'
+- id: gap-530cfc1342
+  type: open_question
+  description: Note 'marco-aditivo-vs-violacion-como-gate-de-calidad-de-output-ia'
+    has decayed — does it still hold?
+  related_notes:
+  - marco-aditivo-vs-violacion-como-gate-de-calidad-de-output-ia
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-85cc35f071
   type: open_question
   description: Note 'marco-aditivo-vs-violacion-como-juicio-por-tarea' has decayed
@@ -3127,6 +3223,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-26'
+- id: gap-23eece0f2b
+  type: open_question
+  description: Note 'normas-de-uso-de-ia-como-escucha-antes-que-prescripcion' has
+    decayed — does it still hold?
+  related_notes:
+  - normas-de-uso-de-ia-como-escucha-antes-que-prescripcion
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-bd8e7b36a0
   type: open_question
   description: Note 'normas-de-uso-de-ia-como-obligacion-mutua-y-escucha' has decayed
@@ -3181,6 +3286,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-26'
+- id: gap-55e8ce02fb
+  type: open_question
+  description: Note 'precariedad-de-carrera-por-ia-relato-de-un-dev-sin-datos' has
+    decayed — does it still hold?
+  related_notes:
+  - precariedad-de-carrera-por-ia-relato-de-un-dev-sin-datos
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-655d763351
   type: open_question
   description: Note 'precio-de-token-no-es-coste-total-de-tarea' has decayed — does
@@ -3253,6 +3367,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-28'
+- id: gap-0f43d94591
+  type: open_question
+  description: Note 'seven-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee'
+    has decayed — does it still hold?
+  related_notes:
+  - seven-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-81385e9a98
   type: open_question
   description: Note 'six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee' has
@@ -3441,6 +3564,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-25'
+- id: gap-bba38059d8
+  type: open_question
+  description: Note 'aceptacion-de-criterios-dependientes-de-proveedor-en-features-multimodales'
+    has decayed — does it still hold?
+  related_notes:
+  - aceptacion-de-criterios-dependientes-de-proveedor-en-features-multimodales
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-48294ce0c4
   type: open_question
   description: Note 'agentes-abaratan-el-ensamblaje-no-la-integracion-con-el-flujo'
@@ -3756,6 +3888,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-73ec4b9ef9
+  type: open_question
+  description: Note 'investigar-labs-frontera-por-brazen-behavior-como-demanda-de-cuentas'
+    has decayed — does it still hold?
+  related_notes:
+  - investigar-labs-frontera-por-brazen-behavior-como-demanda-de-cuentas
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-7dd3e7b283
   type: open_question
   description: Note 'jan-curn-ceo-de-apify-vendor-de-scraping-por-resultado' has decayed
@@ -3774,6 +3915,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-03'
+- id: gap-a6027ba1d4
+  type: open_question
+  description: Note 'newport-empleados-de-anthropic-superinteligencia-que-mata-millones'
+    has decayed — does it still hold?
+  related_notes:
+  - newport-empleados-de-anthropic-superinteligencia-que-mata-millones
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-8ce5261ff7
   type: open_question
   description: Note 'a-chain-reaction-artefacto-de-metadatos-no-cuerpo-de-evidencia'
@@ -5087,6 +5237,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-02'
+- id: gap-ce0948ba05
+  type: open_question
+  description: Note 'open-source-ai-without-jensen-marco-post-jensen-sin-contenido-verificable'
+    has decayed — does it still hold?
+  related_notes:
+  - open-source-ai-without-jensen-marco-post-jensen-sin-contenido-verificable
+  priority: 0.7
+  status: open
+  created: '2026-12-13'
 - id: gap-6c13f302fe
   type: open_question
   description: Note 'openai-incidente-hacking-agentes-como-contrapeso-a-adopcion'
@@ -5449,6 +5608,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-06'
+- id: gap-ddb515ccf2
+  type: thin_evidence
+  description: Note 'ansiedad-laboral-de-un-dev-ante-la-ia-como-contexto-de-equipo'
+    rests on 1 source(s)
+  related_notes:
+  - ansiedad-laboral-de-un-dev-ante-la-ia-como-contexto-de-equipo
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-7881ba56d5
   type: thin_evidence
   description: Note 'anthropic-claude-code-eval-tooling-build-eval-hill-climb' rests
@@ -5502,6 +5670,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-27'
+- id: gap-317673802f
+  type: thin_evidence
+  description: Note 'b4bb15c8b88654d9-tesis-trade-diversity-for-reliability' rests
+    on 1 source(s)
+  related_notes:
+  - b4bb15c8b88654d9-tesis-trade-diversity-for-reliability
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-ffdfd82815
   type: thin_evidence
   description: Note 'blog-feature-por-voz-codex-entrega-acotada-evidencia-emudhra'
@@ -6060,6 +6237,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-28'
+- id: gap-1eb551566d
+  type: thin_evidence
+  description: Note 'encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling'
+    rests on 1 source(s)
+  related_notes:
+  - encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-9393553aee
   type: thin_evidence
   description: Note 'ensayo-goodbye-clean-code-sin-cuerpo-recorrido' rests on 1 source(s)
@@ -6232,6 +6418,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-23'
+- id: gap-744beff38d
+  type: thin_evidence
+  description: Note 'hacer-la-ia-aburrida-como-postura-pragmatica-de-adopcion' rests
+    on 1 source(s)
+  related_notes:
+  - hacer-la-ia-aburrida-como-postura-pragmatica-de-adopcion
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-94174fb02e
   type: thin_evidence
   description: Note 'hacer-la-ia-aburrida-normalizar-como-herramienta-ordinaria' rests
@@ -6592,6 +6787,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-22'
+- id: gap-32d73e312e
+  type: thin_evidence
+  description: Note 'marco-aditivo-vs-violacion-como-gate-de-calidad-de-output-ia'
+    rests on 1 source(s)
+  related_notes:
+  - marco-aditivo-vs-violacion-como-gate-de-calidad-de-output-ia
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-9faf2b3a65
   type: thin_evidence
   description: Note 'marco-aditivo-vs-violacion-como-juicio-por-tarea' rests on 1
@@ -6770,6 +6974,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-26'
+- id: gap-ca083e8b06
+  type: thin_evidence
+  description: Note 'normas-de-uso-de-ia-como-escucha-antes-que-prescripcion' rests
+    on 1 source(s)
+  related_notes:
+  - normas-de-uso-de-ia-como-escucha-antes-que-prescripcion
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-283e8934e4
   type: thin_evidence
   description: Note 'octoverse-2026-220m-prs-mes-anuncio-en-github-universe' rests
@@ -6917,6 +7130,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-15'
+- id: gap-d9d116b4bf
+  type: thin_evidence
+  description: Note 'seven-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee'
+    rests on 1 source(s)
+  related_notes:
+  - seven-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-6a46b6baac
   type: thin_evidence
   description: Note 'sonar-expectations-disclaimer' rests on 1 source(s)
@@ -7798,6 +8020,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
+- id: gap-6318aba044
+  type: thin_evidence
+  description: Note 'investigar-labs-frontera-por-brazen-behavior-como-demanda-de-cuentas'
+    rests on 1 source(s)
+  related_notes:
+  - investigar-labs-frontera-por-brazen-behavior-como-demanda-de-cuentas
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-002e8f7d4b
   type: thin_evidence
   description: Note 'jan-curn-ceo-de-apify-vendor-de-scraping-por-resultado' rests
@@ -7824,6 +8055,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-27'
+- id: gap-dc898f68ac
+  type: thin_evidence
+  description: Note 'newport-empleados-de-anthropic-superinteligencia-que-mata-millones'
+    rests on 1 source(s)
+  related_notes:
+  - newport-empleados-de-anthropic-superinteligencia-que-mata-millones
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-5c5fbcb0e8
   type: thin_evidence
   description: Note 'newport-superinteligencia-cuento-de-hadas' rests on 1 source(s)
@@ -12085,6 +12325,15 @@ _Updated 2026-12-12 — 1497 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-29'
+- id: gap-ee160b7e6d
+  type: thin_evidence
+  description: Note 'open-source-ai-without-jensen-marco-post-jensen-sin-contenido-verificable'
+    rests on 1 source(s)
+  related_notes:
+  - open-source-ai-without-jensen-marco-post-jensen-sin-contenido-verificable
+  priority: 0.5
+  status: open
+  created: '2026-12-13'
 - id: gap-091fe5f4be
   type: thin_evidence
   description: Note 'openai-incidente-hacking-agentes-como-contrapeso-a-adopcion'

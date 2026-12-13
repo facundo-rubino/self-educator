@@ -1,19 +1,9 @@
-# Brief — 2026-12-12
+# Brief — 2026-12-13
 
-## Los titulares
+Hoy no pasó nada que pase el filtro.
 
-1. [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen) — *IA y agentes en mi trabajo*
-
----
-
-## IA y agentes en mi trabajo
-
-### [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen)
-
-This cluster is an opinion/commentary set about AI's effects on software careers, organizational practice, and open-source AI, not a technical signal about agents applied to coding, teaching, or team leadership
-
-<sub>fuentes: rss · confianza: 8%</sub>
+No es un error: es el sistema haciendo su trabajo. Tomate el café tranquilo.
 
 ---
 
-<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 7 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
+<sub>0 señales consideradas, 0 descartadas por no ser de ningún tema, 6 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
