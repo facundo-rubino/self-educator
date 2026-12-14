@@ -10,17 +10,19 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-13'
-updated: '2026-12-13'
+updated: '2026-12-14'
 sources:
 - ee7d97417bb16595
 tags:
-- open-source
-- tooling
 - inventario
+- open-source
+- open-source-ai
 - seleccion
+- tooling
+- vendor-risk
 base_confidence: 0.35
 half_life_days: 180
-last_reinforced: '2026-12-13'
+last_reinforced: '2026-12-14'
 provenance:
   scale: S
   query: null
@@ -29,21 +31,29 @@ links:
   type: contradicts
 - to: open-source-ai-without-jensen-hipotesis-sin-cuerpo
   type: relates_to
+- to: good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema
+  type: relates_to
+- to: decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis
+  type: relates_to
+- to: grid-open-source-ai-count-como-metrica-de-autor-sin-criterios
+  type: relates_to
 ---
 
 ## What it is
-Un análisis de ~900 herramientas AI open source populares (luego ampliado a ~15K repos) funciona como inventario para elegir tooling open source por evidencia de ecosistema en lugar de por hype. Es el único anclaje empírico del clúster.
+Una encuesta de ~900 herramientas AI open source populares encontró que el ecosistema había crecido a ~15K repos rastreados en una lista actualizada a diario. Implica un panorama de tooling multi-vendor y en movimiento rápido, no un mundo de un solo stack.
 
 ## Evidence
-- El análisis cubre ~900 herramientas populares, ampliado después a ~15K repos, y sirve como inventario para elegir tooling open source — source: ee7d97417bb16595
+- Encuesta de ~900 herramientas AI open source; el ecosistema se describe como ~15K repos en una lista actualizada a diario — source: ee7d97417bb16595
+- El analista lo interpreta como paisaje de tooling multi-vendor y de movimiento rápido, no de stack único — source: sig-3598fb1981a6
 
 ## Why it matters
-Para un dev que lidera y enseña, este es el único documento del clúster que puede informar una elección de herramienta. Sostiene selección de tooling, no una tesis normativa sobre cómo usar IA.
+Para selección de tooling: no hay que partir de un stack de un solo vendor. El conteo y sus criterios de inclusión son del propio autor, así que el dato sostiene «hay mucho» pero no «hay mucho bueno».
 
-Se relaciona con el titular «Open-source AI without Jensen» como el único soporte sustantivo del clúster. Contradice la nota existente que lo reduce a framing y changelog: aquí sí hay contenido de inventario, aunque no de método.
-
----
+Es la misma señal de ecosistema de ~15K repos ya registrada en el grafo bajo la lista «Good AI List». La nota sobre la curación como skill escasa depende de este conteo, y la nota de criterios de inclusión lo acota.
 
 ## Links
 - contradicts → [[analisis-900-herramientas-ai-open-source-solo-framing-y-changelog]]
 - relates_to → [[open-source-ai-without-jensen-hipotesis-sin-cuerpo]]
+- relates_to → [[good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema]]
+- relates_to → [[decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis]]
+- relates_to → [[grid-open-source-ai-count-como-metrica-de-autor-sin-criterios]]

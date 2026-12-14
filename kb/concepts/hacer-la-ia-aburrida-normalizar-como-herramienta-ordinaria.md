@@ -10,18 +10,21 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-26'
-updated: '2026-11-28'
+updated: '2026-12-14'
 sources:
 - d4324dca52ba829d
 tags:
+- ai-norms
 - engagement
 - etica
 - etica-ia
 - externalidades
 - normalizacion
+- personal-practice
+- pragmatism
 base_confidence: 0.2
 half_life_days: 180
-last_reinforced: '2026-11-28'
+last_reinforced: '2026-12-14'
 provenance:
   scale: S
   query: null
@@ -32,20 +35,30 @@ links:
   type: derived_from
 - to: escepticismo-ante-hype-de-ia-calibrado-por-tarea-no-por-superinteligencia
   type: relates_to
+- to: hacer-la-ia-aburrida-como-postura-pragmatica-de-adopcion
+  type: relates_to
+- to: normas-de-uso-de-ia-como-escucha-antes-que-prescripcion
+  type: relates_to
+- to: normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica
+  type: relates_to
 ---
 
 ## What it is
-Propuesta: la ética del uso de IA debe considerar externalidades y engagement, evitando la política de pureza, y el objetivo es hacer la IA aburrida. Lo contrario del espectáculo es la herramienta ordinaria.
+El ensayo de ética de IA argumenta centrarse en externalidades y engagement y «making AI boring again» en vez de política de pureza. Es una postura de normalización de la IA como herramienta ordinaria.
 
 ## Evidence
-- La ética del uso de IA debe considerar externalidades y engagement, evitando la política de pureza y buscando hacer la IA aburrida — fuente: d4324dca52ba829d
+- El ensayo argumenta centrarse en externalidades y engagement y «making AI boring again» en lugar de política de pureza — source: d4324dca52ba829d
+- El analista lo traduce en estancia de práctica personal: tratar la IA como tooling rutinario sujeto a normas de equipo, no como identidad política — source: sig-3598fb1981a6
 
 ## Why it matters
-Da una dirección concreta a la formación: presentar la IA como herramienta ordinaria con externalidades, no como acontecimiento. Es también una crítica al marco del propio clúster, que trata la IA como tema civilizatorio.
+Es una estancia de adopción pragmática: reduce el coste social de usar IA en un equipo. No es evidencia de mejora de productividad ni de práctica de ingeniería.
 
-Se deriva de la ética relacional de `etica-de-ia-relacional-escuchar-antes-que-reglas`. Conecta con `escepticismo-ante-hype-de-ia-calibrado-por-tarea-no-por-superinteligencia`: bajar la IA a tarea concreta es la versión operativa de hacerla aburrida.
+Es la misma idea ya registrada en el grafo bajo «hacer la IA aburrida». Se apoya en las normas de uso de IA como escucha antes que prescripción, y la nota que las marca como hipótesis sin práctica acota su estancia.
 
 ## Links
 - relates_to → [[hacer-la-ia-aburrida-como-postura-sin-evidencia-de-practica]]
 - derived_from → [[etica-de-ia-relacional-escuchar-antes-que-reglas]]
 - relates_to → [[escepticismo-ante-hype-de-ia-calibrado-por-tarea-no-por-superinteligencia]]
+- relates_to → [[hacer-la-ia-aburrida-como-postura-pragmatica-de-adopcion]]
+- relates_to → [[normas-de-uso-de-ia-como-escucha-antes-que-prescripcion]]
+- relates_to → [[normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica]]

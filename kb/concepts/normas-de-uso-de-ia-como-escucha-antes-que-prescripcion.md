@@ -9,18 +9,21 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-13'
-updated: '2026-12-13'
+updated: '2026-12-14'
 sources:
 - d8cdb516fcf9f5fe
 tags:
-- normas
-- etica
-- escucha
-- equipo
+- ai-norms
 - docencia
+- equipo
+- escucha
+- etica
+- learning
+- normas
+- practitioner-grounded-ethics
 base_confidence: 0.2
 half_life_days: 180
-last_reinforced: '2026-12-13'
+last_reinforced: '2026-12-14'
 provenance:
   scale: S
   query: null
@@ -29,21 +32,30 @@ links:
   type: supports
 - to: normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica
   type: relates_to
+- to: normas-de-uso-de-ia-como-aprendizaje-social-con-cat-hicks
+  type: relates_to
+- to: normas-de-uso-de-ia-como-obligacion-mutua-y-escucha
+  type: relates_to
+- to: etica-de-ia-relacional-escuchar-antes-que-reglas
+  type: relates_to
 ---
 
 ## What it is
-Un diálogo sobre normas, ética y aprendizaje de IA con la Dra. Cat Hicks se enmarca en «empezar escuchando». El claim es que las normas de uso se acuerdan escuchando, no imponiendo reglas.
+Un diálogo con la Dra. Cat Hicks argumenta que las normas de uso de IA deberían empezar «by listening» y discute ética, aprendizaje y lo que los practicantes se deben entre sí, advirtiendo contra la política de pureza en torno al uso de IA.
 
 ## Evidence
-- El diálogo con Cat Hicks se estructura en torno a «starting by listening» para acordar normas de uso de IA — source: d8cdb516fcf9f5fe
+- El diálogo con Cat Hicks argumenta que las normas de IA deberían empezar «by listening» — source: d8cdb516fcf9f5fe
+- Discute ética, aprendizaje y obligaciones mutuas entre practicantes, con advertencia contra la política de pureza — source: d8cdb516fcf9f5fe
+- El analista lo resume como ética de IA basada en escuchar a practicantes y evitar política de pureza — source: sig-3598fb1981a6
 
 ## Why it matters
-Para un lead y docente, sugiere introducir IA en un equipo o clase preguntando por las prácticas existentes antes de fijar reglas. Es una postura de proceso, no una práctica verificada.
+Da al lead una postura para fijar normas de equipo: escuchar antes de prescribir. No mide efecto sobre estimación, alcance ni docencia, así que alimenta la conversación, no el manual.
 
-Refuerza la nota previa sobre normas como aprendizaje social con Cat Hicks. Se relaciona con la hipótesis de que las normas aprendidas socialmente son diálogo, no práctica medida.
-
----
+Es la misma idea ya registrada en el grafo bajo las notas de normas de uso de IA como aprendizaje social y como obligación mutua. Se apoya en la nota de ética de IA relacional.
 
 ## Links
 - supports → [[normas-de-uso-de-ia-como-aprendizaje-social-con-cat-hicks]]
 - relates_to → [[normas-de-uso-de-ia-aprendidas-socialmente-hipotesis-sin-practica]]
+- relates_to → [[normas-de-uso-de-ia-como-aprendizaje-social-con-cat-hicks]]
+- relates_to → [[normas-de-uso-de-ia-como-obligacion-mutua-y-escucha]]
+- relates_to → [[etica-de-ia-relacional-escuchar-antes-que-reglas]]

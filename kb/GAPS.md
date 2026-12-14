@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-13 — 1524 entries, highest priority first._
+_Updated 2026-12-14 — 1533 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -253,6 +253,16 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-28'
+- id: gap-c9dca152cf
+  type: contradiction
+  description: Unresolved contradiction between 'desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos'
+    and 'desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos'
+  related_notes:
+  - desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos
+  - desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos
+  priority: 0.9
+  status: open
+  created: '2026-12-14'
 - id: gap-b960a42f22
   type: contradiction
   description: Unresolved contradiction between 'disposicion-a-parecer-estupido-tiene-costes'
@@ -4077,6 +4087,15 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-19'
+- id: gap-8f6af05c90
+  type: open_question
+  description: Note 'claude-code-source-leak-conditions-parts-unspecified' has decayed
+    — does it still hold?
+  related_notes:
+  - claude-code-source-leak-conditions-parts-unspecified
+  priority: 0.7
+  status: open
+  created: '2026-12-14'
 - id: gap-91403f234d
   type: open_question
   description: Note 'claude-code-system-prompt-doc-sin-analisis-de-condiciones' has
@@ -4257,6 +4276,15 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-24'
+- id: gap-c6fe731c56
+  type: open_question
+  description: Note 'functional-html-sin-segundo-corpus-tema-sin-literatura' has decayed
+    — does it still hold?
+  related_notes:
+  - functional-html-sin-segundo-corpus-tema-sin-literatura
+  priority: 0.7
+  status: open
+  created: '2026-12-14'
 - id: gap-b7d8d7b07f
   type: open_question
   description: Note 'harness-de-seis-pasos-como-scaffold-para-estudiantes-requiere-guardrails'
@@ -4418,6 +4446,15 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-09'
+- id: gap-e8c85f49d4
+  type: open_question
+  description: Note 'irritante-humano-como-estancia-de-docencia-inferencia-no-demostrada'
+    has decayed — does it still hold?
+  related_notes:
+  - irritante-humano-como-estancia-de-docencia-inferencia-no-demostrada
+  priority: 0.7
+  status: open
+  created: '2026-12-14'
 - id: gap-44a24c964f
   type: open_question
   description: Note 'juez-humano-we-and-b-llm-as-a-judge-hackathon-sin-contenido-ingerido'
@@ -4643,6 +4680,15 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-08'
+- id: gap-25a3254926
+  type: open_question
+  description: Note 'react-hooks-call-order-como-fundamento-fuera-del-brief' has decayed
+    — does it still hold?
+  related_notes:
+  - react-hooks-call-order-como-fundamento-fuera-del-brief
+  priority: 0.7
+  status: open
+  created: '2026-12-14'
 - id: gap-b38ef45d38
   type: open_question
   description: Note 'release-2026-8-31-filtro-pierde-contenido-que-si-seria-util'
@@ -5084,6 +5130,15 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-10'
+- id: gap-abed90257a
+  type: open_question
+  description: Note 'human-irritant-como-cargo-cult-de-proceso' has decayed — does
+    it still hold?
+  related_notes:
+  - human-irritant-como-cargo-cult-de-proceso
+  priority: 0.7
+  status: open
+  created: '2026-12-14'
 - id: gap-980a0ce7c1
   type: open_question
   description: Note 'humildad-condicionada-por-audiencia-y-apuestas' has decayed —
@@ -7139,6 +7194,14 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-13'
+- id: gap-07a95c6dc4
+  type: thin_evidence
+  description: Note 'slop-snob-marco-aditivo-vs-violacion-de-la-ia' rests on 1 source(s)
+  related_notes:
+  - slop-snob-marco-aditivo-vs-violacion-de-la-ia
+  priority: 0.5
+  status: open
+  created: '2026-12-14'
 - id: gap-6a46b6baac
   type: thin_evidence
   description: Note 'sonar-expectations-disclaimer' rests on 1 source(s)
@@ -8662,6 +8725,15 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
+- id: gap-e81f276745
+  type: thin_evidence
+  description: Note 'gobierno-de-documentos-de-decision-con-ia-como-criterio-sin-evidencia'
+    rests on 1 source(s)
+  related_notes:
+  - gobierno-de-documentos-de-decision-con-ia-como-criterio-sin-evidencia
+  priority: 0.5
+  status: open
+  created: '2026-12-14'
 - id: gap-ac3cea3402
   type: thin_evidence
   description: Note 'hackathon-wandb-llm-as-a-judge-tangencial-por-definicion-de-llm-evaluation'
@@ -10505,6 +10577,15 @@ _Updated 2026-12-13 — 1524 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-08'
+- id: gap-95d4858753
+  type: thin_evidence
+  description: Note 'cluster-open-source-ai-without-jensen-veredicto-debil-sin-material-del-brief'
+    rests on 1 source(s)
+  related_notes:
+  - cluster-open-source-ai-without-jensen-veredicto-debil-sin-material-del-brief
+  priority: 0.5
+  status: open
+  created: '2026-12-14'
 - id: gap-d9787879f6
   type: thin_evidence
   description: Note 'cluster-php-security-heterogeneo-mismatch-de-topico' rests on

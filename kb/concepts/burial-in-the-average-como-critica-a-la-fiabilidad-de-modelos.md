@@ -10,17 +10,20 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-29'
-updated: '2026-11-29'
+updated: '2026-12-14'
 sources:
 - b4bb15c8b88654d9
 tags:
-- modelos
-- varianza
-- fiabilidad
 - agencia-humana
+- diversity
+- fiabilidad
+- model-behavior
+- modelos
+- teaching-stance
+- varianza
 base_confidence: 0.4
 half_life_days: 180
-last_reinforced: '2026-11-29'
+last_reinforced: '2026-12-14'
 provenance:
   scale: S
   query: null
@@ -31,20 +34,31 @@ links:
   type: supports
 - to: revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos
   type: relates_to
+- to: divergencia-del-promedio-como-argumento-para-revision-humana
+  type: relates_to
+- to: slop-snob-marco-aditivo-vs-violacion-de-la-ia
+  type: relates_to
+- to: irritante-humano-como-estancia-de-docencia-inferencia-no-demostrada
+  type: relates_to
 ---
 
 ## What it is
-Los modelos de IA canjean diversidad por fiabilidad: al optimizar por respuestas consistentes, aplanan la varianza. Dejados sin control, «nos entierran en la medianía». El contrapeso propuesto es ser un irritante que empuja fuera del camino pavimentado, preservando agencia humana.
+El autor sostiene que los modelos «trade diversity for reliability» y «bury us in the average», y que el rol humano es ser «the irritant that pushes them off the paved path». Es una tesis de ensayo sobre el comportamiento de los modelos, no una medición.
 
 ## Evidence
-- «AI models trade diversity for reliability and, left unchecked, 'bury us in the average'; the counter is to be an irritant pushing off the paved path» — source: b4bb15c8b88654d9.
+- El autor argumenta que los modelos «trade diversity for reliability» y «bury us in the average» — source: b4bb15c8b88654d9
+- El rol humano se formula como «the irritant that pushes them off the paved path» — source: b4bb15c8b88654d9
+- El analista lo mapea a una estancia de docencia y liderazgo: curar y empujar más allá de los defaults del modelo — source: sig-3598fb1981a6
 
 ## Why it matters
-Para un líder que adopta agentes, la subida de volumen no elimina el deber de fijar gusto y revisar: si los agentes aplanan la varianza, la revisión y el criterio humano se vuelven funciones explícitas del equipo. El claim es de un ensayo, no una medición.
+Si se acepta la tesis, cambia la revisión de output: el trabajo humano no es aceptar lo plausible sino forzar diversidad. La conexión con docencia es analogía del analista, no hallazgo.
 
-Sostiene la nota de modelos que intercambian diversidad por fiabilidad y la de «divergencia del promedio como argumento para revisión humana». Se relaciona con el clúster «Revolution vs Renaissance» como preocupación adyacente: discurso de IA, no hallazgo del ancla.
+Es la misma tesis ya registrada en el grafo bajo «bury us in the average». Se apoya en el argumento de que la revisión humana es necesaria frente al promedio, y alimenta el marco aditivo-vs-violación.
 
 ## Links
 - supports → [[modelos-intercambian-diversidad-por-fiabilidad-irritante-fuera-del-promedio]]
 - supports → [[divergencia-del-promedio-como-argumento-para-revision-humana]]
 - relates_to → [[revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos]]
+- relates_to → [[divergencia-del-promedio-como-argumento-para-revision-humana]]
+- relates_to → [[slop-snob-marco-aditivo-vs-violacion-de-la-ia]]
+- relates_to → [[irritante-humano-como-estancia-de-docencia-inferencia-no-demostrada]]

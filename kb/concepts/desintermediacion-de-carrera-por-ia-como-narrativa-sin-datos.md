@@ -9,16 +9,19 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-28'
-updated: '2026-11-28'
+updated: '2026-12-14'
 sources:
 - 9092c0c6b90504b8
 tags:
-- desintermediacion
+- career-anxiety
 - carrera
+- desintermediacion
+- labor-market
+- single-voice
 - thariq-shihipar
 base_confidence: 0.1
 half_life_days: 180
-last_reinforced: '2026-11-28'
+last_reinforced: '2026-12-14'
 provenance:
   scale: S
   query: null
@@ -27,19 +30,26 @@ links:
   type: relates_to
 - to: thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten
   type: contradicts
+- to: precariedad-de-carrera-por-ia-relato-de-un-dev-sin-datos
+  type: relates_to
+- to: desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos
+  type: contradicts
 ---
 
 ## What it is
-Relato personal: el autor, formado en arte y medios, entró a web development de forma no planificada y ahora siente que su salida de la industria también podría ser no planificada por la IA. La desintermediación se presenta como trayectoria vivida, no como tendencia medida.
+Un developer con formación en arte, literatura y medios describe sentir que la IA podría terminar con su carrera de software. Ilustra ansiedad laboral entre developers en activo, como testimonio personal, sin datos de mercado.
 
 ## Evidence
-- El autor, formado en arte y medios, entró a web development de forma no planeada y ahora siente que su salida de la industria también podría ser no planeada por la IA — fuente: 9092c0c6b90504b8
+- Un developer con formación en arte/literatura/medios describe que la IA podría terminar con su carrera de software — source: 9092c0c6b90504b8
+- El analista lo registra como ilustración de ansiedad laboral entre developers en activo — source: sig-3598fb1981a6
 
 ## Why it matters
-Es el contrapeso al optimismo de coexistencia del mismo clúster: si la salida de la industria puede ocurrir sin plan, el «tiempo para pulir» de la tesis Revolución/Renacimiento no está garantizado para quien está dentro. No aporta evidencia sobre estimación, secuenciación ni docencia.
+Da a un lead contexto emocional del equipo, no una predicción de mercado. Tratarlo como dato de desintermediación sería confundir testimonio con medición.
 
-Contradice en tensión —no en datos— la coexistencia planteada en `thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten`: una tesis asume tiempo para el pulido, la otra asume salida no planificada. Se relaciona con `precariedad-de-carrera-en-web-dev-con-ia-como-narrativa-sin-datos`, que es el mismo tipo de narrativa de un practicante.
+Se relaciona con las notas ya existentes sobre precariedad narrativa de un dev sin datos. Marca `contradicts` implícito contra la nota homónima que la registra como narrativa sin datos: aquí el clúster aporta otra instancia de la misma clase, no una refutación.
 
 ## Links
 - relates_to → [[precariedad-de-carrera-en-web-dev-con-ia-como-narrativa-sin-datos]]
 - contradicts → [[thariq-shihipar-revolucion-vs-renacimiento-salida-masiva-y-craft-coexisten]]
+- relates_to → [[precariedad-de-carrera-por-ia-relato-de-un-dev-sin-datos]]
+- contradicts → [[desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos]]

@@ -1,7 +1,7 @@
 ---
 id: six-pagers-de-amazon-degradados-por-ciclo-ia-genera-ia-lee
-title: '«Six-pagers» de Amazon degradados por un ciclo IA-genera / IA-lee: claim de
-  un ex-ingeniero, sin datos'
+title: '«Six-pagers» de Amazon degradados por ciclo IA-genera / IA-lee: claim de un
+  ex-ingeniero, sin datos'
 type: concept
 topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace mejor su
   trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico
@@ -10,22 +10,25 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-08'
-updated: '2026-12-12'
+updated: '2026-12-14'
 sources:
 - 7f61c56bb341b1d2
 - sig-7845c82843a5
 tags:
 - agentes-ia
+- ai-generated-documents
 - amazon
 - artefactos-de-decision
+- decision-making
 - documentacion
 - escritura-tecnica
 - juicio
 - practica-organizacional
+- single-source
 - six-pagers
 base_confidence: 0.2
 half_life_days: 180
-last_reinforced: '2026-12-12'
+last_reinforced: '2026-12-14'
 provenance:
   scale: S
   query: null
@@ -38,21 +41,28 @@ links:
   type: relates_to
 - to: seis-pagers-como-ritual-sin-evidencia-de-degradacion
   type: contradicts
+- to: implicacion-para-lideres-presupuestar-mantenimiento-no-solo-generacion
+  type: relates_to
+- to: gobierno-de-documentos-de-decision-con-ia-como-criterio-sin-evidencia
+  type: relates_to
 ---
 
 ## What it is
-Un ex-ingeniero de Amazon sostiene que los six-pagers generados por IA y leídos por IA socavan la cultura de escritura que sostenía la buena toma de decisiones en la empresa. Es un claim de autor único, sin datos de decisión ni baseline de calidad documental.
+Un ex-ingeniero de Amazon advierte que los «six-pager» de decisión se están volviendo cada vez más generados por IA y leídos por IA, y sostiene que esto degrada la calidad de las decisiones. Es una anécdota de un solo autor, sin medición.
 
 ## Evidence
-- Un ex-ingeniero de Amazon argumenta que documentos six-pager generados y leídos por IA están minando la cultura de escritura que soportaba la buena toma de decisiones — source: 7f61c56bb341b1d2
+- Un ex-ingeniero de Amazon advierte que los «six-pager» son cada vez más generados y leídos por IA, y lo califica de negativo para la calidad de decisión — source: 7f61c56bb341b1d2
+- El analista lo registra como ejemplo de «over-reliance on AI-generated artifacts» degradando la toma de decisiones — source: sig-3598fb1981a6
 
 ## Why it matters
-Si el claim se sostiene, el ritual organizacional que fuerza razonamiento explícito se convierte en un bucle IA-IA que preserva formato y pierde juicio. Para un líder de equipo chico la implicación operativa sería exigir autoría humana del razonamiento y usar IA solo como borrador.
+Si se toma como hipótesis, afecta los documentos de estimación y alcance que produce un lead: el valor del six-pager está en el razonamiento humano que fuerza, no en el artefacto. Extrapolarlo a todos los equipos es inseguro con esta evidencia.
 
-Se relaciona con el argumento mantenimiento-vs-generación: la generación barata no elimina el coste del juicio que el artefacto debía transportar. Contradice la lectura de que el six-pager sigue siendo un ritual intacto, porque la única evidencia disponible es un relato de autor.
+Conecta con la práctica de liderazgo de presupuestar y documentar decisiones. La nota sobre gobernar documentos de decisión con IA recoge el riesgo sin sobrerreaccionar.
 
 ## Links
 - relates_to → [[agentes-ia-aceleran-trabajo-acotado-y-verificable]]
 - derived_from → [[discurso-publico-sobre-ia-no-es-evidencia-de-practica-con-agentes]]
 - relates_to → [[agentes-abatatan-ports-mantener-sigue-costoso]]
 - contradicts → [[seis-pagers-como-ritual-sin-evidencia-de-degradacion]]
+- relates_to → [[implicacion-para-lideres-presupuestar-mantenimiento-no-solo-generacion]]
+- relates_to → [[gobierno-de-documentos-de-decision-con-ia-como-criterio-sin-evidencia]]
