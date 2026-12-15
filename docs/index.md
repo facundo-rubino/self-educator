@@ -1,9 +1,19 @@
-# Brief — 2026-12-14
+# Brief — 2026-12-15
 
-Hoy no pasó nada que pase el filtro.
+## Los titulares
 
-No es un error: es el sistema haciendo su trabajo. Tomate el café tranquilo.
+1. [v2.1.347](tag:github.com,2008:Repository/937253475/v2.1.347) — *IA y agentes en mi trabajo*
 
 ---
 
-<sub>0 señales consideradas, 0 descartadas por no ser de ningún tema, 5 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
+## IA y agentes en mi trabajo
+
+### [v2.1.347](tag:github.com,2008:Repository/937253475/v2.1.347)
+
+This cluster is a thin, single-document signal: a changelog excerpt for version v2.1.347 of a Claude-family agentic coding tool
+
+<sub>fuentes: rss · confianza: 18%</sub>
+
+---
+
+<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 4 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>

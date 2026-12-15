@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-14 — 1533 entries, highest priority first._
+_Updated 2026-12-15 — 1541 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2486,6 +2486,15 @@ _Updated 2026-12-14 — 1533 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-22'
+- id: gap-f718f34a9e
+  type: open_question
+  description: Note 'claude-code-v2-1-347-prompt-adicional-vscode-background' has
+    decayed — does it still hold?
+  related_notes:
+  - claude-code-v2-1-347-prompt-adicional-vscode-background
+  priority: 0.7
+  status: open
+  created: '2026-12-15'
 - id: gap-4e33ed5877
   type: open_question
   description: Note 'claude-como-diario-reporte-a-policia-riesgo-confidencialidad'
@@ -4285,6 +4294,15 @@ _Updated 2026-12-14 — 1533 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-14'
+- id: gap-a1679f2790
+  type: open_question
+  description: Note 'gobierno-de-documentos-de-decision-con-ia-como-criterio-sin-evidencia'
+    has decayed — does it still hold?
+  related_notes:
+  - gobierno-de-documentos-de-decision-con-ia-como-criterio-sin-evidencia
+  priority: 0.7
+  status: open
+  created: '2026-12-15'
 - id: gap-b7d8d7b07f
   type: open_question
   description: Note 'harness-de-seis-pasos-como-scaffold-para-estudiantes-requiere-guardrails'
@@ -4950,6 +4968,15 @@ _Updated 2026-12-14 — 1533 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-10'
+- id: gap-771e10d00a
+  type: open_question
+  description: Note 'ausencia-de-conexion-con-el-brief-es-artefacto-de-muestreo' has
+    decayed — does it still hold?
+  related_notes:
+  - ausencia-de-conexion-con-el-brief-es-artefacto-de-muestreo
+  priority: 0.7
+  status: open
+  created: '2026-12-15'
 - id: gap-34b28571ef
   type: open_question
   description: Note 'bof-agentic-engineering-sf-14-octubre-sin-contenido-ingerido'
@@ -5148,6 +5175,15 @@ _Updated 2026-12-14 — 1533 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-10'
+- id: gap-93a58400f1
+  type: open_question
+  description: Note 'hy3-tangencial-al-brief-de-agentes-y-liderazgo' has decayed —
+    does it still hold?
+  related_notes:
+  - hy3-tangencial-al-brief-de-agentes-y-liderazgo
+  priority: 0.7
+  status: open
+  created: '2026-12-15'
 - id: gap-ea003b0105
   type: open_question
   description: Note 'identificar-no-es-reconocer-en-la-fuente' has decayed — does
@@ -5947,6 +5983,33 @@ _Updated 2026-12-14 — 1533 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-04'
+- id: gap-aaeb430138
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-347-eval-builder-beta-review-pasados-prs' rests
+    on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-347-eval-builder-beta-review-pasados-prs
+  priority: 0.5
+  status: open
+  created: '2026-12-15'
+- id: gap-04eafd5f1d
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-347-permiso-accion-bloqueada-por-auto-mode'
+    rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-347-permiso-accion-bloqueada-por-auto-mode
+  priority: 0.5
+  status: open
+  created: '2026-12-15'
+- id: gap-8a3167040e
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-347-prompt-adicional-vscode-background' rests
+    on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-347-prompt-adicional-vscode-background
+  priority: 0.5
+  status: open
+  created: '2026-12-15'
 - id: gap-1db07d3cdd
   type: thin_evidence
   description: Note 'claude-como-diario-reporte-a-policia-riesgo-confidencialidad'
@@ -10498,6 +10561,15 @@ _Updated 2026-12-14 — 1533 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-05'
+- id: gap-42d744224f
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-347-singleton-changelog-engagement-cero' rests
+    on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-347-singleton-changelog-engagement-cero
+  priority: 0.5
+  status: open
+  created: '2026-12-15'
 - id: gap-2d41f963c4
   type: thin_evidence
   description: Note 'claude-fable-5-2-identificador-de-modelo-no-verificado' rests

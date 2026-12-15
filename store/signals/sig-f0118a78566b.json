@@ -1,0 +1,29 @@
+{
+  "id": "sig-f0118a78566b",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’",
+  "member_doc_ids": [
+    "1343a47775f404dc"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+  "theme": "",
+  "scores": {
+    "relevance": 0.0,
+    "novelty": 0.4084,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.3021,
+  "first_seen": "2026-12-14T13:46:03Z",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}
