@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-15 — 1541 entries, highest priority first._
+_Updated 2026-12-16 — 1543 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -5265,6 +5265,15 @@ _Updated 2026-12-15 — 1541 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-07'
+- id: gap-139b99f566
+  type: open_question
+  description: Note 'mcp-fechas-2026-sinteticas-no-corroborables' has decayed — does
+    it still hold?
+  related_notes:
+  - mcp-fechas-2026-sinteticas-no-corroborables
+  priority: 0.7
+  status: open
+  created: '2026-12-16'
 - id: gap-ce0478b954
   type: open_question
   description: Note 'mcp-release-stubs-como-artefacto-de-feed' has decayed — does
@@ -5328,6 +5337,15 @@ _Updated 2026-12-15 — 1541 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-02'
+- id: gap-db246739b6
+  type: open_question
+  description: Note 'nombrar-figuras-publicas-sin-evidencia-de-practica-de-ingenieria'
+    has decayed — does it still hold?
+  related_notes:
+  - nombrar-figuras-publicas-sin-evidencia-de-practica-de-ingenieria
+  priority: 0.7
+  status: open
+  created: '2026-12-16'
 - id: gap-ce0948ba05
   type: open_question
   description: Note 'open-source-ai-without-jensen-marco-post-jensen-sin-contenido-verificable'

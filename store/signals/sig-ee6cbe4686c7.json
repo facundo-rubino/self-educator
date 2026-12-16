@@ -1,0 +1,29 @@
+{
+  "id": "sig-ee6cbe4686c7",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "datasette-secrets 0.3a1",
+  "member_doc_ids": [
+    "788cf21f15e89ae5"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+  "theme": "oficio-dev",
+  "scores": {
+    "relevance": 0.3333,
+    "novelty": 0.4023,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.4172,
+  "first_seen": "2026-12-15T22:27:05Z",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}

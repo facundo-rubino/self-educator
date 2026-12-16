@@ -1,19 +1,19 @@
-# Brief — 2026-12-15
+# Brief — 2026-12-16
 
 ## Los titulares
 
-1. [v2.1.347](tag:github.com,2008:Repository/937253475/v2.1.347) — *IA y agentes en mi trabajo*
+1. [Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [v2.1.347](tag:github.com,2008:Repository/937253475/v2.1.347)
+### [Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html)
 
-This cluster is a thin, single-document signal: a changelog excerpt for version v2.1.347 of a Claude-family agentic coding tool
+El clúster contiene un único fragmento truncado [bb79ccca140c6968] que reporta la celebración de un Thoughtworks Future of Software Development Retreat en Rishikesh, India, centrado en la «agentic engineering» (ingenier…
 
-<sub>fuentes: rss · confianza: 18%</sub>
+<sub>fuentes: rss · confianza: 10%</sub>
 
 ---
 
-<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 4 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
+<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 5 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>

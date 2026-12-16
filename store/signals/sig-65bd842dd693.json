@@ -13,12 +13,12 @@
   "theme": "",
   "scores": {
     "relevance": 0.0,
-    "novelty": 0.0,
+    "novelty": 0.1188,
     "corroboration": 0.5,
     "velocity": 0.5,
     "surprise": 0.5
   },
-  "aggregate_score": 0.2,
+  "aggregate_score": 0.2297,
   "first_seen": "2024-08-27T10:53:00Z",
   "sources_count": 1,
   "status": "candidate",
