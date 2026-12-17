@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-16 — 1543 entries, highest priority first._
+_Updated 2026-12-17 — 1550 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2495,6 +2495,24 @@ _Updated 2026-12-16 — 1543 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-15'
+- id: gap-e7e6277453
+  type: open_question
+  description: Note 'claude-code-v2-1-349-plugin-claude-platform-busqueda-de-docs-api'
+    has decayed — does it still hold?
+  related_notes:
+  - claude-code-v2-1-349-plugin-claude-platform-busqueda-de-docs-api
+  priority: 0.7
+  status: open
+  created: '2026-12-17'
+- id: gap-d71f1f85a0
+  type: open_question
+  description: Note 'claude-code-v2-1-349-suscripcion-eventos-mcp-opt-in-beta' has
+    decayed — does it still hold?
+  related_notes:
+  - claude-code-v2-1-349-suscripcion-eventos-mcp-opt-in-beta
+  priority: 0.7
+  status: open
+  created: '2026-12-17'
 - id: gap-4e33ed5877
   type: open_question
   description: Note 'claude-como-diario-reporte-a-policia-riesgo-confidencialidad'
@@ -4932,6 +4950,15 @@ _Updated 2026-12-16 — 1543 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-09'
+- id: gap-97aa5b179d
+  type: open_question
+  description: Note 'anuncio-de-modelo-local-no-demuestra-utilidad-para-agentes' has
+    decayed — does it still hold?
+  related_notes:
+  - anuncio-de-modelo-local-no-demuestra-utilidad-para-agentes
+  priority: 0.7
+  status: open
+  created: '2026-12-17'
 - id: gap-36f7452a60
   type: open_question
   description: Note 'aplicar-evals-nlp-a-agentes-de-codigo-seria-extrapolacion' has
@@ -5022,6 +5049,15 @@ _Updated 2026-12-16 — 1543 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-23'
+- id: gap-9b09839090
+  type: open_question
+  description: Note 'claude-code-v2-1-349-changelog-de-release-singleton' has decayed
+    — does it still hold?
+  related_notes:
+  - claude-code-v2-1-349-changelog-de-release-singleton
+  priority: 0.7
+  status: open
+  created: '2026-12-17'
 - id: gap-e2e351c3e2
   type: open_question
   description: Note 'clef-cloudflare-titulo-de-envio-sin-sustancia-tecnica' has decayed
@@ -6028,6 +6064,24 @@ _Updated 2026-12-16 — 1543 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-15'
+- id: gap-3167a916ea
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-349-plugin-claude-platform-busqueda-de-docs-api'
+    rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-349-plugin-claude-platform-busqueda-de-docs-api
+  priority: 0.5
+  status: open
+  created: '2026-12-17'
+- id: gap-e3dbb97233
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-349-suscripcion-eventos-mcp-opt-in-beta' rests
+    on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-349-suscripcion-eventos-mcp-opt-in-beta
+  priority: 0.5
+  status: open
+  created: '2026-12-17'
 - id: gap-1db07d3cdd
   type: thin_evidence
   description: Note 'claude-como-diario-reporte-a-policia-riesgo-confidencialidad'
@@ -10588,6 +10642,15 @@ _Updated 2026-12-16 — 1543 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-15'
+- id: gap-e081037b5b
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-349-changelog-de-release-singleton' rests on
+    1 source(s)
+  related_notes:
+  - claude-code-v2-1-349-changelog-de-release-singleton
+  priority: 0.5
+  status: open
+  created: '2026-12-17'
 - id: gap-2d41f963c4
   type: thin_evidence
   description: Note 'claude-fable-5-2-identificador-de-modelo-no-verificado' rests
