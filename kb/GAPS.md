@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-17 — 1550 entries, highest priority first._
+_Updated 2026-12-18 — 1558 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -5762,6 +5762,15 @@ _Updated 2026-12-17 — 1550 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-13'
+- id: gap-a8d38df26e
+  type: thin_evidence
+  description: Note 'ansiedad-por-extincion-de-carrera-dev-ante-ia-ensayo-practicante'
+    rests on 1 source(s)
+  related_notes:
+  - ansiedad-por-extincion-de-carrera-dev-ante-ia-ensayo-practicante
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
 - id: gap-7881ba56d5
   type: thin_evidence
   description: Note 'anthropic-claude-code-eval-tooling-build-eval-hill-climb' rests
@@ -5869,6 +5878,15 @@ _Updated 2026-12-17 — 1550 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-07'
+- id: gap-1358ab9f6a
+  type: thin_evidence
+  description: Note 'cal-newport-a-frontier-labs-como-brazen-en-el-cluster' rests
+    on 1 source(s)
+  related_notes:
+  - cal-newport-a-frontier-labs-como-brazen-en-el-cluster
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
 - id: gap-379f6419b4
   type: thin_evidence
   description: Note 'cautela-de-buenos-devs-ante-agentes-como-juicio-de-oficio' rests
@@ -6427,6 +6445,15 @@ _Updated 2026-12-17 — 1550 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-28'
+- id: gap-0af2d4f06f
+  type: thin_evidence
+  description: Note 'ee7d97417bb16595-900-herramientas-ai-open-source-como-escala-de-ecosistema'
+    rests on 1 source(s)
+  related_notes:
+  - ee7d97417bb16595-900-herramientas-ai-open-source-como-escala-de-ecosistema
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
 - id: gap-1eb551566d
   type: thin_evidence
   description: Note 'encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling'
@@ -6695,6 +6722,15 @@ _Updated 2026-12-17 — 1550 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-17'
+- id: gap-90ec7bd93d
+  type: thin_evidence
+  description: Note 'incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes' rests on
+    1 source(s)
+  related_notes:
+  - incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
 - id: gap-756e0695b3
   type: thin_evidence
   description: Note 'ingenieria-de-modelos-como-cadena-de-pequenas-decisiones' rests
@@ -7293,6 +7329,15 @@ _Updated 2026-12-17 — 1550 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-05'
+- id: gap-546d5f2e3c
+  type: thin_evidence
+  description: Note 'revision-de-codigo-ai-como-nicho-pagado-150-250-por-hora' rests
+    on 1 source(s)
+  related_notes:
+  - revision-de-codigo-ai-como-nicho-pagado-150-250-por-hora
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
 - id: gap-527de369fc
   type: thin_evidence
   description: Note 'scrimshaw-jukebox-cluster-heterogeneo-rss-sin-hilo-conductor'
@@ -7466,6 +7511,24 @@ _Updated 2026-12-17 — 1550 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-05'
+- id: gap-d31e3eab57
+  type: thin_evidence
+  description: Note 'top-5-ai-dev-trends-2026-lista-etiquetas-sin-detalle' rests on
+    1 source(s)
+  related_notes:
+  - top-5-ai-dev-trends-2026-lista-etiquetas-sin-detalle
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
+- id: gap-ca6a0bae51
+  type: thin_evidence
+  description: Note 'trace-bill-y-lobbying-de-modelos-abiertos-en-el-cluster' rests
+    on 1 source(s)
+  related_notes:
+  - trace-bill-y-lobbying-de-modelos-abiertos-en-el-cluster
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
 - id: gap-c83573f0fe
   type: thin_evidence
   description: Note 'transform-order-en-css-afecta-el-zoom' rests on 1 source(s)
@@ -13014,6 +13077,15 @@ _Updated 2026-12-17 — 1550 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-30'
+- id: gap-9aa50bfb9c
+  type: thin_evidence
+  description: Note 'relevancia-1-00-novelty-0-14-artefacto-de-seed-de-cluster' rests
+    on 1 source(s)
+  related_notes:
+  - relevancia-1-00-novelty-0-14-artefacto-de-seed-de-cluster
+  priority: 0.5
+  status: open
+  created: '2026-12-18'
 - id: gap-39e700ab5e
   type: thin_evidence
   description: Note 'relevancia-baja-novedad-nula-corroboracion-alta-no-son-senal'

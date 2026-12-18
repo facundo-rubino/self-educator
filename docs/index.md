@@ -1,18 +1,18 @@
-# Brief — 2026-12-17
+# Brief — 2026-12-18
 
 ## Los titulares
 
-1. [v2.1.349](tag:github.com,2008:Repository/937253475/v2.1.349) — *IA y agentes en mi trabajo*
+1. [Top 5 AI Software Development Trends of 2026](https://latent.space/p/top-5-ai-dev-trends-2026/) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [v2.1.349](tag:github.com,2008:Repository/937253475/v2.1.349)
+### [Top 5 AI Software Development Trends of 2026](https://latent.space/p/top-5-ai-dev-trends-2026/)
 
-The cluster is a single low-engagement RSS changelog entry for Claude Code v2.1.349, not a body of evidence about technical leadership or teaching practice
+The cluster is framed around 'Top 5 AI Software Development Trends of 2026' but the documents themselves do not substantiate a coherent, novel trend finding for a technical lead / enseña-a-programar audience
 
-<sub>fuentes: rss · confianza: 12%</sub>
+<sub>fuentes: rss · confianza: 30%</sub>
 
 ---
 
