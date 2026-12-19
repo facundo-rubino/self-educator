@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-18 — 1558 entries, highest priority first._
+_Updated 2026-12-19 — 1568 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2306,6 +2306,15 @@ _Updated 2026-12-18 — 1558 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-13'
+- id: gap-b673387fb2
+  type: open_question
+  description: Note 'ansiedad-por-extincion-de-carrera-dev-ante-ia-ensayo-practicante'
+    has decayed — does it still hold?
+  related_notes:
+  - ansiedad-por-extincion-de-carrera-dev-ante-ia-ensayo-practicante
+  priority: 0.7
+  status: open
+  created: '2026-12-19'
 - id: gap-376d9c154f
   type: open_question
   description: Note 'anthropic-claude-code-eval-tooling-build-eval-hill-climb' has
@@ -2414,6 +2423,15 @@ _Updated 2026-12-18 — 1558 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-07'
+- id: gap-08971bb72a
+  type: open_question
+  description: Note 'cal-newport-a-frontier-labs-como-brazen-en-el-cluster' has decayed
+    — does it still hold?
+  related_notes:
+  - cal-newport-a-frontier-labs-como-brazen-en-el-cluster
+  priority: 0.7
+  status: open
+  created: '2026-12-19'
 - id: gap-2897a46364
   type: open_question
   description: Note 'cautela-de-buenos-devs-ante-agentes-como-juicio-de-oficio' has
@@ -3511,6 +3529,15 @@ _Updated 2026-12-18 — 1558 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-05'
+- id: gap-bacc4fa826
+  type: open_question
+  description: Note 'trace-bill-y-lobbying-de-modelos-abiertos-en-el-cluster' has
+    decayed — does it still hold?
+  related_notes:
+  - trace-bill-y-lobbying-de-modelos-abiertos-en-el-cluster
+  priority: 0.7
+  status: open
+  created: '2026-12-19'
 - id: gap-7107a483f0
   type: open_question
   description: Note 'transform-order-en-css-afecta-el-zoom' has decayed — does it
@@ -4429,6 +4456,15 @@ _Updated 2026-12-18 — 1558 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-21'
+- id: gap-1717046996
+  type: open_question
+  description: Note 'humildad-epistemica-aforismo-sin-aplicacion-al-brief' has decayed
+    — does it still hold?
+  related_notes:
+  - humildad-epistemica-aforismo-sin-aplicacion-al-brief
+  priority: 0.7
+  status: open
+  created: '2026-12-19'
 - id: gap-a7313a9322
   type: open_question
   description: Note 'hy3-cambia-el-motor-de-agentes-de-codigo' has decayed — does
@@ -6100,6 +6136,39 @@ _Updated 2026-12-18 — 1558 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-17'
+- id: gap-067f7f330e
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-353-ctrl-x-d-denegar-bloqueo' rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-353-ctrl-x-d-denegar-bloqueo
+  priority: 0.5
+  status: open
+  created: '2026-12-19'
+- id: gap-c8b9674fbc
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-353-earlier-results-json-cli' rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-353-earlier-results-json-cli
+  priority: 0.5
+  status: open
+  created: '2026-12-19'
+- id: gap-5086cb579c
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-353-skills-desde-mcp-servers-ga' rests on 1
+    source(s)
+  related_notes:
+  - claude-code-v2-1-353-skills-desde-mcp-servers-ga
+  priority: 0.5
+  status: open
+  created: '2026-12-19'
+- id: gap-84e704c624
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-353-thumbnails-ghostty-kitty' rests on 1 source(s)
+  related_notes:
+  - claude-code-v2-1-353-thumbnails-ghostty-kitty
+  priority: 0.5
+  status: open
+  created: '2026-12-19'
 - id: gap-1db07d3cdd
   type: thin_evidence
   description: Note 'claude-como-diario-reporte-a-policia-riesgo-confidencialidad'
@@ -10714,6 +10783,24 @@ _Updated 2026-12-18 — 1558 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-17'
+- id: gap-64d4dbc4be
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-353-changelog-truncado-mid-token' rests on 1
+    source(s)
+  related_notes:
+  - claude-code-v2-1-353-changelog-truncado-mid-token
+  priority: 0.5
+  status: open
+  created: '2026-12-19'
+- id: gap-116a18941e
+  type: thin_evidence
+  description: Note 'claude-code-v2-1-353-fuera-de-los-ejes-del-brief' rests on 1
+    source(s)
+  related_notes:
+  - claude-code-v2-1-353-fuera-de-los-ejes-del-brief
+  priority: 0.5
+  status: open
+  created: '2026-12-19'
 - id: gap-2d41f963c4
   type: thin_evidence
   description: Note 'claude-fable-5-2-identificador-de-modelo-no-verificado' rests
