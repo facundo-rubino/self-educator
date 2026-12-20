@@ -1,0 +1,29 @@
+{
+  "id": "sig-ecad7f1fe876",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "Quoting Maciej Cegłowski",
+  "member_doc_ids": [
+    "368669df56a2e3ad"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "theme": "",
+  "scores": {
+    "relevance": 0.0,
+    "novelty": 0.3488,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.2872,
+  "first_seen": "2026-12-19T21:53:24Z",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}

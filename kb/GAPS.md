@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-19 — 1568 entries, highest priority first._
+_Updated 2026-12-20 — 1574 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2531,6 +2531,42 @@ _Updated 2026-12-19 — 1568 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-17'
+- id: gap-101c69142e
+  type: open_question
+  description: Note 'claude-code-v2-1-353-ctrl-x-d-denegar-bloqueo' has decayed —
+    does it still hold?
+  related_notes:
+  - claude-code-v2-1-353-ctrl-x-d-denegar-bloqueo
+  priority: 0.7
+  status: open
+  created: '2026-12-20'
+- id: gap-1eddef36a9
+  type: open_question
+  description: Note 'claude-code-v2-1-353-earlier-results-json-cli' has decayed —
+    does it still hold?
+  related_notes:
+  - claude-code-v2-1-353-earlier-results-json-cli
+  priority: 0.7
+  status: open
+  created: '2026-12-20'
+- id: gap-3ee081a39a
+  type: open_question
+  description: Note 'claude-code-v2-1-353-skills-desde-mcp-servers-ga' has decayed
+    — does it still hold?
+  related_notes:
+  - claude-code-v2-1-353-skills-desde-mcp-servers-ga
+  priority: 0.7
+  status: open
+  created: '2026-12-20'
+- id: gap-850f929925
+  type: open_question
+  description: Note 'claude-code-v2-1-353-thumbnails-ghostty-kitty' has decayed —
+    does it still hold?
+  related_notes:
+  - claude-code-v2-1-353-thumbnails-ghostty-kitty
+  priority: 0.7
+  status: open
+  created: '2026-12-20'
 - id: gap-4e33ed5877
   type: open_question
   description: Note 'claude-como-diario-reporte-a-policia-riesgo-confidencialidad'
@@ -2819,6 +2855,15 @@ _Updated 2026-12-19 — 1568 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-20'
+- id: gap-423b6d3450
+  type: open_question
+  description: Note 'evals-faq-destilada-de-5000-ingenieros-y-pms' has decayed — does
+    it still hold?
+  related_notes:
+  - evals-faq-destilada-de-5000-ingenieros-y-pms
+  priority: 0.7
+  status: open
+  created: '2026-12-20'
 - id: gap-32ffcdd671
   type: open_question
   description: Note 'experiencia-de-ia-se-concentra-en-infraestructura-y-seguridad-no-en-modelado'
@@ -3934,6 +3979,15 @@ _Updated 2026-12-19 — 1568 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-30'
+- id: gap-4354215129
+  type: open_question
+  description: Note 'agentes-openai-ataque-a-rubygems' has decayed — does it still
+    hold?
+  related_notes:
+  - agentes-openai-ataque-a-rubygems
+  priority: 0.7
+  status: open
+  created: '2026-12-20'
 - id: gap-87d6667fa5
   type: open_question
   description: Note 'ataque-de-agentes-openai-a-rubygems' has decayed — does it still
