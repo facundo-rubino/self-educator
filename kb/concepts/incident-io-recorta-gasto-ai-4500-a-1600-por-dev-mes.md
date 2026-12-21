@@ -9,16 +9,20 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-18'
-updated: '2026-12-18'
+updated: '2026-12-21'
 sources:
 - ef6f9aaa6f43510e
 tags:
-- cost-governance
 - ai-spend
+- cost-governance
+- coste
+- incident-io
+- presupuesto
 - retrenchment
+- tooling-ia
 base_confidence: 0.4
 half_life_days: 180
-last_reinforced: '2026-12-18'
+last_reinforced: '2026-12-21'
 provenance:
   scale: S
   query: null
@@ -27,19 +31,23 @@ links:
   type: relates_to
 - to: precio-de-token-no-es-coste-total-de-tarea
   type: relates_to
+- to: incident-io-cifras-autodeclaradas-sin-base-de-medicion
+  type: relates_to
 ---
 
 ## What it is
-incident.io redujo su gasto de IA por desarrollador y por mes de ~$4.500 en agosto a ~$1.600 actualmente, un recorte de ~64%.
+incident.io pasó de ~$4.500 a ~$1.600 de gasto de IA por desarrollador al mes, un recorte de ~64%. El dato es una cifra autodeclarada por una sola empresa.
 
 ## Evidence
-- incident.io pasa de ~$4.500 a ~$1.600 por dev y mes en gasto de IA — source: ef6f9aaa6f43510e
+- incident.io redujo el gasto de IA de $4.500 por desarrollador/mes en agosto a $1.600 ahora (~64% de recorte) — source: ef6f9aaa6f43510e
+- La fuente no declara base de medición: no aclara si cuenta asientos, tokens, tooling o uso variable — source: ef6f9aaa6f43510e
 
 ## Why it matters
-La racionalización activa de gasto implica que la adopción de agentes para programar se juzgará por coste por resultado, no por entusiasmo. Para un tech lead de equipo chico es una señal de gobernanza de presupuesto y asientos.
+El gasto de IA por desarrollador se renegocia; no es una suscripción fija por asiento. Un líder debe seguirlo por equipo y esperar re-basear, no asumir un coste plano.
 
-Conecta con el problema del coste descubierto solo al ejecutar y con la distinción precio-por-token vs coste-por-tarea. Es un ítem del clúster heterogéneo.
+El precio por token no equivale al coste total de tarea, que es lo que esta cifra agregada mide de forma imperfecta. La cifra además es autodeclarada y sin normalizar.
 
 ## Links
 - relates_to → [[coste-desconocido-hasta-ejecutar-como-problema-de-presupuesto-de-agente]]
 - relates_to → [[precio-de-token-no-es-coste-total-de-tarea]]
+- relates_to → [[incident-io-cifras-autodeclaradas-sin-base-de-medicion]]

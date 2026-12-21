@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-20 — 1574 entries, highest priority first._
+_Updated 2026-12-21 — 1581 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -1152,6 +1152,16 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-21'
+- id: gap-2e47a27db9
+  type: contradiction
+  description: Unresolved contradiction between 'afirmar-tendencias-desde-listicle-sin-metodologia-seria-invencion'
+    and 'top-5-ai-dev-trends-2026-lista-etiquetas-sin-detalle'
+  related_notes:
+  - afirmar-tendencias-desde-listicle-sin-metodologia-seria-invencion
+  - top-5-ai-dev-trends-2026-lista-etiquetas-sin-detalle
+  priority: 0.9
+  status: open
+  created: '2026-12-21'
 - id: gap-78061e51de
   type: contradiction
   description: Unresolved contradiction between 'ai-coach-como-herramienta-de-foco-personal'
@@ -1722,6 +1732,16 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-18'
+- id: gap-95358f9c1c
+  type: contradiction
+  description: Unresolved contradiction between 'incident-io-cifras-autodeclaradas-sin-base-de-medicion'
+    and 'incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes'
+  related_notes:
+  - incident-io-cifras-autodeclaradas-sin-base-de-medicion
+  - incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes
+  priority: 0.9
+  status: open
+  created: '2026-12-21'
 - id: gap-7b1b893ca7
   type: contradiction
   description: Unresolved contradiction between 'jev-system-one-como-etiqueta-de-vendor'
@@ -1982,6 +2002,16 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-14'
+- id: gap-29a80a0ce5
+  type: contradiction
+  description: Unresolved contradiction between 'revision-de-codigo-ai-como-nicho-pagado-150-250-por-hora'
+    and 'revision-de-codigo-ai-nicho-de-subgrupo-credenciado-no-tasa-de-mercado'
+  related_notes:
+  - revision-de-codigo-ai-como-nicho-pagado-150-250-por-hora
+  - revision-de-codigo-ai-nicho-de-subgrupo-credenciado-no-tasa-de-mercado
+  priority: 0.9
+  status: open
+  created: '2026-12-21'
 - id: gap-d0d178a0b3
   type: contradiction
   description: Unresolved contradiction between 'revolucion-vs-renacimiento-novelty-cero-restatement-de-supuestos-previos'
@@ -2306,6 +2336,15 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-13'
+- id: gap-c445ba474d
+  type: open_question
+  description: Note 'ansiedad-laboral-dev-ante-ia-contexto-de-equipo' has decayed
+    — does it still hold?
+  related_notes:
+  - ansiedad-laboral-dev-ante-ia-contexto-de-equipo
+  priority: 0.7
+  status: open
+  created: '2026-12-21'
 - id: gap-b673387fb2
   type: open_question
   description: Note 'ansiedad-por-extincion-de-carrera-dev-ante-ia-ensayo-practicante'
@@ -5202,6 +5241,15 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-ae76433d14
+  type: open_question
+  description: Note 'docs-css-json-y-cultura-en-el-cluster-sin-relacion-con-la-senal'
+    has decayed — does it still hold?
+  related_notes:
+  - docs-css-json-y-cultura-en-el-cluster-sin-relacion-con-la-senal
+  priority: 0.7
+  status: open
+  created: '2026-12-21'
 - id: gap-e89eef3360
   type: open_question
   description: Note 'ensayo-como-dato-no-como-conclusion' has decayed — does it still
@@ -5852,6 +5900,14 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-13'
+- id: gap-280445aa90
+  type: thin_evidence
+  description: Note 'ansiedad-laboral-dev-ante-ia-contexto-de-equipo' rests on 1 source(s)
+  related_notes:
+  - ansiedad-laboral-dev-ante-ia-contexto-de-equipo
+  priority: 0.5
+  status: open
+  created: '2026-12-21'
 - id: gap-a8d38df26e
   type: thin_evidence
   description: Note 'ansiedad-por-extincion-de-carrera-dev-ante-ia-ensayo-practicante'
@@ -7341,6 +7397,14 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-29'
+- id: gap-264fec7bf2
+  type: thin_evidence
+  description: Note 'open-model-builders-lobbying-regulacion-trace' rests on 1 source(s)
+  related_notes:
+  - open-model-builders-lobbying-regulacion-trace
+  priority: 0.5
+  status: open
+  created: '2026-12-21'
 - id: gap-cc20068a32
   type: thin_evidence
   description: Note 'openai-corta-cursor-titular-sin-detalle' rests on 1 source(s)
@@ -7452,15 +7516,6 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-05'
-- id: gap-546d5f2e3c
-  type: thin_evidence
-  description: Note 'revision-de-codigo-ai-como-nicho-pagado-150-250-por-hora' rests
-    on 1 source(s)
-  related_notes:
-  - revision-de-codigo-ai-como-nicho-pagado-150-250-por-hora
-  priority: 0.5
-  status: open
-  created: '2026-12-18'
 - id: gap-527de369fc
   type: thin_evidence
   description: Note 'scrimshaw-jukebox-cluster-heterogeneo-rss-sin-hilo-conductor'
@@ -10985,6 +11040,15 @@ _Updated 2026-12-20 — 1574 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-28'
+- id: gap-5d86256dd8
+  type: thin_evidence
+  description: Note 'cluster-top-5-2026-sin-evidencia-de-estimacion-secuenciacion-docencia'
+    rests on 1 source(s)
+  related_notes:
+  - cluster-top-5-2026-sin-evidencia-de-estimacion-secuenciacion-docencia
+  priority: 0.5
+  status: open
+  created: '2026-12-21'
 - id: gap-a17e6793ad
   type: thin_evidence
   description: Note 'clustering-por-embedding-produce-falsos-positivos' rests on 1

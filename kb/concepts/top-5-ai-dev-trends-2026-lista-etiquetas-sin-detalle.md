@@ -9,16 +9,18 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-18'
-updated: '2026-12-18'
+updated: '2026-12-21'
 sources:
 - cd98615997c5f0ca
 tags:
+- evidencia-debil
 - listicle
-- trends
 - low-novelty
+- tendencias
+- trends
 base_confidence: 0.35
 half_life_days: 180
-last_reinforced: '2026-12-18'
+last_reinforced: '2026-12-21'
 provenance:
   scale: S
   query: null
@@ -27,20 +29,26 @@ links:
   type: relates_to
 - to: top-5-trends-2026-cluster-heterogeneo-sin-claim-unico
   type: derived_from
+- to: top-5-trends-2026-cluster-heterogeneo-sin-claim-unico
+  type: relates_to
+- to: afirmar-tendencias-desde-listicle-sin-metodologia-seria-invencion
+  type: relates_to
 ---
 
 ## What it is
-El documento ancla del clúster nombra cuatro etiquetas de tendencia —«dim factories», «token-maxxing», «rogue agents» y «SaaSpocalypse»— presentadas como teaser sin detail de apoyo en el texto ingerido. La novelty de 0.14 es consistente con boilerplate de listicle, no con una señal nueva.
+El documento de señal del clúster es un listicle titulado «Top 5 AI Software Development Trends of 2026» que nombra «dim factories», «token-maxxing», «rogue agents» y «SaaSpocalypse» sin argumento, dato ni método evaluable.
 
 ## Evidence
-- El documento de ranking ofrece solo etiquetas de moda sin detail de apoyo — source: cd98615997c5f0ca
-- Novelty 0.14 en el documento mejor rankeado del clúster — source: cd98615997c5f0ca
+- El listicle nombra dim factories, token-maxxing, rogue agents y «SaaSpocalypse» sin argumento, dato ni método — source: cd98615997c5f0ca
+- No desarrolla ninguno de los cinco ítems hasta el nivel de metodología citable — source: cd98615997c5f0ca
 
 ## Why it matters
-Ninguna de las cuatro etiquetas puede tratarse como tendencia establecida: hacerlo sería fabricación. La lista licencia escepticismo hacia el framing «top 5 trends» en lugar de guía de práctica.
+El encuadre de «tendencias» no es evidencia sobre qué funciona; las etiquetas no son corroborables ni accionables para un líder técnico.
 
-Se relaciona con otros casos donde el titular de un clúster no tiene referente en sus documentos. Es la base de la lectura de conjunto del clúster.
+Es el ancla de un clúster heterogéneo sin claim único, y no soporta afirmaciones sobre tendencias.
 
 ## Links
 - relates_to → [[titulo-de-cluster-sin-referente-en-sus-documentos]]
 - derived_from → [[top-5-trends-2026-cluster-heterogeneo-sin-claim-unico]]
+- relates_to → [[top-5-trends-2026-cluster-heterogeneo-sin-claim-unico]]
+- relates_to → [[afirmar-tendencias-desde-listicle-sin-metodologia-seria-invencion]]

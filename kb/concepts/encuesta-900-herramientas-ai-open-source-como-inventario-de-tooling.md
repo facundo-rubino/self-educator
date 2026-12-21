@@ -1,7 +1,7 @@
 ---
 id: encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling
-title: Una encuesta de ~900 herramientas AI open source como inventario para elegir
-  tooling
+title: 'Encuesta de ~900 herramientas AI open source: base de popularidad de tooling
+  sin hallazgos'
 type: concept
 topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace mejor su
   trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico
@@ -10,10 +10,12 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-13'
-updated: '2026-12-14'
+updated: '2026-12-21'
 sources:
 - ee7d97417bb16595
 tags:
+- encuesta
+- evidencia-debil
 - inventario
 - open-source
 - open-source-ai
@@ -22,7 +24,7 @@ tags:
 - vendor-risk
 base_confidence: 0.35
 half_life_days: 180
-last_reinforced: '2026-12-14'
+last_reinforced: '2026-12-21'
 provenance:
   scale: S
   query: null
@@ -37,19 +39,21 @@ links:
   type: relates_to
 - to: grid-open-source-ai-count-como-metrica-de-autor-sin-criterios
   type: relates_to
+- to: analisis-900-herramientas-ai-open-source-solo-framing-y-changelog
+  type: relates_to
 ---
 
 ## What it is
-Una encuesta de ~900 herramientas AI open source populares encontró que el ecosistema había crecido a ~15K repos rastreados en una lista actualizada a diario. Implica un panorama de tooling multi-vendor y en movimiento rápido, no un mundo de un solo stack.
+Existe una encuesta de larga duración sobre ~900 (ahora 15K+) repos pop de IA open source como base de evidencia de popularidad de tooling; el excerpt no trae hallazgos citables.
 
 ## Evidence
-- Encuesta de ~900 herramientas AI open source; el ecosistema se describe como ~15K repos en una lista actualizada a diario — source: ee7d97417bb16595
-- El analista lo interpreta como paisaje de tooling multi-vendor y de movimiento rápido, no de stack único — source: sig-3598fb1981a6
+- Existe una encuesta de ~900 repos de IA open source (15K+ ahora), pero el excerpt no contiene hallazgos citables — source: ee7d97417bb16595
+- Sirve como base de popularidad de tooling, no como hallazgo evaluado — source: ee7d97417bb16595
 
 ## Why it matters
-Para selección de tooling: no hay que partir de un stack de un solo vendor. El conteo y sus criterios de inclusión son del propio autor, así que el dato sostiene «hay mucho» pero no «hay mucho bueno».
+Si se cita, debe hacerse por su framing e inventario, no por conclusiones de calidad o adopción de herramientas.
 
-Es la misma señal de ecosistema de ~15K repos ya registrada en el grafo bajo la lista «Good AI List». La nota sobre la curación como skill escasa depende de este conteo, y la nota de criterios de inclusión lo acota.
+Relacionada con la nota sobre el «Good AI List» como fotografía de ecosistema y con la nota de que solo aporta framing y changelog.
 
 ## Links
 - contradicts → [[analisis-900-herramientas-ai-open-source-solo-framing-y-changelog]]
@@ -57,3 +61,4 @@ Es la misma señal de ecosistema de ~15K repos ya registrada en el grafo bajo la
 - relates_to → [[good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema]]
 - relates_to → [[decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis]]
 - relates_to → [[grid-open-source-ai-count-como-metrica-de-autor-sin-criterios]]
+- relates_to → [[analisis-900-herramientas-ai-open-source-solo-framing-y-changelog]]
