@@ -1,0 +1,29 @@
+{
+  "id": "sig-e3790ca6c0f3",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "2026 Year in Review: Made and Unmade",
+  "member_doc_ids": [
+    "b2b19bc4558a4729"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://nesslabs.com/annual-review-2026?utm_source=rss&utm_medium=rss&utm_campaign=annual-review-2026",
+  "theme": "",
+  "scores": {
+    "relevance": 0.0,
+    "novelty": 0.4706,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.3176,
+  "first_seen": "2026-12-20T15:47:41Z",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}

@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-21 — 1581 entries, highest priority first._
+_Updated 2026-12-22 — 1589 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -3389,6 +3389,15 @@ _Updated 2026-12-21 — 1581 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-29'
+- id: gap-e000f11b26
+  type: open_question
+  description: Note 'open-model-builders-lobbying-regulacion-trace' has decayed —
+    does it still hold?
+  related_notes:
+  - open-model-builders-lobbying-regulacion-trace
+  priority: 0.7
+  status: open
+  created: '2026-12-22'
 - id: gap-bd6c2f7875
   type: open_question
   description: Note 'openai-corta-cursor-titular-sin-detalle' has decayed — does it
@@ -3398,6 +3407,15 @@ _Updated 2026-12-21 — 1581 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-20aa024f3d
+  type: open_question
+  description: Note 'opus-5-6-primer-puesto-artificial-analysis-index-65' has decayed
+    — does it still hold?
+  related_notes:
+  - opus-5-6-primer-puesto-artificial-analysis-index-65
+  priority: 0.7
+  status: open
+  created: '2026-12-22'
 - id: gap-d1e9622b63
   type: open_question
   description: Note 'pi-1-0-mcp-por-defecto-titulo-sin-evidencia-de-implementacion'
@@ -4369,6 +4387,15 @@ _Updated 2026-12-21 — 1581 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-04'
+- id: gap-6a9fb42605
+  type: open_question
+  description: Note 'effort-low-como-palanca-operativa-para-un-lead' has decayed —
+    does it still hold?
+  related_notes:
+  - effort-low-como-palanca-operativa-para-un-lead
+  priority: 0.7
+  status: open
+  created: '2026-12-22'
 - id: gap-6dce6f9f47
   type: open_question
   description: Note 'entrega-de-prompt-monolitico-vs-condicional' has decayed — does
@@ -5304,6 +5331,15 @@ _Updated 2026-12-21 — 1581 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-18'
+- id: gap-4662c4cc85
+  type: open_question
+  description: Note 'falso-match-llm-as-a-judge-evaluacion-vs-brief-de-agentes-y-liderazgo'
+    has decayed — does it still hold?
+  related_notes:
+  - falso-match-llm-as-a-judge-evaluacion-vs-brief-de-agentes-y-liderazgo
+  priority: 0.7
+  status: open
+  created: '2026-12-22'
 - id: gap-3a1aabbeac
   type: open_question
   description: Note 'generalizar-un-error-de-un-post-sin-corrobracion' has decayed
@@ -7413,6 +7449,24 @@ _Updated 2026-12-21 — 1581 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
+- id: gap-7f632008bf
+  type: thin_evidence
+  description: Note 'opus-5-6-migracion-automatica-de-picks-guardados' rests on 1
+    source(s)
+  related_notes:
+  - opus-5-6-migracion-automatica-de-picks-guardados
+  priority: 0.5
+  status: open
+  created: '2026-12-22'
+- id: gap-2e355bd9b6
+  type: thin_evidence
+  description: Note 'opus-5-6-primer-puesto-artificial-analysis-index-65' rests on
+    1 source(s)
+  related_notes:
+  - opus-5-6-primer-puesto-artificial-analysis-index-65
+  priority: 0.5
+  status: open
+  created: '2026-12-22'
 - id: gap-9c80d32321
   type: thin_evidence
   description: Note 'pi-1-0-mcp-por-defecto-titulo-sin-evidencia-de-implementacion'
@@ -8225,6 +8279,15 @@ _Updated 2026-12-21 — 1581 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-27'
+- id: gap-d7143d0311
+  type: thin_evidence
+  description: Note 'promo-2x-usage-limit-reset-navidad-no-es-capacidad' rests on
+    1 source(s)
+  related_notes:
+  - promo-2x-usage-limit-reset-navidad-no-es-capacidad
+  priority: 0.5
+  status: open
+  created: '2026-12-22'
 - id: gap-f58e70ee01
   type: thin_evidence
   description: Note 'prompt-a-herramienta-en-feed-rss-como-artefacto-de-ingesta' rests
@@ -8977,6 +9040,14 @@ _Updated 2026-12-21 — 1581 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-18'
+- id: gap-aa54ac632b
+  type: thin_evidence
+  description: Note 'effort-low-como-palanca-operativa-para-un-lead' rests on 1 source(s)
+  related_notes:
+  - effort-low-como-palanca-operativa-para-un-lead
+  priority: 0.5
+  status: open
+  created: '2026-12-22'
 - id: gap-e4c0f6e2e0
   type: thin_evidence
   description: Note 'el-hackathon-no-sostiene-hallazgo-sobre-evaluacion' rests on

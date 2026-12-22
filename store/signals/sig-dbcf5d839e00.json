@@ -1,0 +1,29 @@
+{
+  "id": "sig-dbcf5d839e00",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "Fragments: December 21",
+  "member_doc_ids": [
+    "54d851cfc0a90260"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://martinfowler.com/fragments/2026-12-21.html",
+  "theme": "ia-agentes",
+  "scores": {
+    "relevance": 0.3333,
+    "novelty": 0.5487,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.4538,
+  "first_seen": "2026-12-21T15:38:00-05:00",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}
