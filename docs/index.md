@@ -1,18 +1,18 @@
-# Brief — 2026-12-22
+# Brief — 2026-12-23
 
 ## Los titulares
 
-1. [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — *IA y agentes en mi trabajo*
+1. [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)
+### [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)
 
-Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 as its (presumably) last releases before Christmas 2026, and the cluster's headline claims are: Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index a…
+The cluster consists of a single low-engagement RSS item announcing a release (llm-anthropic 0.32) that adds two models, claude-opus-5.6 and claude-sonnet-5.6, matching a changelog-style release entry rather than an ana…
 
-<sub>fuentes: rss · confianza: 22%</sub>
+<sub>fuentes: rss · confianza: 8%</sub>
 
 ---
 

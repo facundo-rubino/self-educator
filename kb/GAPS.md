@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-22 — 1589 entries, highest priority first._
+_Updated 2026-12-23 — 1598 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2768,6 +2768,15 @@ _Updated 2026-12-22 — 1589 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-03'
+- id: gap-75bbcb0dc5
+  type: open_question
+  description: Note 'declaude-controversia-safeguards-como-restriccion-de-acceso'
+    has decayed — does it still hold?
+  related_notes:
+  - declaude-controversia-safeguards-como-restriccion-de-acceso
+  priority: 0.7
+  status: open
+  created: '2026-12-23'
 - id: gap-1ee96d6810
   type: open_question
   description: Note 'desintermediacion-de-carrera-por-ia-como-narrativa-sin-datos'
@@ -4207,6 +4216,15 @@ _Updated 2026-12-22 — 1589 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-12'
+- id: gap-a940e1c6ef
+  type: open_question
+  description: Note 'atribucion-de-contribuyentes-no-normalizada-en-changelogs' has
+    decayed — does it still hold?
+  related_notes:
+  - atribucion-de-contribuyentes-no-normalizada-en-changelogs
+  priority: 0.7
+  status: open
+  created: '2026-12-23'
 - id: gap-604d9d9433
   type: open_question
   description: Note 'auditoria-del-lenguaje-de-planificacion-personal' has decayed
@@ -4315,6 +4333,15 @@ _Updated 2026-12-22 — 1589 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-26'
+- id: gap-5a414eea1d
+  type: open_question
+  description: Note 'coste-por-tarea-como-palanca-de-presupuesto-en-flujos-agenticos'
+    has decayed — does it still hold?
+  related_notes:
+  - coste-por-tarea-como-palanca-de-presupuesto-en-flujos-agenticos
+  priority: 0.7
+  status: open
+  created: '2026-12-23'
 - id: gap-0b2b91300a
   type: open_question
   description: Note 'criterios-de-juicio-de-hackathon-sin-cuerpo-ingerido' has decayed
@@ -4629,6 +4656,15 @@ _Updated 2026-12-22 — 1589 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-09'
+- id: gap-ec13b47e0d
+  type: open_question
+  description: Note 'ingesta-truncada-como-riesgo-sistemico-de-cobertura' has decayed
+    — does it still hold?
+  related_notes:
+  - ingesta-truncada-como-riesgo-sistemico-de-cobertura
+  priority: 0.7
+  status: open
+  created: '2026-12-23'
 - id: gap-dba30510b5
   type: open_question
   description: Note 'interaccion-juez-humano-llm-as-a-judge-sin-mecanismo-ingerido'
@@ -4647,6 +4683,15 @@ _Updated 2026-12-22 — 1589 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-14'
+- id: gap-ddc6ec0cad
+  type: open_question
+  description: Note 'items-rescatables-de-cluster-heterogeneo-para-subcluster-de-ai-assisted-se'
+    has decayed — does it still hold?
+  related_notes:
+  - items-rescatables-de-cluster-heterogeneo-para-subcluster-de-ai-assisted-se
+  priority: 0.7
+  status: open
+  created: '2026-12-23'
 - id: gap-44a24c964f
   type: open_question
   description: Note 'juez-humano-we-and-b-llm-as-a-judge-hackathon-sin-contenido-ingerido'
@@ -7108,6 +7153,15 @@ _Updated 2026-12-22 — 1589 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-10'
+- id: gap-d382412547
+  type: thin_evidence
+  description: Note 'llm-anthropic-0-32-anade-claude-opus-5-6-y-sonnet-5-6' rests
+    on 1 source(s)
+  related_notes:
+  - llm-anthropic-0-32-anade-claude-opus-5-6-y-sonnet-5-6
+  priority: 0.5
+  status: open
+  created: '2026-12-23'
 - id: gap-c0eada25ee
   type: thin_evidence
   description: Note 'llm-mistral-0-16-anade-soporte-para-modelos-de-razonamiento'
@@ -12489,6 +12543,33 @@ _Updated 2026-12-22 — 1589 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-24'
+- id: gap-4f9883769d
+  type: thin_evidence
+  description: Note 'llm-anthropic-0-32-changelog-de-release-no-es-evidencia-de-practica'
+    rests on 1 source(s)
+  related_notes:
+  - llm-anthropic-0-32-changelog-de-release-no-es-evidencia-de-practica
+  priority: 0.5
+  status: open
+  created: '2026-12-23'
+- id: gap-fe60d32ecf
+  type: thin_evidence
+  description: Note 'llm-anthropic-0-32-relevance-1-00-artefacto-de-keyword-matching'
+    rests on 1 source(s)
+  related_notes:
+  - llm-anthropic-0-32-relevance-1-00-artefacto-de-keyword-matching
+  priority: 0.5
+  status: open
+  created: '2026-12-23'
+- id: gap-1923404a2a
+  type: thin_evidence
+  description: Note 'llm-anthropic-0-32-singleton-engagement-cero-sin-corroboracion'
+    rests on 1 source(s)
+  related_notes:
+  - llm-anthropic-0-32-singleton-engagement-cero-sin-corroboracion
+  priority: 0.5
+  status: open
+  created: '2026-12-23'
 - id: gap-30c51c7174
   type: thin_evidence
   description: Note 'llm-mistral-0-16-identificador-version-posible-misparseo' rests
