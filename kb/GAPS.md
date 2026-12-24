@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-23 — 1598 entries, highest priority first._
+_Updated 2026-12-24 — 1605 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -3416,6 +3416,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-6e830df94e
+  type: open_question
+  description: Note 'openai-modos-persistent-mode-skydive-dots-anuncio-sin-detalle'
+    has decayed — does it still hold?
+  related_notes:
+  - openai-modos-persistent-mode-skydive-dots-anuncio-sin-detalle
+  priority: 0.7
+  status: open
+  created: '2026-12-24'
 - id: gap-20aa024f3d
   type: open_question
   description: Note 'opus-5-6-primer-puesto-artificial-analysis-index-65' has decayed
@@ -4773,6 +4782,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-19'
+- id: gap-550a32adb8
+  type: open_question
+  description: Note 'modos-de-interaccion-como-nuevos-modelos-mentales-para-juniors-hipotesis'
+    has decayed — does it still hold?
+  related_notes:
+  - modos-de-interaccion-como-nuevos-modelos-mentales-para-juniors-hipotesis
+  priority: 0.7
+  status: open
+  created: '2026-12-24'
 - id: gap-ac1c4a6041
   type: open_question
   description: Note 'muse-wonder-recuperar-fuente-primaria-antes-de-reevaluar-el-modelo'
@@ -4836,6 +4854,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-14'
+- id: gap-78cf0966e1
+  type: open_question
+  description: Note 'persistent-mode-desambiguacion-pendiente-memoria-vs-sesion-vs-background'
+    has decayed — does it still hold?
+  related_notes:
+  - persistent-mode-desambiguacion-pendiente-memoria-vs-sesion-vs-background
+  priority: 0.7
+  status: open
+  created: '2026-12-24'
 - id: gap-76bb22fc43
   type: open_question
   description: Note 'pipeline-no-puede-distinguir-paso-de-cambio-de-framing-de-ponente'
@@ -7503,6 +7530,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-16'
+- id: gap-9f8a9ed15c
+  type: thin_evidence
+  description: Note 'openai-modos-persistent-mode-skydive-dots-anuncio-sin-detalle'
+    rests on 1 source(s)
+  related_notes:
+  - openai-modos-persistent-mode-skydive-dots-anuncio-sin-detalle
+  priority: 0.5
+  status: open
+  created: '2026-12-24'
 - id: gap-7f632008bf
   type: thin_evidence
   description: Note 'opus-5-6-migracion-automatica-de-picks-guardados' rests on 1
@@ -8509,6 +8545,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-22'
+- id: gap-935c357bb5
+  type: thin_evidence
+  description: Note 'vendor-sourced-dx-content-es-advocacy-no-medicion' rests on 1
+    source(s)
+  related_notes:
+  - vendor-sourced-dx-content-es-advocacy-no-medicion
+  priority: 0.5
+  status: open
+  created: '2026-12-24'
 - id: gap-53bcfb24c5
   type: thin_evidence
   description: Note 'verificar-comandos-de-plugin-contra-upstream-antes-de-adoptarlos'
@@ -8790,15 +8835,6 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-21'
-- id: gap-4dec1f0f11
-  type: thin_evidence
-  description: Note 'aumento-de-pesos-abiertos-de-eeuu-como-cambio-en-build-vs-buy-hipotesis'
-    rests on 1 source(s)
-  related_notes:
-  - aumento-de-pesos-abiertos-de-eeuu-como-cambio-en-build-vs-buy-hipotesis
-  priority: 0.5
-  status: open
-  created: '2026-10-19'
 - id: gap-ef2f694f37
   type: thin_evidence
   description: Note 'bajo-relevance-pero-al-menos-cinco-docs-on-topic' rests on 1
@@ -9553,6 +9589,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-22'
+- id: gap-1cee9abb9e
+  type: thin_evidence
+  description: Note 'modos-de-interaccion-como-nuevos-modelos-mentales-para-juniors-hipotesis'
+    rests on 1 source(s)
+  related_notes:
+  - modos-de-interaccion-como-nuevos-modelos-mentales-para-juniors-hipotesis
+  priority: 0.5
+  status: open
+  created: '2026-12-24'
 - id: gap-860b070ace
   type: thin_evidence
   description: Note 'muse-wonder-anuncio-de-modelo-de-meta-tangencial-al-brief-2'
@@ -9669,6 +9714,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-14'
+- id: gap-329b779cbb
+  type: thin_evidence
+  description: Note 'persistent-mode-desambiguacion-pendiente-memoria-vs-sesion-vs-background'
+    rests on 1 source(s)
+  related_notes:
+  - persistent-mode-desambiguacion-pendiente-memoria-vs-sesion-vs-background
+  priority: 0.5
+  status: open
+  created: '2026-12-24'
 - id: gap-bc449ede5b
   type: thin_evidence
   description: Note 'pipeline-no-puede-distinguir-paso-de-cambio-de-framing-de-ponente'
@@ -12997,6 +13051,15 @@ _Updated 2026-12-23 — 1598 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-11'
+- id: gap-15104a79c1
+  type: thin_evidence
+  description: Note 'openai-persistent-mode-skydive-dots-single-source-engagement-cero'
+    rests on 1 source(s)
+  related_notes:
+  - openai-persistent-mode-skydive-dots-single-source-engagement-cero
+  priority: 0.5
+  status: open
+  created: '2026-12-24'
 - id: gap-d34ece1d8a
   type: thin_evidence
   description: Note 'opus-5-5-explainer-videos-titulo-sin-contenido-ingerido' rests
