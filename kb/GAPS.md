@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-24 — 1605 entries, highest priority first._
+_Updated 2026-12-25 — 1608 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -1802,6 +1802,16 @@ _Updated 2026-12-24 — 1605 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-11-10'
+- id: gap-8d161063db
+  type: contradiction
+  description: Unresolved contradiction between 'llm-anthropic-0-32-anade-claude-opus-5-6-y-sonnet-5-6'
+    and 'llm-anthropic-0-32-changelog-de-release-no-es-evidencia-de-practica'
+  related_notes:
+  - llm-anthropic-0-32-anade-claude-opus-5-6-y-sonnet-5-6
+  - llm-anthropic-0-32-changelog-de-release-no-es-evidencia-de-practica
+  priority: 0.9
+  status: open
+  created: '2026-12-25'
 - id: gap-84b7ad0664
   type: contradiction
   description: Unresolved contradiction between 'llm-mistral-0-16-identificador-version-posible-misparseo'
@@ -4342,6 +4352,15 @@ _Updated 2026-12-24 — 1605 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-26'
+- id: gap-500c4ebdc0
+  type: open_question
+  description: Note 'coste-de-mantenimiento-frente-a-generacion-de-codigo-tema-sustantivo-del-cluster'
+    has decayed — does it still hold?
+  related_notes:
+  - coste-de-mantenimiento-frente-a-generacion-de-codigo-tema-sustantivo-del-cluster
+  priority: 0.7
+  status: open
+  created: '2026-12-25'
 - id: gap-5a414eea1d
   type: open_question
   description: Note 'coste-por-tarea-como-palanca-de-presupuesto-en-flujos-agenticos'
@@ -12606,6 +12625,15 @@ _Updated 2026-12-24 — 1605 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-23'
+- id: gap-bd58f3b9f3
+  type: thin_evidence
+  description: Note 'llm-anthropic-0-32-identificadores-de-modelo-no-verificados-fuera-del-wrapper'
+    rests on 1 source(s)
+  related_notes:
+  - llm-anthropic-0-32-identificadores-de-modelo-no-verificados-fuera-del-wrapper
+  priority: 0.5
+  status: open
+  created: '2026-12-25'
 - id: gap-fe60d32ecf
   type: thin_evidence
   description: Note 'llm-anthropic-0-32-relevance-1-00-artefacto-de-keyword-matching'
