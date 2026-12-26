@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-25 — 1608 entries, highest priority first._
+_Updated 2026-12-26 — 1617 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2841,6 +2841,14 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-28'
+- id: gap-d347ac2035
+  type: open_question
+  description: Note 'donacion-agent-skills-aaif' has decayed — does it still hold?
+  related_notes:
+  - donacion-agent-skills-aaif
+  priority: 0.7
+  status: open
+  created: '2026-12-26'
 - id: gap-138dfb74f2
   type: open_question
   description: Note 'edits-the-size-of-a-rock-como-ejemplo-de-craft-persistente' has
@@ -3102,6 +3110,15 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-06'
+- id: gap-e39e425f93
+  type: open_question
+  description: Note 'item-de-blog-por-voz-con-codex-chatgpt-desktop' has decayed —
+    does it still hold?
+  related_notes:
+  - item-de-blog-por-voz-con-codex-chatgpt-desktop
+  priority: 0.7
+  status: open
+  created: '2026-12-26'
 - id: gap-8b278e11ad
   type: open_question
   description: Note 'js-como-lenguaje-general-ya-presente-en-el-runtime' has decayed
@@ -5125,6 +5142,15 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-13'
+- id: gap-6c730d9c53
+  type: open_question
+  description: Note 'transform-order-css-condicional-sin-casos-de-excepcion' has decayed
+    — does it still hold?
+  related_notes:
+  - transform-order-css-condicional-sin-casos-de-excepcion
+  priority: 0.7
+  status: open
+  created: '2026-12-26'
 - id: gap-5030d3d882
   type: open_question
   description: Note 'afirmacion-de-capacidad-desde-un-titular-rss-sobre-identificacion'
@@ -5854,6 +5880,15 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-02'
+- id: gap-ba65a1193a
+  type: open_question
+  description: Note 'titulo-solo-como-artefacto-de-ingesta-infla-conteo-de-clusters'
+    has decayed — does it still hold?
+  related_notes:
+  - titulo-solo-como-artefacto-de-ingesta-infla-conteo-de-clusters
+  priority: 0.7
+  status: open
+  created: '2026-12-26'
 - id: gap-ca8c57b7eb
   type: open_question
   description: Note 'transform-order-y-zoom-css-sin-cuerpo-ingerido' has decayed —
@@ -8746,6 +8781,15 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-28'
+- id: gap-342ff00fa5
+  type: thin_evidence
+  description: Note 'agent-oversight-at-openai-anthropic-thinking-machines-titular-sin-cuerpo'
+    rests on 1 source(s)
+  related_notes:
+  - agent-oversight-at-openai-anthropic-thinking-machines-titular-sin-cuerpo
+  priority: 0.5
+  status: open
+  created: '2026-12-26'
 - id: gap-b2b4d7b035
   type: thin_evidence
   description: Note 'agent-skills-y-mcp-como-vocabulario-neutral-para-mentoria-hipotesis'
@@ -9157,6 +9201,14 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-22'
+- id: gap-f2fb36abe4
+  type: thin_evidence
+  description: Note 'eim-1-acronimo-sin-expansion-no-verificable' rests on 1 source(s)
+  related_notes:
+  - eim-1-acronimo-sin-expansion-no-verificable
+  priority: 0.5
+  status: open
+  created: '2026-12-26'
 - id: gap-e4c0f6e2e0
   type: thin_evidence
   description: Note 'el-hackathon-no-sostiene-hallazgo-sobre-evaluacion' rests on
@@ -9724,6 +9776,15 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-27'
+- id: gap-1642a9e0ab
+  type: thin_evidence
+  description: Note 'oversight-de-agentes-como-superficie-de-revision-en-equipos-chicos'
+    rests on 1 source(s)
+  related_notes:
+  - oversight-de-agentes-como-superficie-de-revision-en-equipos-chicos
+  priority: 0.5
+  status: open
+  created: '2026-12-26'
 - id: gap-7e2cb01aed
   type: thin_evidence
   description: Note 'pasos-de-verificacion-y-triage-como-gate-de-accionabilidad' rests
@@ -10413,6 +10474,15 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-23'
+- id: gap-b525f398f1
+  type: thin_evidence
+  description: Note 'agent-oversight-sigla-00eb34d89377-single-rs-engagement-cero-novelty-cero'
+    rests on 1 source(s)
+  related_notes:
+  - agent-oversight-sigla-00eb34d89377-single-rs-engagement-cero-novelty-cero
+  priority: 0.5
+  status: open
+  created: '2026-12-26'
 - id: gap-4b94c2860c
   type: thin_evidence
   description: Note 'agentic-commerce-cluster-de-un-documento-engagement-cero' rests
@@ -14174,6 +14244,15 @@ _Updated 2026-12-25 — 1608 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-08'
+- id: gap-82a61055b9
+  type: thin_evidence
+  description: Note 'tres-labs-convergen-en-oversight-como-inferencia-desde-titular'
+    rests on 1 source(s)
+  related_notes:
+  - tres-labs-convergen-en-oversight-como-inferencia-desde-titular
+  priority: 0.5
+  status: open
+  created: '2026-12-26'
 - id: gap-5139bf4010
   type: thin_evidence
   description: Note 'tres-puntos-de-inflexion-no-vienen-con-benchmarks-ni-alcance-de-tarea'

@@ -1,0 +1,31 @@
+{
+  "id": "sig-ef9bda1f55f1",
+  "topic": "Cómo un dev que lidera proyectos y también enseña a programar hace mejor su trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico de equipos chicos (estimación, secuenciamiento, alcance, organización personal), oficio de software engineering en general, y productividad y técnicas de estudio. # Docencia de programación entry-level se mudó al profile `teaching` de # pogba (KB acumulativa aparte); ya no compite por cupo en este brief.",
+  "label": "2026 Year in Review",
+  "member_doc_ids": [
+    "b2b19bc4558a4729",
+    "e61365d3c1fcc0b8",
+    "f0c722432f866c2d"
+  ],
+  "member_sources": [
+    "rss"
+  ],
+  "headline_url": "https://eugeneyan.com/writing/2026-review",
+  "theme": "ia-agentes",
+  "scores": {
+    "relevance": 0.3333,
+    "novelty": 0.1425,
+    "corroboration": 0.5,
+    "velocity": 0.5,
+    "surprise": 0.5
+  },
+  "aggregate_score": 0.3523,
+  "first_seen": "2026-12-20T07:00:00-08:00",
+  "sources_count": 1,
+  "status": "candidate",
+  "outcome": {
+    "reviewed_at": null,
+    "verdict": null,
+    "notes": null
+  }
+}
