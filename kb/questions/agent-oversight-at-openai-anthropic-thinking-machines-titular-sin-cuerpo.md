@@ -1,7 +1,7 @@
 ---
 id: agent-oversight-at-openai-anthropic-thinking-machines-titular-sin-cuerpo
 title: '«Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines»: titular
-  agregador con deck de una línea, sin cuerpo'
+  agregador con dek de una línea, sin cuerpo'
 type: question
 topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace mejor su
   trabajo: agentes de IA aplicados a programar, gestionar y enseñar, liderazgo técnico
@@ -10,18 +10,20 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-26'
-updated: '2026-12-26'
+updated: '2026-12-27'
 sources:
 - 3412a5a7e9f516bc
 tags:
 - agent-oversight
+- aggregator-rss
+- eim-1
+- headline-only
 - rss
 - single-source
-- headline-only
-- eim-1
+- unverifiable
 base_confidence: 0.5
 half_life_days: 120
-last_reinforced: '2026-12-26'
+last_reinforced: '2026-12-27'
 provenance:
   scale: S
   query: null
@@ -32,22 +34,32 @@ links:
   type: relates_to
 - to: muse-wonder-titular-de-boletin-como-fuente-unica-sin-artefacto-primario
   type: supports
+- to: eim-1-acronimo-sin-expansion-no-verificable
+  type: derived_from
+- to: agent-oversight-sigla-00eb34d89377-single-rs-engagement-cero-novelty-cero
+  type: relates_to
+- to: afirmar-hallazgo-positivo-sobre-agentic-engineering-seria-invencion
+  type: relates_to
+- to: observar-un-titular-no-es-evidencia-de-practica-de-laboratorio
+  type: relates_to
 ---
 
 ## What it is
-Un ítem RSS de un solo documento (`3412a5a7e9f516bc`) fechado el 23 de diciembre de 2026, con titular «Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines» y un deck de una frase («How three labs supervise the agents helping build their next models»). No hay cuerpo, ni mecanismo descrito, ni cifras, ni método nombrado.
+Un único ítem RSS (doc `3412a5a7e9f516bc`, engagement=0, 23-dic-2026) cuyo contenido íntegro es el titular «Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines» más un dek de una línea: «How three labs supervise the agents helping build their next models». El documento no nombra sistemas, papers, arquitecturas, cifras ni fuentes primarias, y no hay un segundo documento en el clúster que lo corrobore.
 
 ## Evidence
-- El ítem reporta cómo OpenAI, Anthropic y Thinking Machines supervisan a los agentes que ayudan a construir sus próximos modelos, con el encuadre explícito «agent oversight» — source: 3412a5a7e9f516bc
-- El ítem es un titular de agregador más un deck de una frase; no contiene cuerpo, mecanismo ni detalle cuantitativo — source: 3412a5a7e9f516bc
-- El identificador «EIM-1» aparece en el titular junto a OpenAI sin expansión del acrónimo; no es resoluble desde esta fuente — source: 3412a5a7e9f516bc
+- Titular y dek íntegros: «Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines» / «How three labs supervise the agents helping build their next models.» — source: 3412a5a7e9f516bc
+- El ítem es un resumen de agregador con engagement=0 y novelty=0.00; sin nombres de sistemas, autores, papers ni números — source: 3412a5a7e9f516bc
+- Atribución de tres labs (OpenAI, Anthropic, Thinking Machines) concentrada en un solo dek de agregador, sin documento primario ni corroboración — source: 3412a5a7e9f516bc
 
 ## Why it matters
-El único contenido verificable es el encuadre editorial: «oversight». Nada del documento sostiene una afirmación sobre lo que un lab concreto hace ni sobre convergencia de práctica entre tres labs. Como pregunta abierta, es un puntero a seguir, no una base para cambiar proceso.
-
-Es un caso más del patrón de titular-solo como artefacto de ingesta que infla el conteo de clústeres sin sumar señal; el pipeline evaluó el clúster sin recuperar cuerpo del documento. Comparte la forma de otros ítems de boletín de fuente única sin artefacto primario.
+El clúster plantea la pregunta «quién o qué revisa la salida del agente, con qué autoridad y en qué punto del flujo» pero no la responde. Para un lead que delega en agentes de código, el marco a observar es la capa supervisora; el clúster no aporta evidencia sobre si tal capa existe ni cómo opera.
 
 ## Links
 - relates_to → [[titulo-solo-como-artefacto-de-ingesta-infla-conteo-de-clusters]]
 - relates_to → [[pipeline-no-recupera-cuerpo-antes-de-evaluar-clusters-rss]]
 - supports → [[muse-wonder-titular-de-boletin-como-fuente-unica-sin-artefacto-primario]]
+- derived_from → [[eim-1-acronimo-sin-expansion-no-verificable]]
+- relates_to → [[agent-oversight-sigla-00eb34d89377-single-rs-engagement-cero-novelty-cero]]
+- relates_to → [[afirmar-hallazgo-positivo-sobre-agentic-engineering-seria-invencion]]
+- relates_to → [[observar-un-titular-no-es-evidencia-de-practica-de-laboratorio]]

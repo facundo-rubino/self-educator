@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-26 — 1617 entries, highest priority first._
+_Updated 2026-12-27 — 1625 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -4881,6 +4881,24 @@ _Updated 2026-12-26 — 1617 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-24'
+- id: gap-56402be4e0
+  type: open_question
+  description: Note 'oversight-de-agentes-como-disciplina-de-ingenieria-no-como-truco-de-prompt'
+    has decayed — does it still hold?
+  related_notes:
+  - oversight-de-agentes-como-disciplina-de-ingenieria-no-como-truco-de-prompt
+  priority: 0.7
+  status: open
+  created: '2026-12-27'
+- id: gap-7100e375aa
+  type: open_question
+  description: Note 'oversight-de-modelos-vs-oversight-de-agentes-de-software-distincion-no-verificada'
+    has decayed — does it still hold?
+  related_notes:
+  - oversight-de-modelos-vs-oversight-de-agentes-de-software-distincion-no-verificada
+  priority: 0.7
+  status: open
+  created: '2026-12-27'
 - id: gap-bd16e56f9f
   type: open_question
   description: Note 'pasos-de-verificacion-y-triage-como-gate-de-accionabilidad' has
@@ -5160,6 +5178,15 @@ _Updated 2026-12-26 — 1617 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-21'
+- id: gap-8f3d1af329
+  type: open_question
+  description: Note 'afirmacion-de-declaraciones-catastrofistas-anthropic-sin-verificacion'
+    has decayed — does it still hold?
+  related_notes:
+  - afirmacion-de-declaraciones-catastrofistas-anthropic-sin-verificacion
+  priority: 0.7
+  status: open
+  created: '2026-12-27'
 - id: gap-c52cac1114
   type: open_question
   description: Note 'afirmacion-de-mistake-personal-desde-titulo' has decayed — does
@@ -5331,6 +5358,15 @@ _Updated 2026-12-26 — 1617 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-17'
+- id: gap-c26488fcae
+  type: open_question
+  description: Note 'claude-sonnet-5-5-etiqueta-sin-documento-que-la-respalde' has
+    decayed — does it still hold?
+  related_notes:
+  - claude-sonnet-5-5-etiqueta-sin-documento-que-la-respalde
+  priority: 0.7
+  status: open
+  created: '2026-12-27'
 - id: gap-e2e351c3e2
   type: open_question
   description: Note 'clef-cloudflare-titulo-de-envio-sin-sustancia-tecnica' has decayed
@@ -9776,6 +9812,15 @@ _Updated 2026-12-26 — 1617 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-27'
+- id: gap-96fa36fb67
+  type: thin_evidence
+  description: Note 'oversight-de-agentes-como-disciplina-de-ingenieria-no-como-truco-de-prompt'
+    rests on 1 source(s)
+  related_notes:
+  - oversight-de-agentes-como-disciplina-de-ingenieria-no-como-truco-de-prompt
+  priority: 0.5
+  status: open
+  created: '2026-12-27'
 - id: gap-1642a9e0ab
   type: thin_evidence
   description: Note 'oversight-de-agentes-como-superficie-de-revision-en-equipos-chicos'
@@ -9785,6 +9830,15 @@ _Updated 2026-12-26 — 1617 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-26'
+- id: gap-6fbf45a97c
+  type: thin_evidence
+  description: Note 'oversight-de-modelos-vs-oversight-de-agentes-de-software-distincion-no-verificada'
+    rests on 1 source(s)
+  related_notes:
+  - oversight-de-modelos-vs-oversight-de-agentes-de-software-distincion-no-verificada
+  priority: 0.5
+  status: open
+  created: '2026-12-27'
 - id: gap-7e2cb01aed
   type: thin_evidence
   description: Note 'pasos-de-verificacion-y-triage-como-gate-de-accionabilidad' rests
@@ -10465,6 +10519,15 @@ _Updated 2026-12-26 — 1617 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-20'
+- id: gap-4ef226a60a
+  type: thin_evidence
+  description: Note 'afirmar-practica-de-laboratorio-desde-agregador-rss-seria-lavado-de-resumen-a-hecho'
+    rests on 1 source(s)
+  related_notes:
+  - afirmar-practica-de-laboratorio-desde-agregador-rss-seria-lavado-de-resumen-a-hecho
+  priority: 0.5
+  status: open
+  created: '2026-12-27'
 - id: gap-b1c1ec4c1e
   type: thin_evidence
   description: Note 'afirmar-vinculo-de-ai-coach-con-liderazgo-o-docencia-seria-invencion'
@@ -11906,6 +11969,15 @@ _Updated 2026-12-26 — 1617 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-24'
+- id: gap-d66d06e044
+  type: thin_evidence
+  description: Note 'fechas-2026-en-agregador-rss-posiblemente-sinteticas-o-auto-generadas'
+    rests on 1 source(s)
+  related_notes:
+  - fechas-2026-en-agregador-rss-posiblemente-sinteticas-o-auto-generadas
+  priority: 0.5
+  status: open
+  created: '2026-12-27'
 - id: gap-c2fdabc8f6
   type: thin_evidence
   description: Note 'figuras-publicas-no-demuestra-practica-de-ingenieria' rests on
