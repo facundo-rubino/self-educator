@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-27 — 1625 entries, highest priority first._
+_Updated 2026-12-28 — 1632 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -3658,6 +3658,15 @@ _Updated 2026-12-27 — 1625 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-02'
+- id: gap-62a4e23800
+  type: open_question
+  description: Note 'tolerancia-a-deuda-tecnica-baja-con-agentes-de-codigo-anecdotas-sin-medicion'
+    has decayed — does it still hold?
+  related_notes:
+  - tolerancia-a-deuda-tecnica-baja-con-agentes-de-codigo-anecdotas-sin-medicion
+  priority: 0.7
+  status: open
+  created: '2026-12-28'
 - id: gap-7b1cf348fe
   type: open_question
   description: Note 'tooltip-accesible-no-basta-con-aria-describedby' has decayed
@@ -3775,6 +3784,15 @@ _Updated 2026-12-27 — 1625 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-25'
+- id: gap-40093efe08
+  type: open_question
+  description: Note 'you-can-t-force-people-to-fix-things-titulo-referido-al-tema-de-deuda-tecnica'
+    has decayed — does it still hold?
+  related_notes:
+  - you-can-t-force-people-to-fix-things-titulo-referido-al-tema-de-deuda-tecnica
+  priority: 0.7
+  status: open
+  created: '2026-12-28'
 - id: gap-bba38059d8
   type: open_question
   description: Note 'aceptacion-de-criterios-dependientes-de-proveedor-en-features-multimodales'
@@ -5376,6 +5394,15 @@ _Updated 2026-12-27 — 1625 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-02'
+- id: gap-e1b51c04a0
+  type: open_question
+  description: Note 'cluster-claude-code-engagament-cero-sin-accionables' has decayed
+    — does it still hold?
+  related_notes:
+  - cluster-claude-code-engagament-cero-sin-accionables
+  priority: 0.7
+  status: open
+  created: '2026-12-28'
 - id: gap-16669bf7be
   type: open_question
   description: Note 'control-de-agente-como-composicion-de-secciones' has decayed
@@ -7888,6 +7915,15 @@ _Updated 2026-12-27 — 1625 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-02'
+- id: gap-566a64fdfa
+  type: thin_evidence
+  description: Note 'tolerancia-a-deuda-tecnica-baja-con-agentes-de-codigo-anecdotas-sin-medicion'
+    rests on 1 source(s)
+  related_notes:
+  - tolerancia-a-deuda-tecnica-baja-con-agentes-de-codigo-anecdotas-sin-medicion
+  priority: 0.5
+  status: open
+  created: '2026-12-28'
 - id: gap-ab82c8ee71
   type: thin_evidence
   description: Note 'tooltip-accesible-no-basta-con-aria-describedby' rests on 1 source(s)
@@ -8068,6 +8104,15 @@ _Updated 2026-12-27 — 1625 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-25'
+- id: gap-fea1ba384f
+  type: thin_evidence
+  description: Note 'you-can-t-force-people-to-fix-things-titulo-referido-al-tema-de-deuda-tecnica'
+    rests on 1 source(s)
+  related_notes:
+  - you-can-t-force-people-to-fix-things-titulo-referido-al-tema-de-deuda-tecnica
+  priority: 0.5
+  status: open
+  created: '2026-12-28'
 - id: gap-3e6077b90a
   type: thin_evidence
   description: Note 'agentes-abaratan-el-ensamblaje-no-la-integracion-con-el-flujo'
@@ -10123,6 +10168,15 @@ _Updated 2026-12-27 — 1625 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-09-17'
+- id: gap-9fb670e5d4
+  type: thin_evidence
+  description: Note 'tax-a-docencia-entry-level-mudada-a-profile-teaching' rests on
+    1 source(s)
+  related_notes:
+  - tax-a-docencia-entry-level-mudada-a-profile-teaching
+  priority: 0.5
+  status: open
+  created: '2026-12-28'
 - id: gap-1395034481
   type: thin_evidence
   description: Note 'taxonomia-dos-ejes-llm-externo-interno-datos' rests on 1 source(s)
@@ -10386,6 +10440,15 @@ _Updated 2026-12-27 — 1625 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-12'
+- id: gap-4a6d37267b
+  type: thin_evidence
+  description: Note 'afirmar-cambio-de-practica-desde-una-introspection-sin-medicion'
+    rests on 1 source(s)
+  related_notes:
+  - afirmar-cambio-de-practica-desde-una-introspection-sin-medicion
+  priority: 0.5
+  status: open
+  created: '2026-12-28'
 - id: gap-553ece4cd6
   type: thin_evidence
   description: Note 'afirmar-capacidad-desde-un-titular-rss-sobre-identificacion'
