@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-28 — 1632 entries, highest priority first._
+_Updated 2026-12-29 — 1633 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -4710,6 +4710,15 @@ _Updated 2026-12-28 — 1632 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-22'
+- id: gap-60cd389247
+  type: open_question
+  description: Note 'implicacion-para-lideres-presupuestar-mantenimiento-no-solo-generacion'
+    has decayed — does it still hold?
+  related_notes:
+  - implicacion-para-lideres-presupuestar-mantenimiento-no-solo-generacion
+  priority: 0.7
+  status: open
+  created: '2026-12-29'
 - id: gap-59b523fdb9
   type: open_question
   description: Note 'implicacion-para-lideres-presupuesto-y-autorizacion-de-gasto-como-primitiva-de-diseno'
