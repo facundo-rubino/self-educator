@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-29 — 1633 entries, highest priority first._
+_Updated 2026-12-30 — 1639 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -1422,6 +1422,16 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-19'
+- id: gap-f1b084350a
+  type: contradiction
+  description: Unresolved contradiction between 'cluster-900-repos-sin-evidencia-de-liderazgo-estimacion-docencia'
+    and 'reading-bottleneck-verification-market-narrative-from-exchanges'
+  related_notes:
+  - cluster-900-repos-sin-evidencia-de-liderazgo-estimacion-docencia
+  - reading-bottleneck-verification-market-narrative-from-exchanges
+  priority: 0.9
+  status: open
+  created: '2026-12-30'
 - id: gap-b45ab091fd
   type: contradiction
   description: Unresolved contradiction between 'bajo-relevance-no-implica-cluster-de-ruido-excepcion-matthew-green'
@@ -2481,6 +2491,15 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-19'
+- id: gap-fd3e5b5699
+  type: open_question
+  description: Note 'carga-agentica-presiona-github-alternativas-ai-native' has decayed
+    — does it still hold?
+  related_notes:
+  - carga-agentica-presiona-github-alternativas-ai-native
+  priority: 0.7
+  status: open
+  created: '2026-12-30'
 - id: gap-2897a46364
   type: open_question
   description: Note 'cautela-de-buenos-devs-ante-agentes-como-juicio-de-oficio' has
@@ -2984,15 +3003,6 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-23'
-- id: gap-da7c9ff089
-  type: open_question
-  description: Note 'good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema'
-    has decayed — does it still hold?
-  related_notes:
-  - good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema
-  priority: 0.7
-  status: open
-  created: '2026-11-28'
 - id: gap-3677f80aab
   type: open_question
   description: Note 'gpt-6-astra-anuncio-sin-detalle' has decayed — does it still
@@ -5034,6 +5044,15 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-14'
+- id: gap-eca2d1eea0
+  type: open_question
+  description: Note 'reading-bottleneck-verification-market-narrative-from-exchanges'
+    has decayed — does it still hold?
+  related_notes:
+  - reading-bottleneck-verification-market-narrative-from-exchanges
+  priority: 0.7
+  status: open
+  created: '2026-12-30'
 - id: gap-b38ef45d38
   type: open_question
   description: Note 'release-2026-8-31-filtro-pierde-contenido-que-si-seria-util'
@@ -5529,6 +5548,15 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-22'
+- id: gap-d50dc41c99
+  type: open_question
+  description: Note 'garantizar-relevancia-no-es-verdad' has decayed — does it still
+    hold?
+  related_notes:
+  - garantizar-relevancia-no-es-verdad
+  priority: 0.7
+  status: open
+  created: '2026-12-30'
 - id: gap-3a1aabbeac
   type: open_question
   description: Note 'generalizar-un-error-de-un-post-sin-corrobracion' has decayed
@@ -5745,6 +5773,15 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-16'
+- id: gap-75755c68b7
+  type: open_question
+  description: Note 'novedad-de-una-cola-larga-no-es-evidencia-de-practica' has decayed
+    — does it still hold?
+  related_notes:
+  - novedad-de-una-cola-larga-no-es-evidencia-de-practica
+  priority: 0.7
+  status: open
+  created: '2026-12-30'
 - id: gap-ce0948ba05
   type: open_question
   description: Note 'open-source-ai-without-jensen-marco-post-jensen-sin-contenido-verificable'
@@ -6267,6 +6304,15 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-18'
+- id: gap-5c31b382bf
+  type: thin_evidence
+  description: Note 'carga-agentica-presiona-github-alternativas-ai-native' rests
+    on 1 source(s)
+  related_notes:
+  - carga-agentica-presiona-github-alternativas-ai-native
+  priority: 0.5
+  status: open
+  created: '2026-12-30'
 - id: gap-379f6419b4
   type: thin_evidence
   description: Note 'cautela-de-buenos-devs-ante-agentes-como-juicio-de-oficio' rests
@@ -11348,6 +11394,15 @@ _Updated 2026-12-29 — 1633 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-02'
+- id: gap-3a3ca8b327
+  type: thin_evidence
+  description: Note 'cluster-900-repos-sin-evidencia-de-liderazgo-estimacion-docencia'
+    rests on 1 source(s)
+  related_notes:
+  - cluster-900-repos-sin-evidencia-de-liderazgo-estimacion-docencia
+  priority: 0.5
+  status: open
+  created: '2026-12-30'
 - id: gap-9bac2f60e0
   type: thin_evidence
   description: Note 'cluster-claude-code-engagament-cero-sin-accionables' rests on

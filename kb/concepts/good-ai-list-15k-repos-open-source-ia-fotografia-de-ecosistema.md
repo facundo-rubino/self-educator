@@ -9,10 +9,11 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-11'
-updated: '2026-11-27'
+updated: '2026-12-30'
 sources:
 - ee7d97417bb16595
 tags:
+- catalogo
 - curriculum
 - ecosistema
 - ecosystem
@@ -21,7 +22,7 @@ tags:
 - tooling
 base_confidence: 0.3
 half_life_days: 180
-last_reinforced: '2026-11-27'
+last_reinforced: '2026-12-30'
 provenance:
   scale: S
   query: null
@@ -32,20 +33,26 @@ links:
   type: relates_to
 - to: evidencia-de-cambio-en-liderazgo-o-docencia-ausente-en-cluster-revolution-renaissance
   type: relates_to
+- to: encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling
+  type: relates_to
+- to: good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema
+  type: relates_to
 ---
 
 ## What it is
-Un análisis de 900 herramientas de IA open source documenta que el ecosistema ha «inflado» hasta ~15K repos. Es una fotografía del tamaño del paisaje, no una evaluación de herramientas ni de práctica.
+El listado de repos open source de IA pasó a ~15K repos actualizados diariamente en Good AI List, según la actualización de febrero de 2026 del análisis de 900 repos. El extracto disponible solo cubre esa actualización de tamaño del catálogo, no las conclusiones del análisis.
 
 ## Evidence
-- El análisis de 900 herramientas open source de IA muestra que el ecosistema creció a ~15K repos — source: ee7d97417bb16595
+- El listado de repos open source de IA pasó a 15K repos actualizados diariamente en Good AI List, según la actualización de febrero de 2026 del análisis de 900 repos — source: ee7d97417bb16595
 
 ## Why it matters
-Si el paisaje de herramientas crece a ese ritmo, elegir bien importa más que dominar un stack fijo. Es una implicación razonable para currículo, pero el documento no mide qué herramientas sirven ni cómo envejecen.
+Un catálogo de 15K repos actualizados a diario implica que el retorno de «mirar herramientas» es decreciente; sin criterio de selección, el tiempo de evaluación desplaza al de dirección de proyecto. El documento no trae las conclusiones del análisis original.
 
-Conecta con la ausencia de evidencia de docencia en el clúster: el dato de ecosistema sugiere énfasis en juicio de selección, pero no lo demuestra. Se integra en la nota existente sobre el mismo listado.
+Se relaciona con `encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling`, que cubre el estado anterior del mismo catálogo. El riesgo de sobredimensionar el hallazgo desde un extracto truncado se registra en `good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema`.
 
 ## Links
 - relates_to → [[analisis-900-herramientas-ai-open-source-solo-framing-y-changelog]]
 - relates_to → [[aie-code-summit-openai-codex-cluster-heterogeneo-bajo-senal]]
 - relates_to → [[evidencia-de-cambio-en-liderazgo-o-docencia-ausente-en-cluster-revolution-renaissance]]
+- relates_to → [[encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling]]
+- relates_to → [[good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema]]

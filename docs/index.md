@@ -1,19 +1,19 @@
-# Brief — 2026-12-29
+# Brief — 2026-12-30
 
 ## Los titulares
 
-1. [[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion](https://latent.space/p/ainews-declaude/) — *IA y agentes en mi trabajo*
+1. [What I learned from looking at 900 most popular open source AI tools](https://huyenchip.com//2024/03/14/ai-oss.html) — *IA y agentes en mi trabajo*
 
 ---
 
 ## IA y agentes en mi trabajo
 
-### [[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion](https://latent.space/p/ainews-declaude/)
+### [What I learned from looking at 900 most popular open source AI tools](https://huyenchip.com//2024/03/14/ai-oss.html)
 
-A single AINews digest item reports that developer sentiment toward Anthropic reached a new low around late December 2026, with Gergely Orosz publicly uninstalling Claude Desktop and three of the top four Hacker News st…
+El clúster no contiene evidencia que sostenga una tesis sobre liderazgo técnico, estimación o docencia: los cuatro documentos son piezas de boletín sobre el mercado laboral y la infraestructura de la IA (ofertas de $150…
 
-<sub>fuentes: rss · confianza: 12%</sub>
+<sub>fuentes: rss · confianza: 6% · en el KB: `cluster-900-repos-sin-evidencia-de-liderazgo-estimacion-docencia`</sub>
 
 ---
 
-<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 4 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
+<sub>1 señales consideradas, 0 descartadas por no ser de ningún tema, 5 ya emitidas en un brief anterior. El KB completo se abre con Obsidian sobre `kb/`.</sub>
