@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-30 — 1639 entries, highest priority first._
+_Updated 2026-12-31 — 1645 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -382,6 +382,16 @@ _Updated 2026-12-30 — 1639 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-09-16'
+- id: gap-2547541b14
+  type: contradiction
+  description: Unresolved contradiction between 'decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis'
+    and 'good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema'
+  related_notes:
+  - decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis
+  - good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema
+  priority: 0.9
+  status: open
+  created: '2026-12-31'
 - id: gap-7af2c6c5e8
   type: contradiction
   description: Unresolved contradiction between 'aforismo-autocontenido-no-es-hallazgo'
@@ -2985,6 +2995,15 @@ _Updated 2026-12-30 — 1639 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-04'
+- id: gap-204847bf01
+  type: open_question
+  description: Note 'github-bajo-carga-agentica-alternativas-ai-native' has decayed
+    — does it still hold?
+  related_notes:
+  - github-bajo-carga-agentica-alternativas-ai-native
+  priority: 0.7
+  status: open
+  created: '2026-12-31'
 - id: gap-be53812b8c
   type: open_question
   description: Note 'glm-5-3-labs-chinos-sin-detalle' has decayed — does it still
@@ -4370,6 +4389,15 @@ _Updated 2026-12-30 — 1639 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-06'
+- id: gap-1346a85d47
+  type: open_question
+  description: Note 'codex-voz-nube-dots-cobertura-de-charla-sin-fuente-primaria'
+    has decayed — does it still hold?
+  related_notes:
+  - codex-voz-nube-dots-cobertura-de-charla-sin-fuente-primaria
+  priority: 0.7
+  status: open
+  created: '2026-12-31'
 - id: gap-a64a7d8d68
   type: open_question
   description: Note 'como-generaliza-un-harness-de-dominio-a-otros-dominios' has decayed
@@ -5467,6 +5495,15 @@ _Updated 2026-12-30 — 1639 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-02'
+- id: gap-be14a45479
+  type: open_question
+  description: Note 'deuda-tecnica-como-puente-lexico-al-brief' has decayed — does
+    it still hold?
+  related_notes:
+  - deuda-tecnica-como-puente-lexico-al-brief
+  priority: 0.7
+  status: open
+  created: '2026-12-31'
 - id: gap-56959bff8a
   type: open_question
   description: Note 'disputa-elon-altman-como-causa-invocada-sin-cadena-causal' has
@@ -5485,6 +5522,15 @@ _Updated 2026-12-30 — 1639 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-21'
+- id: gap-404309fa7e
+  type: open_question
+  description: Note 'engagement-cero-en-singleton-de-ranking-no-accionable' has decayed
+    — does it still hold?
+  related_notes:
+  - engagement-cero-en-singleton-de-ranking-no-accionable
+  priority: 0.7
+  status: open
+  created: '2026-12-31'
 - id: gap-e89eef3360
   type: open_question
   description: Note 'ensayo-como-dato-no-como-conclusion' has decayed — does it still
@@ -7043,6 +7089,15 @@ _Updated 2026-12-30 — 1639 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-04'
+- id: gap-49bdb8b2d8
+  type: thin_evidence
+  description: Note 'github-bajo-carga-agentica-alternativas-ai-native' rests on 1
+    source(s)
+  related_notes:
+  - github-bajo-carga-agentica-alternativas-ai-native
+  priority: 0.5
+  status: open
+  created: '2026-12-31'
 - id: gap-4f11faabcf
   type: thin_evidence
   description: Note 'github-to-sqlite-2-9-1-fix-compatibilidad-sqlite-utils-4-x' rests

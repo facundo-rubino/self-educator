@@ -9,12 +9,13 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-12-18'
-updated: '2026-12-30'
+updated: '2026-12-31'
 sources:
 - bd402e47654ab49b
 - bd402e47654ab49f
 tags:
 - agentes-ia
+- agents
 - ai-output
 - code-review
 - freelance
@@ -25,7 +26,7 @@ tags:
 - revision-de-codigo
 base_confidence: 0.4
 half_life_days: 180
-last_reinforced: '2026-12-30'
+last_reinforced: '2026-12-31'
 provenance:
   scale: S
   query: null
@@ -40,18 +41,20 @@ links:
   type: relates_to
 - to: incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes
   type: relates_to
+- to: barra-de-trabajo-asignable-se-corre-hacia-juicio-y-comunicacion
+  type: supports
 ---
 
 ## What it is
-Empresas como Mercor, G2i, Turing y micro1 ofrecen tarifas de $150–$250/hora, en remoto, a devs con contribuciones open source prominentes para revisar salida de código generada por IA. Es un reporte de boletín sobre un nicho de contratación, no una tasa de mercado medida.
+Firms including Mercor, G2i, Turing y micro1 reportan ofrecer a desarrolladores con contribuciones open source prominentes $150–$250/hora por trabajo full-remote revisando output de código generado por IA — source: bd402e47654ab49f.
 
 ## Evidence
-- Empresas como Mercor, G2i, Turing y micro1 ofrecen $150–$250/hora, remoto, a devs con contribuciones open source prominentes para revisar salida de código de IA — source: bd402e47654ab49f
+- Mercor, G2i, Turing y micro1 ofertan $150–$250/hora a devs con track record open source, full-remote, para revisar código de IA — source: bd402e47654ab49f. La cifra viene de un ítem RSS único sin verificación de job postings.
 
 ## Why it matters
-Si el trabajo pagado consiste en revisar salida de IA, la habilidad monetizada es la verificación y el criterio de código, no la generación. Es un argumento a favor de enseñar y practicar revisión; queda como señal débil de mercado, no como medición de demanda.
+Sugiere que la revisión de código generado es un rol remunerado complementario a la generación, no desplazado por ella; relevante para asignar esfuerzo de revisión y para qué enseñar a devs entry-level.
 
-Se relaciona con `incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes` como otra pieza del mismo contexto de mercado sobre gasto y verificación. `revision-de-codigo-ai-nicho-de-subgrupo-credenciado-no-tasa-de-mercado` marca el riesgo de leer la cifra como tasa de mercado.
+Relacionado con el problema de coste por tarea (`precio-de-token-no-es-coste-total-de-tarea`) y con la tesis de que la barra del trabajo asignable se corre hacia juicio y comunicación.
 
 ## Links
 - relates_to → [[agentes-ia-aceleran-trabajo-acotado-y-verificable]]
@@ -59,3 +62,4 @@ Se relaciona con `incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes` como otr
 - relates_to → [[precio-de-token-no-es-coste-total-de-tarea]]
 - relates_to → [[revision-de-codigo-ai-nicho-de-subgrupo-credenciado-no-tasa-de-mercado]]
 - relates_to → [[incident-io-recorta-gasto-ai-4500-a-1600-por-dev-mes]]
+- supports → [[barra-de-trabajo-asignable-se-corre-hacia-juicio-y-comunicacion]]

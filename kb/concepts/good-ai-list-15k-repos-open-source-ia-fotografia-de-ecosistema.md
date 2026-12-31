@@ -9,11 +9,12 @@ topic: 'Cómo un dev que lidera proyectos y también enseña a programar hace me
   # Docencia de programación entry-level se mudó al profile `teaching` de # pogba
   (KB acumulativa aparte); ya no compite por cupo en este brief.'
 created: '2026-11-11'
-updated: '2026-12-30'
+updated: '2026-12-31'
 sources:
 - ee7d97417bb16595
 tags:
 - catalogo
+- curaduria
 - curriculum
 - ecosistema
 - ecosystem
@@ -22,7 +23,7 @@ tags:
 - tooling
 base_confidence: 0.3
 half_life_days: 180
-last_reinforced: '2026-12-30'
+last_reinforced: '2026-12-31'
 provenance:
   scale: S
   query: null
@@ -37,18 +38,22 @@ links:
   type: relates_to
 - to: good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema
   type: relates_to
+- to: ee7d97417bb16595-900-herramientas-ai-open-source-como-escala-de-ecosistema
+  type: relates_to
+- to: decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis
+  type: contradicts
 ---
 
 ## What it is
-El listado de repos open source de IA pasó a ~15K repos actualizados diariamente en Good AI List, según la actualización de febrero de 2026 del análisis de 900 repos. El extracto disponible solo cubre esa actualización de tamaño del catálogo, no las conclusiones del análisis.
+La lista del autor de repos open source de IA reporta haber crecido a ~15K entradas, actualizada a diario, una expansión desde el análisis original de 900 repos — source: ee7d97417bb16595.
 
 ## Evidence
-- El listado de repos open source de IA pasó a 15K repos actualizados diariamente en Good AI List, según la actualización de febrero de 2026 del análisis de 900 repos — source: ee7d97417bb16595
+- La lista llega a ~15K repos y se actualiza a diario — source: ee7d97417bb16595. El ítem es un teaser con nota de actualización, no el cuerpo del análisis de 900 herramientas.
 
 ## Why it matters
-Un catálogo de 15K repos actualizados a diario implica que el retorno de «mirar herramientas» es decreciente; sin criterio de selección, el tiempo de evaluación desplaza al de dirección de proyecto. El documento no trae las conclusiones del análisis original.
+El coste de curación sube con el tamaño del ecosistema; un líder no puede fiarse del descubrimiento orgánico y necesita shortlists explícitas y mantenidas para elegir librerías y material de estudio.
 
-Se relaciona con `encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling`, que cubre el estado anterior del mismo catálogo. El riesgo de sobredimensionar el hallazgo desde un extracto truncado se registra en `good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema`.
+Es la base empírica de la hipótesis de la curación como skill escasa (`decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis`), que plantea que el conteo bruto no informa calidad ni relevancia. El crítico señala que el conteo es métrica inestable: incluye forks, proyectos muertos y ruido.
 
 ## Links
 - relates_to → [[analisis-900-herramientas-ai-open-source-solo-framing-y-changelog]]
@@ -56,3 +61,5 @@ Se relaciona con `encuesta-900-herramientas-ai-open-source-como-inventario-de-to
 - relates_to → [[evidencia-de-cambio-en-liderazgo-o-docencia-ausente-en-cluster-revolution-renaissance]]
 - relates_to → [[encuesta-900-herramientas-ai-open-source-como-inventario-de-tooling]]
 - relates_to → [[good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema]]
+- relates_to → [[ee7d97417bb16595-900-herramientas-ai-open-source-como-escala-de-ecosistema]]
+- contradicts → [[decaimiento-de-la-curaduria-con-15k-repos-de-ia-open-source-hipotesis]]
