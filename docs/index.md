@@ -1,18 +1,18 @@
-# Brief — 2026-12-31
+# Brief — 2027-01-01
 
 ## Los titulares
 
-1. [What I learned from looking at 900 most popular open source AI tools](https://huyenchip.com//2024/03/14/ai-oss.html) — *IA y agentes en mi trabajo*
+1. [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)](https://latent.space/p/2026-recap/) — *Seguir siendo buen software engineer*
 
 ---
 
-## IA y agentes en mi trabajo
+## Seguir siendo buen software engineer
 
-### [What I learned from looking at 900 most popular open source AI tools](https://huyenchip.com//2024/03/14/ai-oss.html)
+### [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)](https://latent.space/p/2026-recap/)
 
-The cluster's nominal headline (a study of 900 popular open source AI tools) is barely represented; the documents are noisy signals about the labor and infrastructure layer forming around AI-assisted software work
+The surviving document in this cluster is a single RSS item [a61298861ccf5383] that bundles two things: (1) a personal origin story — the author spent a year posting about JavaScript/TypeScript/React with no traction, t…
 
-<sub>fuentes: rss · confianza: 8%</sub>
+<sub>fuentes: rss · confianza: 7%</sub>
 
 ---
 

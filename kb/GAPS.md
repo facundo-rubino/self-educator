@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2026-12-31 — 1645 entries, highest priority first._
+_Updated 2027-01-01 — 1658 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -2690,6 +2690,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-09'
+- id: gap-6379d904e7
+  type: open_question
+  description: Note 'creating-luck-anecdota-de-visibilidad-profesional-n-1' has decayed
+    — does it still hold?
+  related_notes:
+  - creating-luck-anecdota-de-visibilidad-profesional-n-1
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-6c6c01b91c
   type: open_question
   description: Note 'critica-entrevistas-algoritmos-no-reflejan-valor' has decayed
@@ -3022,6 +3031,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-23'
+- id: gap-da7c9ff089
+  type: open_question
+  description: Note 'good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema'
+    has decayed — does it still hold?
+  related_notes:
+  - good-ai-list-15k-repos-open-source-ia-fotografia-de-ecosistema
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-3677f80aab
   type: open_question
   description: Note 'gpt-6-astra-anuncio-sin-detalle' has decayed — does it still
@@ -5243,6 +5261,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-12-26'
+- id: gap-b538a49545
+  type: open_question
+  description: Note 'writing-up-el-evento-como-leccion-operativa-sin-validar' has
+    decayed — does it still hold?
+  related_notes:
+  - writing-up-el-evento-como-leccion-operativa-sin-validar
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-5030d3d882
   type: open_question
   description: Note 'afirmacion-de-capacidad-desde-un-titular-rss-sobre-identificacion'
@@ -5396,6 +5423,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-17'
+- id: gap-9c7a3e7169
+  type: open_question
+  description: Note 'brief-de-liderazgo-rust-desalineado-con-el-corpus-recuperado'
+    has decayed — does it still hold?
+  related_notes:
+  - brief-de-liderazgo-rust-desalineado-con-el-corpus-recuperado
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-e759eb1740
   type: open_question
   description: Note 'claude-5-5-identificador-de-version-no-verificable' has decayed
@@ -5486,6 +5522,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-11-14'
+- id: gap-1b4377e558
+  type: open_question
+  description: Note 'creating-luck-como-hipotesis-no-como-hallazgo' has decayed —
+    does it still hold?
+  related_notes:
+  - creating-luck-como-hipotesis-no-como-hallazgo
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-5a4e8423c5
   type: open_question
   description: Note 'decision-models-claim-sin-especificacion' has decayed — does
@@ -5612,6 +5657,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-09-16'
+- id: gap-165d8bbbd9
+  type: open_question
+  description: Note 'gergely-orosz-content-no-capturado-en-el-excerpt' has decayed
+    — does it still hold?
+  related_notes:
+  - gergely-orosz-content-no-capturado-en-el-excerpt
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-d7543fd117
   type: open_question
   description: Note 'how-to-match-llm-patterns-articulo-sin-engagement-ni-contenido-ingerido'
@@ -5702,6 +5756,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-05'
+- id: gap-746e194064
+  type: open_question
+  description: Note 'latent-space-en-titular-sin-contenido-ai-en-el-excerpt' has decayed
+    — does it still hold?
+  related_notes:
+  - latent-space-en-titular-sin-contenido-ai-en-el-excerpt
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-571187ddf4
   type: open_question
   description: Note 'llm-ui-smells-cadena-de-evidencia-puntero-a-gist-externo' has
@@ -5765,6 +5828,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-21'
+- id: gap-4cabf67215
+  type: open_question
+  description: Note 'mismatch-de-cluster-sugiere-falso-positivo-del-filtrado-aguas-arriba'
+    has decayed — does it still hold?
+  related_notes:
+  - mismatch-de-cluster-sugiere-falso-positivo-del-filtrado-aguas-arriba
+  priority: 0.7
+  status: open
+  created: '2027-01-01'
 - id: gap-b7115660c3
   type: open_question
   description: Note 'monkey-mind-sin-contenido-ingerido' has decayed — does it still
@@ -6701,6 +6773,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-12-09'
+- id: gap-fb9eb2b12f
+  type: thin_evidence
+  description: Note 'creating-luck-anecdota-de-visibilidad-profesional-n-1' rests
+    on 1 source(s)
+  related_notes:
+  - creating-luck-anecdota-de-visibilidad-profesional-n-1
+  priority: 0.5
+  status: open
+  created: '2027-01-01'
 - id: gap-9fabc52d6f
   type: thin_evidence
   description: Note 'critica-a-laboratorios-como-demanda-de-rendicion-de-cuentas'
@@ -10365,6 +10446,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-09'
+- id: gap-a81a0fe746
+  type: thin_evidence
+  description: Note 'writing-up-el-evento-como-leccion-operativa-sin-validar' rests
+    on 1 source(s)
+  related_notes:
+  - writing-up-el-evento-como-leccion-operativa-sin-validar
+  priority: 0.5
+  status: open
+  created: '2027-01-01'
 - id: gap-56968ddf4d
   type: thin_evidence
   description: Note 'xml-human-readable-entra-por-coincidencia-lexica' rests on 1
@@ -11811,6 +11901,14 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-02'
+- id: gap-f8222d33e6
+  type: thin_evidence
+  description: Note 'creating-luck-como-hipotesis-no-como-hallazgo' rests on 1 source(s)
+  related_notes:
+  - creating-luck-como-hipotesis-no-como-hallazgo
+  priority: 0.5
+  status: open
+  created: '2027-01-01'
 - id: gap-a49d4d122c
   type: thin_evidence
   description: Note 'critico-del-cluster-v2-1-327-no-hay-contenido-sustantivo-es-conclusion-por-reetiquetado'
@@ -12353,6 +12451,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-12'
+- id: gap-953b2788e5
+  type: thin_evidence
+  description: Note 'gergely-orosz-content-no-capturado-en-el-excerpt' rests on 1
+    source(s)
+  related_notes:
+  - gergely-orosz-content-no-capturado-en-el-excerpt
+  priority: 0.5
+  status: open
+  created: '2027-01-01'
 - id: gap-9e7a6a9d9e
   type: thin_evidence
   description: Note 'gobernanza-neutral-no-verificada-extrapolacion-a-practica' rests
@@ -12838,6 +12945,15 @@ _Updated 2026-12-31 — 1645 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-11-10'
+- id: gap-ddb9f98938
+  type: thin_evidence
+  description: Note 'latent-space-en-titular-sin-contenido-ai-en-el-excerpt' rests
+    on 1 source(s)
+  related_notes:
+  - latent-space-en-titular-sin-contenido-ai-en-el-excerpt
+  priority: 0.5
+  status: open
+  created: '2027-01-01'
 - id: gap-e537c430bd
   type: thin_evidence
   description: Note 'leak-como-premisa-y-conclusion-en-claude-code' rests on 1 source(s)
