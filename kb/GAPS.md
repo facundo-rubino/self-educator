@@ -1,6 +1,6 @@
 # GAPS — what this knowledge base does not know
 
-_Updated 2027-01-01 — 1658 entries, highest priority first._
+_Updated 2027-01-02 — 1662 entries, highest priority first._
 
 ```yaml
 - id: gap-1390930dcf
@@ -482,6 +482,16 @@ _Updated 2027-01-01 — 1658 entries, highest priority first._
   priority: 0.9
   status: open
   created: '2026-10-12'
+- id: gap-fa927743eb
+  type: contradiction
+  description: Unresolved contradiction between 'afirmar-practica-desde-ausencia-de-contenido-en-feed-de-releases'
+    and 'pipeline-amenaza-descubrimiento-verificacion-triage-patch-como-flujo-de-seguridad'
+  related_notes:
+  - afirmar-practica-desde-ausencia-de-contenido-en-feed-de-releases
+  - pipeline-amenaza-descubrimiento-verificacion-triage-patch-como-flujo-de-seguridad
+  priority: 0.9
+  status: open
+  created: '2027-01-02'
 - id: gap-256a134c74
   type: contradiction
   description: Unresolved contradiction between 'incertidumbre-del-analista-sobre-calibracion-de-capacidades-fuera-del-cluster'
@@ -5450,6 +5460,15 @@ _Updated 2027-01-01 — 1658 entries, highest priority first._
   priority: 0.7
   status: open
   created: '2026-10-23'
+- id: gap-f287dcc43c
+  type: open_question
+  description: Note 'claude-code-system-prompt-novelty-cero-ya-conocido' has decayed
+    — does it still hold?
+  related_notes:
+  - claude-code-system-prompt-novelty-cero-ya-conocido
+  priority: 0.7
+  status: open
+  created: '2027-01-02'
 - id: gap-935f46b427
   type: open_question
   description: Note 'claude-code-takeaway-arquitectonico-no-hallazgo' has decayed
@@ -11539,6 +11558,15 @@ _Updated 2027-01-01 — 1658 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-02'
+- id: gap-2060d4772e
+  type: thin_evidence
+  description: Note 'cluster-2026-tools-in-a-loop-single-source-dos-entradas-glasswing'
+    rests on 1 source(s)
+  related_notes:
+  - cluster-2026-tools-in-a-loop-single-source-dos-entradas-glasswing
+  priority: 0.5
+  status: open
+  created: '2027-01-02'
 - id: gap-3a3ca8b327
   type: thin_evidence
   description: Note 'cluster-900-repos-sin-evidencia-de-liderazgo-estimacion-docencia'
@@ -13180,6 +13208,15 @@ _Updated 2027-01-01 — 1658 entries, highest priority first._
   priority: 0.5
   status: open
   created: '2026-10-19'
+- id: gap-93d8264b39
+  type: thin_evidence
+  description: Note 'loops-agenticos-como-valor-marginal-en-especificar-y-revisar'
+    rests on 1 source(s)
+  related_notes:
+  - loops-agenticos-como-valor-marginal-en-especificar-y-revisar
+  priority: 0.5
+  status: open
+  created: '2027-01-02'
 - id: gap-1037adefca
   type: thin_evidence
   description: Note 'marco-guerra-civilizaciones-desvia-discusion-de-usos-practicos'
